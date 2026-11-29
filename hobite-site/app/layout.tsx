@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { HomeLabel, HomePreferences } from "./home-preferences";
 import "./globals.css";
@@ -100,9 +101,12 @@ function SiteHeader() {
   return (
     <header className="site-header sticky top-0 z-40 border-b border-zinc-200/80 bg-white/90 backdrop-blur">
       <div className="site-header-inner mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-4">
-        <Link href="/" aria-label="Hobite Capital home" className="site-brand flex min-w-0 flex-col">
-          <span aria-hidden="true" className="site-logo" />
-          <span className="site-tagline text-xs text-zinc-500">Research-first investing platform</span>
+        <Link href="/" aria-label="Hobite Capital home" className="site-brand flex min-w-0 items-center gap-2.5">
+          <Image src="/hobite-social-photo.webp" alt="" width={36} height={36} unoptimized className="size-9 shrink-0 rounded-md" />
+          <span className="flex min-w-0 flex-col">
+            <span className="text-sm font-semibold leading-tight">Hobite Capital</span>
+            <span className="site-tagline text-xs text-zinc-500">Research-first investing platform</span>
+          </span>
         </Link>
 
         <nav className="site-nav hidden items-center gap-6 lg:flex" aria-label="Primary">
