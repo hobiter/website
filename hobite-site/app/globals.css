@@ -114,8 +114,15 @@ body:has(.research-desk) .site-header-inner {
 }
 
 body:has(.research-desk) .site-tagline { display: none; }
-body:has(.research-desk) .site-wordmark { color: var(--desk-ink); white-space: nowrap; }
-body:has(.research-desk) .site-monogram { background: var(--desk-ink); color: var(--desk-panel); border-radius: 6px; }
+.site-logo {
+  display: block;
+  width: 11rem;
+  max-width: 100%;
+  aspect-ratio: 6.5;
+  background-color: #103d2d;
+  mask: url("/hobite-capital-logo.png") center / 100% auto no-repeat;
+}
+body:has(.research-desk) .site-logo { background-color: var(--desk-ink); }
 body:has(.research-desk) .site-nav { display: flex; gap: 16px; }
 body:has(.research-desk) .site-nav a { color: var(--desk-muted); white-space: nowrap; }
 body:has(.research-desk) .site-nav a:hover { color: var(--desk-accent); }

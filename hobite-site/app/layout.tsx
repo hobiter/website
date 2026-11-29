@@ -100,14 +100,9 @@ function SiteHeader() {
   return (
     <header className="site-header sticky top-0 z-40 border-b border-zinc-200/80 bg-white/90 backdrop-blur">
       <div className="site-header-inner mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-4">
-        <Link href="/" className="site-brand flex items-center gap-3">
-          <span className="site-monogram flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-zinc-900 text-sm font-semibold text-white">
-            HC
-          </span>
-          <div>
-            <p className="site-wordmark text-sm font-semibold text-zinc-900">Hobite Capital</p>
-            <p className="site-tagline text-xs text-zinc-500">Research-first investing platform</p>
-          </div>
+        <Link href="/" aria-label="Hobite Capital home" className="site-brand flex min-w-0 flex-col">
+          <span aria-hidden="true" className="site-logo" />
+          <span className="site-tagline text-xs text-zinc-500">Research-first investing platform</span>
         </Link>
 
         <nav className="site-nav hidden items-center gap-6 lg:flex" aria-label="Primary">
