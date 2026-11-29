@@ -11,25 +11,6 @@ const NAV_ITEMS = [
   { href: "/operation-log", label: "Track Record", zh: "投资记录" },
 ];
 
-function RednoteIcon() {
-  return (
-    <svg
-      aria-hidden="true"
-      className="h-4 w-4"
-      fill="none"
-      viewBox="0 0 24 24"
-    >
-      <rect fill="#ef4444" height="18" rx="4" width="16" x="4" y="3" />
-      <path
-        d="M8 8h8M8 12h6M8 16h4"
-        stroke="white"
-        strokeLinecap="round"
-        strokeWidth="2"
-      />
-    </svg>
-  );
-}
-
 function XIcon() {
   return (
     <svg
@@ -122,14 +103,15 @@ function SiteHeader() {
 
         <div className="site-social flex flex-wrap items-center justify-end gap-2">
           <a
-            aria-label="Rednote"
+            aria-label="小红书 (Rednote)"
+            title="小红书 (Rednote)"
             className="inline-flex h-9 items-center gap-2 rounded-md border border-zinc-300 bg-white px-3 text-sm font-semibold text-zinc-800 transition hover:border-zinc-500"
             href="https://xhslink.com/m/A5bzWZUH5W"
             rel="noreferrer"
             target="_blank"
           >
-            <RednoteIcon />
-            <span className="hidden xl:inline">Rednote</span>
+            <Image src="/rednote-icon.ico" alt="" width={24} height={24} unoptimized className="shrink-0 rounded-sm" />
+            <span className="hidden xl:inline"><HomeLabel en="Rednote" zh="小红书" /></span>
           </a>
           <a
             aria-label="X.com"
@@ -150,6 +132,17 @@ function SiteHeader() {
           >
             <YouTubeIcon />
             <span className="hidden xl:inline">YouTube</span>
+          </a>
+          <a
+            aria-label="Discord"
+            title="Discord"
+            className="inline-flex h-9 items-center gap-2 rounded-md border border-zinc-300 bg-white px-3 text-sm font-semibold text-zinc-800 transition hover:border-zinc-500"
+            href="https://discord.gg/XugrAq7QY"
+            rel="noreferrer"
+            target="_blank"
+          >
+            <Image src="/discord-symbol.svg" alt="" width={16} height={12} unoptimized className="box-content shrink-0 rounded-sm bg-[#5865F2] px-1 py-1.5" />
+            <span className="hidden xl:inline">Discord</span>
           </a>
           <Link
             className="inline-flex h-9 items-center gap-2 rounded-md bg-zinc-900 px-3 text-sm font-semibold text-white transition hover:bg-zinc-800"
