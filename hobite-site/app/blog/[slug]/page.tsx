@@ -70,19 +70,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {post.content}
           </div>
         </div>
-
-        <section className="mt-12 rounded-[2rem] bg-zinc-900 p-8 text-white">
-          <h2 className="text-2xl font-semibold">Weekly Investor Letter</h2>
-          <p className="mt-3 text-zinc-300">
-            Get market notes, portfolio frameworks, and long-term investing ideas.
-          </p>
-          <a
-            href="/#newsletter"
-            className="mt-6 inline-block rounded-2xl bg-white px-5 py-3 text-zinc-900"
-          >
-            Join the newsletter
-          </a>
-        </section>
       </article>
     </main>
   );
