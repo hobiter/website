@@ -8,7 +8,6 @@ const NAV_ITEMS = [
   { href: "/", label: "Home", zh: "首页" },
   { href: "/research", label: "Research", zh: "研究" },
   { href: "/platform", label: "Platform", zh: "平台" },
-  { href: "/newsletter", label: "Newsletter", zh: "通讯" },
   { href: "/operation-log", label: "Track Record", zh: "投资记录" },
 ];
 
@@ -185,9 +184,6 @@ function SiteFooter() {
             </a>
             <a className="block hover:text-zinc-900" href="/platform">
               <HomeLabel en="Portfolio platform" zh="投资组合平台" />
-            </a>
-            <a className="block hover:text-zinc-900" href="/newsletter">
-              <HomeLabel en="Weekly investor letter" zh="投资周报" />
             </a>
           </div>
         </div>
