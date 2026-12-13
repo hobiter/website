@@ -1,7 +1,7 @@
 export type Copy = readonly [string, string];
 type Scenario = readonly [growth: number, margin: number, shareGrowth: number, multiple: number];
-type Chip = {
-  name: string; slug: string; period: string; release: string; close: number; october: number;
+export type Chip = {
+  name: string; slug: string; period: string; release: string; close: number; october: number; priceDate?: string;
   revenue: number; priorRevenue: number; gross: number; eps: number; priorEps: number;
   sources: readonly [Copy, string][]; facts: readonly [Copy, string][];
   thesis: Copy; guidance: Copy; drivers: Copy; risk: Copy;
@@ -14,9 +14,9 @@ export const priceDate = "2026-11-27";
 const tsmQ4Fx = 31.8;
 export const chips = {
   TSM: {
-    name: "TSMC", slug: "tsmc", period: "Q3 2026", release: "2026-10-15", close: 350.37, october: 406.13,
+    name: "TSMC", slug: "tsmc", period: "Q3 2026", release: "2026-10-15", close: 330.97, october: 406.13, priceDate: "2026-12-11",
     revenue: 1494.24, priorRevenue: 989.92, gross: 66.4, eps: 29.43, priorEps: 17.44,
-    facts: [[["IFRS operating margin", "IFRS 营业利润率"], "58.7%"], [["Diluted earnings per ADS", "每 ADS 稀释盈利"], "$4.60"], [["N2 / N3 / N5 share of wafer revenue", "N2／N3／N5 晶圆营收占比"], "8% / 33% / 28%"], [["October sales (monthly disclosure)", "10 月营收（月度披露）"], "NT$586.89B (+59.7% YoY)"]],
+    facts: [[["TIFRS operating margin", "TIFRS 营业利润率"], "58.7%"], [["Diluted earnings per ADS", "每 ADS 稀释盈利"], "$4.60"], [["N2 / N3 / N5 share of wafer revenue", "N2／N3／N5 晶圆营收占比"], "8% / 33% / 28%"], [["Q3 operating cash flow / capex / free cash flow", "Q3 经营现金流／资本支出／自由现金流"], "NT$919.77B / 443.21B / 476.56B"]],
     thesis: ["The N2 ramp is now visible in recognized wafer revenue. The investment question is whether pricing and utilization offset the cost of expanding overseas fabs and advanced packaging.", "N2 放量已经体现在确认的晶圆营收中。投资判断的关键，是定价和稼动率能否抵消海外工厂和先进封装扩产的成本。"],
     guidance: ["Q4 revenue of $52.3–54.3B, gross margin of 65–67%, and operating margin of 56.5–58.5%; management assumes NT$31.80 per USD.", "第四季度营收指引为 523–543 亿美元，毛利率 65%–67%，营业利润率 56.5%–58.5%；假设 1 美元兑 31.80 新台币。"],
     drivers: ["Leading nodes were 79% of wafer revenue at N7 and below. Watch how N2 mix, yield and utilization flow through to margins: an expensive wafer is not necessarily a more profitable wafer during ramp. CoWoS qualification supports throughput but announced capacity is not delivered product.", "7 纳米及以下占晶圆营收 79%。应跟踪 N2 组合、良率和稼动率如何影响利润：爬坡期单片售价高，单片利润不一定更高。CoWoS 认证有助于提升产出，但公告产能不等于实际交付。"],
