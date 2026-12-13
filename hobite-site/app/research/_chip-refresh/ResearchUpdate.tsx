@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import { chips, priceDate, project, requiredGrowth, revenueAnchor, type Ticker } from "./data";
+import { chips, priceDate as defaultPriceDate, project, requiredGrowth, revenueAnchor, type Chip, type Ticker } from "./data";
+import { TsmcStory } from "../tsmc-complete-fundamental-analysis/TsmcStory";
 import { FinancialTrends } from "../_chip-trends/FinancialTrends";
 
 const usd = (x: number) => "$" + x.toFixed(2);
@@ -11,7 +12,8 @@ const cell = "px-3 py-2 text-right whitespace-nowrap";
 export function ResearchUpdate({
   ticker, zh = false, children,
 }: { ticker: Ticker; zh?: boolean; children: ReactNode }) {
-  const r = chips[ticker];
+  const r: Chip = chips[ticker];
+  const priceDate = r.priceDate ?? defaultPriceDate;
   const t = (en: string, cn: string) => zh ? cn : en;
   const lang = zh ? 1 : 0;
   const path = "/research/" + r.slug + "-complete-fundamental-analysis";
@@ -49,6 +51,7 @@ export function ResearchUpdate({
         <h2 className="text-xl font-semibold">{t("What drives the next estimate","下一次业绩预判的关键")}</h2><p>{r.drivers[lang]}</p>
         <h3 className="pt-2 font-semibold">{t("What could break the case","可能使假设失效的因素")}</h3><p>{r.risk[lang]}</p>
       </section>
+      {ticker === "TSM" && <TsmcStory zh={zh} close={r.close} />}
       <section className="space-y-4">
         <FinancialTrends ticker={ticker} zh={zh} source={r.sources[0][1]}
           anchor={["Quarterly report: nine-month actuals plus Q4 guidance midpoint","季度财报：前九个月实际值加第四季指引中点"]}
@@ -75,10 +78,10 @@ export function ResearchUpdate({
       </section>
       <section className="space-y-3">
         <h2 className="text-xl font-semibold">{t("Sources and price context","来源与股价背景")}</h2>
-        <p>{t("October 30 to November 27 regular-session closes: ","10 月 30 日至 11 月 27 日常规时段收盘价：")}{usd(r.october)} → {usd(r.close)} ({pct(r.close/r.october-1)}). {t("Fixed-window price change, not a peak drawdown or total return.","固定区间价格变化，不是峰值回撤或含股息总回报。")}</p>
+        <p>{t("Regular-session closes (2026-10-30 to ","常规时段收盘价（2026-10-30 至 ")}{priceDate}): {usd(r.october)} → {usd(r.close)} ({pct(r.close/r.october-1)}). {t("Fixed-window price change, not a peak drawdown or total return.","固定区间价格变化，不是峰值回撤或含股息总回报。")}</p>
         <ul className="list-disc space-y-1 pl-5">
           {r.sources.map(([label,url],i)=><li key={url}><a href={url} className={underline}>{label[lang]}</a>{i===0 ? " · " + r.release : ""}</li>)}
-          <li><a href={"https://finabase.io/symbol/" + ticker.toLowerCase() + "/history"} className={underline}>{t("Historical market closes","市场历史收盘价")}</a></li>
+          <li><a href={ticker === "TSM" ? "https://stockanalysis.com/stocks/tsm/history/" : "https://finabase.io/symbol/" + ticker.toLowerCase() + "/history"} className={underline}>{t("Historical market closes","市场历史收盘价")}</a></li>
         </ul>
       </section>
     </section>
