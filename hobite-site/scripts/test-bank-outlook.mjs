@@ -10,7 +10,7 @@ assert.deepEqual(globalChanges.map(row => row.delta), [0.4, 0.3, 0.2, 0.1, 0.1, 
 let count = 0;
 for (const bank of banks) {
   assert.equal(new URL(bank.url).protocol, "https:");
-  assert.ok(bank.note.every(Boolean));
+  assert.ok(bank.source && bank.vintage && bank.desk);
   for (const metric of ["gdp", "inflation"]) {
     for (const key of keys) {
       const series = bank[metric]?.[key];

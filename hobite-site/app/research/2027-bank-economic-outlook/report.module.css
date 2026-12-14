@@ -14,9 +14,6 @@
 .paper h1 { margin: 36px 0 18px; font-size: 46px; max-width: 850px; }
 .paper h2 { font-size: 30px; margin-bottom: 20px; }
 .paper h3 { font-size: 20px; margin: 26px 0 10px; }
-.paper p { margin: 14px 0; max-width: 82ch; text-wrap: pretty; }
-.paper:lang(zh) p { max-width: 52em; line-height: 1.9; }
-.lead { font-size: 20px; color: var(--desk-muted); }
 .stats { display: grid; grid-template-columns: repeat(4,1fr); margin: 30px 0 20px; gap: 12px; }
 .stats div { border-top: 2px solid var(--desk-accent); padding: 12px 0; display: flex; flex-direction: column; justify-content: space-between; }
 .stats dt, .paper small { font-size: 14px; line-height: 1.55; color: var(--desk-muted); }
@@ -46,14 +43,13 @@
 .bars b { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-size: 13px; }
 .strip { display: inline-block; height: 8px; margin-right: 6px; background: var(--desk-accent); }
 .entry { display: grid; grid-template-columns: 1fr 3fr; gap: 28px; padding: 24px 0; border-bottom: 1px solid var(--desk-line); scroll-margin-top: 80px; }
-.entry h3, .entry p { margin: 0 0 6px; }
+.entry h3 { margin: 0 0 6px; }
 .entry small { margin: 0; }
 .entry a { font-size: 14px; }
 @media (max-width: 790px) {
   .paper { padding: 24px 16px 54px; }
   .paper h1 { font-size: 32px; margin-top: 24px; }
   .paper h2 { font-size: 24px; }
-  .lead { font-size: 17px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .stats dd { font-size: 24px; }
   .paper figure { padding: 16px 10px; }
