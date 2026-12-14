@@ -1,6 +1,8 @@
 import { reports as semiconductorReports } from "./_semiconductor-fundamentals/data";
 
 const REPORTS = [
+  {title:"2027 Economic Outlook: Where 10 Major Banks Disagree",description:"US growth, global momentum, inflation and bond yields across ten bank outlooks, with quarterly charts and downloadable data.",href:"/research/2027-bank-economic-outlook"},
+  {title:"2027 年经济展望：十家大行的分歧在哪？",description:"对照十家银行的增长、通胀和利率预测，拆解美国季度走势、地区差异和估值风险，附原始报告链接与数据下载。",href:"/research/2027-bank-economic-outlook/zh"},
   ...semiconductorReports.flatMap((r) => [
     {title: `${r.name} (${r.ticker}) Fundamental Analysis`, description:r.thesis[0], href:"/research/"+r.slug},
     {title: `${r.name}（${r.ticker}）基本面研究`, description:r.thesis[1], href:"/research/"+r.slug+"/zh"},
