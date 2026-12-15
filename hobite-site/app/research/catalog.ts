@@ -6,6 +6,11 @@ const REPORTS = [
     description: "A December 2026 cash-flow valuation of NVIDIA with FY2028–32 forecasts, customer financing, supplier commitments and three investment scenarios.",
     href: "/research/nvda-cash-flow-outlook-2026",
   },
+  {
+    title: "英伟达（NVDA）股价 123.62 美元，市场计入了多少增长？",
+    description: "从回款、客户融资和供应承诺看英伟达的投资价值。按三种情景预测 2028 至 2032 财年的营收与现金流，反推股价隐含的增长率。",
+    href: "/research/nvda-cash-flow-outlook-2026/zh",
+  },
   {title:"2027 Economic Forecasts from 10 Banks",description:"2026–2028 GDP growth and inflation forecasts, US quarterly data, Treasury yields and source reports.",href:"/research/2027-bank-economic-outlook"},
   {title:"2027 年经济预测：十家银行数据汇总",description:"2026 至 2028 年 GDP 增速、通胀率、美国季度数据及美债收益率预测，附原始报告和 CSV 数据。",href:"/research/2027-bank-economic-outlook/zh"},
   ...semiconductorReports.flatMap((r) => [
