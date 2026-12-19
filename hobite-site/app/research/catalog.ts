@@ -1,6 +1,8 @@
 import { reports as semiconductorReports } from "./_semiconductor-fundamentals/data";
 
 const REPORTS = [
+  {title:"Oracle (ORCL) 15-Year Fundamental Analysis",description:"FY2027 Q2, annual and quarterly balance sheets, AI cloud and financing risks, reverse DCF and long-term return scenarios.",href:"/research/oracle-15-year-fundamental-analysis"},
+  {title:"甲骨文（ORCL）15年基本面研究",description:"FY2027 Q2、年度及季度资产负债表、云业务与融资风险、反向DCF及长期回报。",href:"/research/oracle-15-year-fundamental-analysis/zh"},
   {title:"ServiceNow (NOW) Complete Fundamental Analysis",description:"Q3 2026 results, workflow economics, historical financials, reverse DCF and five- and ten-year return scenarios.",href:"/research/servicenow-complete-fundamental-analysis"},
   {title:"ServiceNow（NOW）完整基本面研究",description:"2026 年 Q3 财报、工作流经济模型、历史财务、反向 DCF 与五年和十年投资回报。",href:"/research/servicenow-complete-fundamental-analysis/zh"},
   {
@@ -216,11 +218,6 @@ const REPORTS = [
     href: "/research/crm-15-year-fundamental-analysis",
   },
   {
-    title: "Oracle (ORCL) 15-Year Fundamental Analysis",
-    description: "OCI growth, AI infrastructure thesis, balance sheet analysis, and 10-year outlook.",
-    href: "/research/oracle-15-year-fundamental-analysis",
-  },
-  {
     title: "Pinterest (PINS) 7-Year Fundamental Analysis",
     description: "Quarterly revenue, adjusted EBITDA, margin charts, AI thesis, and 5-year outlook.",
     href: "/research/pins-7-year-fundamental-analysis",
@@ -249,11 +246,6 @@ const REPORTS = [
     title: "Salesforce (CRM) 15-Year Fundamental Analysis",
     description: "Agentforce AI thesis, Data Cloud, and margin expansion analysis.",
     href: "/research/crm-15-year-fundamental-analysis",
-  },
-  {
-    title: "Oracle (ORCL) 15-Year Fundamental Analysis",
-    description: "OCI growth, AI infrastructure thesis, balance sheet analysis, and 10-year outlook.",
-    href: "/research/oracle-15-year-fundamental-analysis",
   },
   {
     title: "Pinterest (PINS) 7-Year Fundamental Analysis",
