@@ -102,6 +102,8 @@ Core fields:
 - Cash and equivalents
 - Total assets
 - Total liabilities
+- Total interest-bearing borrowings (current and noncurrent; separately disclose lease liabilities)
+- Cash, equivalents and reported marketable investments, with scope and net debt reconciliation
 - Long-term debt
 - Shareholder equity
 - Diluted shares
@@ -146,6 +148,13 @@ Output:
 - `quarterlyFinancials.ts`
 
 ## Phase 4: Company-Specific Operating Metrics
+
+Annual and quarterly balance-sheet tables must also show period-end parent
+book equity, total assets, current debt, noncurrent debt, total debt, cash and
+equivalents, investments and their combined total. Separate restricted cash,
+strategic investments and lease liabilities; do not double-count overlapping
+investment or borrowing tags. Calculate net debt using the disclosed liquidity
+definition and leave missing components unavailable rather than assuming zero.
 
 Add the operating metrics that actually explain the company.
 
