@@ -1,6 +1,8 @@
 import { reports as semiconductorReports } from "./_semiconductor-fundamentals/data";
 
 const REPORTS = [
+  {title:"ServiceNow (NOW) Complete Fundamental Analysis",description:"Q3 2026 results, workflow economics, historical financials, reverse DCF and five- and ten-year return scenarios.",href:"/research/servicenow-complete-fundamental-analysis"},
+  {title:"ServiceNow（NOW）完整基本面研究",description:"2026 年 Q3 财报、工作流经济模型、历史财务、反向 DCF 与五年和十年投资回报。",href:"/research/servicenow-complete-fundamental-analysis/zh"},
   {
     title: "NVIDIA (NVDA) at $123.62 — How Much Growth Is Priced In?",
     description: "A December 2026 cash-flow valuation of NVIDIA with FY2028–32 forecasts, customer financing, supplier commitments and three investment scenarios.",
@@ -219,11 +221,6 @@ const REPORTS = [
     href: "/research/oracle-15-year-fundamental-analysis",
   },
   {
-    title: "ServiceNow (NOW) 15-Year Fundamental Analysis",
-    description: "AI workflow operating system thesis, EBITDA expansion, and enterprise moat analysis.",
-    href: "/research/now-15-year-fundamental-analysis",
-  },
-  {
     title: "Pinterest (PINS) 7-Year Fundamental Analysis",
     description: "Quarterly revenue, adjusted EBITDA, margin charts, AI thesis, and 5-year outlook.",
     href: "/research/pins-7-year-fundamental-analysis",
@@ -257,11 +254,6 @@ const REPORTS = [
     title: "Oracle (ORCL) 15-Year Fundamental Analysis",
     description: "OCI growth, AI infrastructure thesis, balance sheet analysis, and 10-year outlook.",
     href: "/research/oracle-15-year-fundamental-analysis",
-  },
-  {
-    title: "ServiceNow (NOW) 15-Year Fundamental Analysis",
-    description: "AI workflow operating system thesis, EBITDA expansion, and enterprise moat analysis.",
-    href: "/research/now-15-year-fundamental-analysis",
   },
   {
     title: "Pinterest (PINS) 7-Year Fundamental Analysis",
