@@ -1,0 +1,3534 @@
+{
+  "ticker": "NBIS",
+  "cutoff": "2026-12-18",
+  "annual": [
+    {
+      "fy": 2022,
+      "q": 0,
+      "end": "2022-12-31",
+      "revenue": 13.5,
+      "op": -158,
+      "net": null,
+      "eps": null,
+      "ocf": null,
+      "capex": null,
+      "sbc": null,
+      "assets": null,
+      "equity": null,
+      "shares": null,
+      "cash": null,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": 406.3,
+      "leaseC": 155.9,
+      "leaseL": 250.4,
+      "financeLease": null,
+      "preferred": null,
+      "interest": 48.3,
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000155837023006319/yndx-20221231x20f.htm",
+      "facts": {
+        "revenue": {
+          "v": 13.5,
+          "tag": "Revenues",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -158,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": 745.6,
+          "tag": "NetIncomeLoss",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": 1.59,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 697,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 14.6,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 9.6,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 8768,
+          "tag": "Assets",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 4497,
+          "tag": "StockholdersEquity",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 288.5,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": {
+          "v": 95.9,
+          "tag": "EquitySecuritiesFVNINoncurrent",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "debtCurrent": {
+          "v": 302.9,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 424.9,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 727.8,
+          "tag": "LongTermDebt",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 406.3,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 155.9,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 250.4,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 340.8,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": {
+          "v": 48.3,
+          "tag": "InterestExpense",
+          "accession": "0001558370-23-006319",
+          "filed": "2023-04-20",
+          "ns": "us-gaap"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": null,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2023,
+      "q": 0,
+      "end": "2023-12-31",
+      "revenue": 9.8,
+      "op": -285.7,
+      "net": null,
+      "eps": null,
+      "ocf": null,
+      "capex": null,
+      "sbc": null,
+      "assets": null,
+      "equity": null,
+      "shares": null,
+      "cash": null,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": 19.4,
+      "leaseC": 9.7,
+      "leaseL": 9.7,
+      "financeLease": null,
+      "preferred": null,
+      "interest": 121.1,
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000155837025005991/nbis-20241231x20f.htm",
+      "facts": {
+        "revenue": {
+          "v": 9.8,
+          "tag": "Revenues",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -285.7,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": 241.3,
+          "tag": "NetIncomeLoss",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": 0.65,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 829.8,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 82.9,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 28.8,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 8755.1,
+          "tag": "Assets",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 3293.7,
+          "tag": "StockholdersEquity",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 110.7,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": {
+          "v": 90.7,
+          "tag": "EquitySecuritiesFVNINoncurrent",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "debtCurrent": {
+          "v": 6.8,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 551.2,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001558370-24-005891",
+          "filed": "2024-04-26",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 1577.5,
+          "tag": "LongTermDebt",
+          "accession": "0001558370-24-005891",
+          "filed": "2024-04-26",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 19.4,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 9.7,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 9.7,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 353.4,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001558370-24-005891",
+          "filed": "2024-04-26",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": {
+          "v": 121.1,
+          "tag": "InterestExpense",
+          "accession": "0001558370-24-005891",
+          "filed": "2024-04-26",
+          "ns": "us-gaap"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": null,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2024,
+      "q": 0,
+      "end": "2024-12-31",
+      "revenue": 91.5,
+      "op": -399.6,
+      "net": -641.4,
+      "eps": -2.28,
+      "ocf": 245.6,
+      "capex": 807.5,
+      "sbc": 54.5,
+      "assets": 3548.6,
+      "equity": 3253.7,
+      "shares": 235.7536,
+      "cash": 2434.7,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 90.7,
+      "debtCurrent": 6.1,
+      "debtLong": 0,
+      "debtCombined": null,
+      "lease": 43.4,
+      "leaseC": 13.1,
+      "leaseL": 30.3,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+      "facts": {
+        "revenue": {
+          "v": 91.5,
+          "tag": "Revenues",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -399.6,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -641.4,
+          "tag": "NetIncomeLoss",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -2.28,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 245.6,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 807.5,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 54.5,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 3548.6,
+          "tag": "Assets",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 3253.7,
+          "tag": "StockholdersEquity",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "shares": {
+          "v": 235.7536,
+          "tag": "CommonStockSharesOutstanding",
+          "accession": "0001558370-25-005991",
+          "filed": "2025-04-30",
+          "ns": "us-gaap"
+        },
+        "cash": {
+          "v": 2434.7,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm"
+        },
+        "investmentLong": null,
+        "strategic": {
+          "v": 90.7,
+          "tag": "EquitySecuritiesFVNINoncurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "debtCurrent": {
+          "v": 6.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "debtCombined": null,
+        "lease": {
+          "v": 43.4,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 13.1,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 30.3,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -561.9,
+      "debt": 6.1,
+      "liquid": 2434.7,
+      "netDebt": -2428.6
+    },
+    {
+      "fy": 2025,
+      "q": 0,
+      "end": "2025-12-31",
+      "revenue": 529.8,
+      "op": -611.7,
+      "net": 82.5,
+      "eps": 0.33,
+      "ocf": 384.8,
+      "capex": 4066,
+      "sbc": 83.2,
+      "assets": 12430.6,
+      "equity": 4594,
+      "shares": 253.016971,
+      "cash": 3678.1,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 836.6,
+      "debtCurrent": 24.5,
+      "debtLong": 4103.2,
+      "debtCombined": 4103.2,
+      "lease": 845.4,
+      "leaseC": 84.9,
+      "leaseL": 760.5,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+      "facts": {
+        "revenue": {
+          "v": 529.8,
+          "tag": "Revenues",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -611.7,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": 82.5,
+          "tag": "NetIncomeLoss",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": 0.33,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 384.8,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 4066,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 83.2,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 12430.6,
+          "tag": "Assets",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 4594,
+          "tag": "StockholdersEquity",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "shares": {
+          "v": 253.016971,
+          "tag": "CommonStockSharesOutstanding",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "cash": {
+          "v": 3678.1,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm"
+        },
+        "investmentLong": null,
+        "strategic": {
+          "v": 836.6,
+          "tag": "EquitySecuritiesFVNINoncurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "debtCurrent": {
+          "v": 24.5,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 4103.2,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 4103.2,
+          "tag": "LongTermDebt",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 845.4,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 84.9,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 760.5,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -3681.2,
+      "debt": 4127.7,
+      "liquid": 3678.1,
+      "netDebt": 449.5999999999999
+    }
+  ],
+  "quarterly": [
+    {
+      "fy": 2024,
+      "q": 4,
+      "end": "2024-12-31",
+      "revenue": 35.2,
+      "op": -136.5,
+      "net": -133.2,
+      "eps": null,
+      "ocf": -74.6,
+      "capex": 417.5,
+      "sbc": 40.5,
+      "assets": 3548.6,
+      "equity": 3253.7,
+      "shares": 235.7536,
+      "cash": 2434.7,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 90.7,
+      "debtCurrent": 6.1,
+      "debtLong": 0,
+      "debtCombined": null,
+      "lease": 43.4,
+      "leaseC": 13.1,
+      "leaseL": 30.3,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm",
+      "facts": {
+        "revenue": {
+          "v": 35.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "op": {
+          "v": -136.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "net": {
+          "v": -133.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "eps": {
+          "v": null,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "ocf": {
+          "v": -74.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "capex": {
+          "v": 417.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "sbc": {
+          "v": 40.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "assets": {
+          "v": 3548.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "equity": {
+          "v": 3253.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "shares": {
+          "v": 235.7536,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "cash": {
+          "v": 2434.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "investmentLong": null,
+        "strategic": {
+          "v": 90.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "debtCurrent": {
+          "v": 6.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "debtCombined": null,
+        "lease": {
+          "v": 43.4,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 13.1,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 30.3,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -492.1,
+      "debt": 6.1,
+      "liquid": 2434.7,
+      "netDebt": -2428.6
+    },
+    {
+      "revenue": 50.9,
+      "op": -120.3,
+      "net": -113.5,
+      "eps": -0.44,
+      "ocf": -197.5,
+      "capex": 543.9,
+      "sbc": 17.5,
+      "assets": 3436.5,
+      "equity": 3161.3,
+      "shares": null,
+      "cash": 1447,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 90.7,
+      "debtCurrent": 6.2,
+      "debtLong": 0,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "fy": 2025,
+      "q": 1,
+      "end": "2025-03-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm",
+      "facts": {
+        "assets": {
+          "v": 3436.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm"
+        },
+        "equity": {
+          "v": 3161.3,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm"
+        },
+        "cash": {
+          "v": 1447,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm"
+        },
+        "debtCurrent": {
+          "v": 6.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm"
+        },
+        "strategic": {
+          "v": 90.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm"
+        },
+        "revenue": {
+          "v": 50.9,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "op": {
+          "v": -120.3,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "net": {
+          "v": -113.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "eps": {
+          "v": -0.44,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "ocf": {
+          "v": -197.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "capex": {
+          "v": 543.9,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "sbc": {
+          "v": 17.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "shares": {
+          "v": null,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-1.htm"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -741.4,
+      "debt": 6.2,
+      "liquid": 1447,
+      "netDebt": -1440.8
+    },
+    {
+      "revenue": 105.1,
+      "op": -111.2,
+      "net": 584.4,
+      "eps": 2.05,
+      "ocf": -171.6,
+      "capex": 510.6,
+      "sbc": 14.7,
+      "assets": 5096.6,
+      "equity": 3775.5,
+      "shares": null,
+      "cash": 1679.3,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 835.1,
+      "debtCurrent": 8,
+      "debtLong": 978.2,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "fy": 2025,
+      "q": 2,
+      "end": "2025-06-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm",
+      "facts": {
+        "assets": {
+          "v": 5096.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "equity": {
+          "v": 3775.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "cash": {
+          "v": 1679.3,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "debtCurrent": {
+          "v": 8,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 978.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "strategic": {
+          "v": 835.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "revenue": {
+          "v": 105.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "op": {
+          "v": -111.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "net": {
+          "v": 584.4,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "eps": {
+          "v": 2.05,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "ocf": {
+          "v": -171.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "capex": {
+          "v": 510.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "sbc": {
+          "v": 14.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "shares": {
+          "v": null,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_ex99-1.htm"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -682.2,
+      "debt": 986.2,
+      "liquid": 1679.3,
+      "netDebt": -693.0999999999999
+    },
+    {
+      "revenue": 146.1,
+      "op": -130.2,
+      "net": -119.6,
+      "eps": -0.5,
+      "ocf": -80.6,
+      "capex": 955.5,
+      "sbc": 26.1,
+      "assets": 10102.2,
+      "equity": 4810.8,
+      "shares": null,
+      "cash": 4794.8,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 835.1,
+      "debtCurrent": 16,
+      "debtLong": 4090.8,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "fy": 2025,
+      "q": 3,
+      "end": "2025-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm",
+      "facts": {
+        "assets": {
+          "v": 10102.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "equity": {
+          "v": 4810.8,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "cash": {
+          "v": 4794.8,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "debtCurrent": {
+          "v": 16,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 4090.8,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "strategic": {
+          "v": 835.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "revenue": {
+          "v": 146.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "op": {
+          "v": -130.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "net": {
+          "v": -119.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "eps": {
+          "v": -0.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "ocf": {
+          "v": -80.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "capex": {
+          "v": 955.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "sbc": {
+          "v": 26.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "shares": {
+          "v": null,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -1036.1,
+      "debt": 4106.8,
+      "liquid": 4794.8,
+      "netDebt": -688
+    },
+    {
+      "fy": 2025,
+      "q": 4,
+      "end": "2025-12-31",
+      "revenue": 227.7,
+      "op": -234.5,
+      "net": -249.6,
+      "eps": null,
+      "ocf": 834.3,
+      "capex": 2056,
+      "sbc": 24.9,
+      "assets": 12430.6,
+      "equity": 4594,
+      "shares": 253.016971,
+      "cash": 3678.1,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 836.6,
+      "debtCurrent": 24.5,
+      "debtLong": 4103.2,
+      "debtCombined": 4103.2,
+      "lease": 845.4,
+      "leaseC": 84.9,
+      "leaseL": 760.5,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm",
+      "facts": {
+        "revenue": {
+          "v": 227.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "op": {
+          "v": -234.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "net": {
+          "v": -249.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "eps": {
+          "v": null,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "ocf": {
+          "v": 834.3,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "capex": {
+          "v": 2056,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "sbc": {
+          "v": 24.9,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "assets": {
+          "v": 12430.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "equity": {
+          "v": 4594,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "shares": {
+          "v": 253.016971,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "cash": {
+          "v": 3678.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "investmentLong": null,
+        "strategic": {
+          "v": 836.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "debtCurrent": {
+          "v": 24.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 4103.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm"
+        },
+        "debtCombined": {
+          "v": 4103.2,
+          "tag": "LongTermDebt",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 845.4,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 84.9,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 760.5,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001104659-26-052948",
+          "filed": "2026-04-30",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -1221.7,
+      "debt": 4127.7,
+      "liquid": 3678.1,
+      "netDebt": 449.5999999999999
+    },
+    {
+      "revenue": 399,
+      "op": -128,
+      "net": 621.2,
+      "eps": 2.11,
+      "ocf": 2258,
+      "capex": 2472.9,
+      "sbc": 35.3,
+      "assets": 22303.3,
+      "equity": 7240.9,
+      "shares": null,
+      "cash": 9298.2,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 1614.1,
+      "debtCurrent": 18.4,
+      "debtLong": 8432,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "fy": 2026,
+      "q": 1,
+      "end": "2026-03-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm",
+      "facts": {
+        "assets": {
+          "v": 22303.3,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "equity": {
+          "v": 7240.9,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "cash": {
+          "v": 9298.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "debtCurrent": {
+          "v": 18.4,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 8432,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "strategic": {
+          "v": 1614.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "revenue": {
+          "v": 399,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "op": {
+          "v": -128,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "net": {
+          "v": 621.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "eps": {
+          "v": 2.11,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "ocf": {
+          "v": 2258,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "capex": {
+          "v": 2472.9,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "sbc": {
+          "v": 35.3,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "shares": {
+          "v": null,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -214.9000000000001,
+      "debt": 8450.4,
+      "liquid": 9298.2,
+      "netDebt": -847.8000000000011
+    },
+    {
+      "revenue": 582.3,
+      "op": -175.9,
+      "net": -190.4,
+      "eps": -0.68,
+      "ocf": 2246.1,
+      "capex": 5657.4,
+      "sbc": 102.5,
+      "assets": 27961.5,
+      "equity": 10339.5,
+      "shares": null,
+      "cash": 8042.1,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 1606.7,
+      "debtCurrent": 46.7,
+      "debtLong": 8499,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "fy": 2026,
+      "q": 2,
+      "end": "2026-06-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm",
+      "facts": {
+        "assets": {
+          "v": 27961.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "equity": {
+          "v": 10339.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "cash": {
+          "v": 8042.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "debtCurrent": {
+          "v": 46.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 8499,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "strategic": {
+          "v": 1606.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "revenue": {
+          "v": 582.3,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "op": {
+          "v": -175.9,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "net": {
+          "v": -190.4,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "eps": {
+          "v": -0.68,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "ocf": {
+          "v": 2246.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "capex": {
+          "v": 5657.4,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "sbc": {
+          "v": 102.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "shares": {
+          "v": null,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -3411.2999999999997,
+      "debt": 8545.7,
+      "liquid": 8042.1,
+      "netDebt": 503.60000000000036
+    },
+    {
+      "revenue": 980.8,
+      "op": 50.4,
+      "net": -37.5,
+      "eps": -0.13,
+      "ocf": -273,
+      "capex": 7300.4,
+      "sbc": 58.7,
+      "assets": 38744.1,
+      "equity": 12298.2,
+      "shares": 292.902405,
+      "cash": 7425.6,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": 1603.9,
+      "debtCurrent": 187.5,
+      "debtLong": 14003.3,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "fy": 2026,
+      "q": 3,
+      "end": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm",
+      "facts": {
+        "assets": {
+          "v": 38744.1,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "equity": {
+          "v": 12298.2,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "cash": {
+          "v": 7425.6,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "debtCurrent": {
+          "v": 187.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "debtLong": {
+          "v": 14003.3,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "strategic": {
+          "v": 1603.9,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "revenue": {
+          "v": 980.8,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "op": {
+          "v": 50.4,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "net": {
+          "v": -37.5,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "eps": {
+          "v": -0.13,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "ocf": {
+          "v": -273,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "capex": {
+          "v": 7300.4,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "sbc": {
+          "v": 58.7,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "shares": {
+          "v": 292.902405,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -7573.4,
+      "debt": 14190.8,
+      "liquid": 7425.6,
+      "netDebt": 6765.199999999999
+    }
+  ],
+  "filings": [
+    {
+      "accession": "0001104659-26-126238",
+      "form": "6-K",
+      "end": "2026-11-12",
+      "filed": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-20261112x6k.htm"
+    },
+    {
+      "accession": "0001104659-26-126008",
+      "form": "6-K",
+      "end": "2026-11-12",
+      "filed": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-117978",
+      "form": "6-K",
+      "end": "2026-10-22",
+      "filed": "2026-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-112824",
+      "form": "6-K",
+      "end": "2026-10-01",
+      "filed": "2026-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926112824/tm2626792d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-105749",
+      "form": "6-K",
+      "end": "2026-09-08",
+      "filed": "2026-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926105749/tm2624958d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-101076",
+      "form": "6-K",
+      "end": "2026-08-26",
+      "filed": "2026-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926101076/tm2624077d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-100347",
+      "form": "6-K",
+      "end": "2026-08-24",
+      "filed": "2026-08-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-098924",
+      "form": "6-K",
+      "end": "2026-08-20",
+      "filed": "2026-08-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098924/tm2623617d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-098590",
+      "form": "6-K",
+      "end": "2026-08-19",
+      "filed": "2026-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098590/tm2623513d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-094844",
+      "form": "6-K",
+      "end": "2026-08-12",
+      "filed": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812x6k.htm"
+    },
+    {
+      "accession": "0001104659-26-094568",
+      "form": "6-K",
+      "end": "2026-08-12",
+      "filed": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-087080",
+      "form": "6-K",
+      "end": "2026-07-27",
+      "filed": "2026-07-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926087080/tm2621374d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-084452",
+      "form": "6-K",
+      "end": "2026-07-17",
+      "filed": "2026-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-074352",
+      "form": "6-K",
+      "end": "2026-06-16",
+      "filed": "2026-06-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926074352/tm2618059d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-064092",
+      "form": "6-K",
+      "end": "2026-03-31",
+      "filed": "2026-05-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331x6k.htm"
+    },
+    {
+      "accession": "0001104659-26-059872",
+      "form": "6-K",
+      "end": "2026-05-13",
+      "filed": "2026-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-053464",
+      "form": "6-K",
+      "end": "2026-05-01",
+      "filed": "2026-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926053464/tm2613296d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-052948",
+      "form": "20-F",
+      "end": "2025-12-31",
+      "filed": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm"
+    },
+    {
+      "accession": "0001104659-26-032735",
+      "form": "6-K",
+      "end": "2026-03-20",
+      "filed": "2026-03-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926032735/tm268409d4_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-029863",
+      "form": "6-K",
+      "end": "2026-03-18",
+      "filed": "2026-03-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029863/tm268409d3_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-029074",
+      "form": "6-K",
+      "end": "2026-03-17",
+      "filed": "2026-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029074/tm268409d2_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-027886",
+      "form": "6-K",
+      "end": "2026-03-16",
+      "filed": "2026-03-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-026163",
+      "form": "6-K",
+      "end": "2026-03-11",
+      "filed": "2026-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926026163/tm268532d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-013947",
+      "form": "6-K",
+      "end": "2026-02-12",
+      "filed": "2026-02-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013947/tm266173d2_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-013946",
+      "form": "6-K",
+      "end": "2026-02-12",
+      "filed": "2026-02-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-26-012492",
+      "form": "6-K",
+      "end": "2026-02-10",
+      "filed": "2026-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926012492/tm265786d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-110831",
+      "form": "6-K",
+      "end": "2025-11-13",
+      "filed": "2025-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110831/tm2531034d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-110028",
+      "form": "6-K",
+      "end": "2025-11-12",
+      "filed": "2025-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925110028/tm2530882d3_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-109806",
+      "form": "6-K",
+      "end": "2025-11-12",
+      "filed": "2025-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-109803",
+      "form": "6-K",
+      "end": "2025-11-12",
+      "filed": "2025-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109803/tm2530882d2_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-101520",
+      "form": "6-K",
+      "end": "2025-10-22",
+      "filed": "2025-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925101520/tm2529289d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-091939",
+      "form": "6-K",
+      "end": "2025-09-22",
+      "filed": "2025-09-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925091939/tm2526625d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-089969",
+      "form": "6-K",
+      "end": "2025-09-15",
+      "filed": "2025-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_6k.htm"
+    },
+    {
+      "accession": "0001410578-25-002149",
+      "form": "6-K",
+      "end": "2025-09-11",
+      "filed": "2025-09-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000141057825002149/tm2525503d8_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-088860",
+      "form": "6-K",
+      "end": "2025-09-10",
+      "filed": "2025-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088860/tm2525580d2_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-088312",
+      "form": "6-K",
+      "end": "2025-09-08",
+      "filed": "2025-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-081649",
+      "form": "6-K",
+      "end": "2025-08-22",
+      "filed": "2025-08-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925081649/tm2524116d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-075028",
+      "form": "6-K",
+      "end": "2025-08-07",
+      "filed": "2025-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925075028/tm2522866d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-070330",
+      "form": "6-K",
+      "end": "2025-07-24",
+      "filed": "2025-07-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925070330/tm2521636d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-066935",
+      "form": "6-K",
+      "end": "2025-07-10",
+      "filed": "2025-07-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925066935/tm2520527d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-056817",
+      "form": "6-K",
+      "end": "2025-06-05",
+      "filed": "2025-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925056817/tm2517269d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-055197",
+      "form": "6-K",
+      "end": "2025-06-02",
+      "filed": "2025-06-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925055197/tm2516825d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-054826",
+      "form": "6-K",
+      "end": "2025-05-30",
+      "filed": "2025-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925054826/tm2516622d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-053454",
+      "form": "6-K",
+      "end": "2025-05-28",
+      "filed": "2025-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925053454/tm2516359d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-050975",
+      "form": "6-K",
+      "end": "2025-05-20",
+      "filed": "2025-05-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-045373",
+      "form": "6-K",
+      "end": "2025-05-07",
+      "filed": "2025-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925045373/tm2514304d1_6k.htm"
+    },
+    {
+      "accession": "0001558370-25-005991",
+      "form": "20-F",
+      "end": "2024-12-31",
+      "filed": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000155837025005991/nbis-20241231x20f.htm"
+    },
+    {
+      "accession": "0001104659-25-042228",
+      "form": "6-K",
+      "end": "2025-04-30",
+      "filed": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925042228/tm2513666d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-25-015480",
+      "form": "6-K",
+      "end": "2025-02-20",
+      "filed": "2025-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925015480/tm257185d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-127844",
+      "form": "6-K",
+      "end": "2024-12-12",
+      "filed": "2024-12-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924127844/tm2430552d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-124570",
+      "form": "6-K",
+      "end": "2024-12-02",
+      "filed": "2024-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924124570/tm2429858d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-120402",
+      "form": "6-K",
+      "end": "2024-11-19",
+      "filed": "2024-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924120402/tm2428871d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-112875",
+      "form": "6-K",
+      "end": "2024-10-31",
+      "filed": "2024-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924112875/tm2427209d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-110042",
+      "form": "6-K",
+      "end": "2024-10-21",
+      "filed": "2024-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924110042/tm2426559d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-109850",
+      "form": "6-K",
+      "end": "2024-10-18",
+      "filed": "2024-10-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109850/tm2426436d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-109545",
+      "form": "6-K",
+      "end": "2024-10-17",
+      "filed": "2024-10-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924109545/tm2426436d2_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-108214",
+      "form": "6-K",
+      "end": "2024-10-14",
+      "filed": "2024-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924108214/tm2426124d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-106931",
+      "form": "6-K",
+      "end": "2024-10-08",
+      "filed": "2024-10-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924106931/tm2425817d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-105281",
+      "form": "6-K",
+      "end": "2024-10-02",
+      "filed": "2024-10-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924105281/tm2425437d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-102674",
+      "form": "6-K",
+      "end": "2024-09-25",
+      "filed": "2024-09-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924102674/tm2424761d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-097131",
+      "form": "6-K",
+      "end": "2024-09-05",
+      "filed": "2024-09-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924097131/tm2423432d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-091086",
+      "form": "6-K",
+      "end": "2024-08-20",
+      "filed": "2024-08-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924091086/tm2422149d1_6k.htm"
+    },
+    {
+      "accession": "0001104659-24-090313",
+      "form": "6-K",
+      "end": "2024-08-16",
+      "filed": "2024-08-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924090313/tm2421897d1_6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000026",
+      "form": "6-K",
+      "end": "2024-08-07",
+      "filed": "2024-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000026/tmb-20240807x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000024",
+      "form": "6-K",
+      "end": "2024-06-30",
+      "filed": "2024-08-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000024/tmb-20240630x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000022",
+      "form": "6-K",
+      "end": "2024-07-18",
+      "filed": "2024-07-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000022/tmb-20240718x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000020",
+      "form": "6-K",
+      "end": "2024-07-16",
+      "filed": "2024-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000020/tmb-20240716x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000018",
+      "form": "6-K",
+      "end": "2024-07-15",
+      "filed": "2024-07-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000018/yndx-20240715x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000016",
+      "form": "6-K",
+      "end": "2024-05-23",
+      "filed": "2024-05-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000016/tmb-20240523x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000014",
+      "form": "6-K",
+      "end": "2024-05-17",
+      "filed": "2024-05-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000014/yndx-20240517x6k.htm"
+    },
+    {
+      "accession": "0001558370-24-005891",
+      "form": "20-F",
+      "end": "2023-12-31",
+      "filed": "2024-04-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000155837024005891/yndx-20231231x20f.htm"
+    },
+    {
+      "accession": "0001513845-24-000012",
+      "form": "6-K",
+      "end": "2024-03-31",
+      "filed": "2024-04-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000012/yndx-20240331x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000010",
+      "form": "6-K",
+      "end": "2024-03-28",
+      "filed": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000010/yndx-20240328x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000008",
+      "form": "6-K",
+      "end": "2024-03-07",
+      "filed": "2024-03-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000008/yndx-20240307x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000006",
+      "form": "6-K",
+      "end": "2024-03-04",
+      "filed": "2024-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000006/yndx-20240304x6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000004",
+      "form": "6-K",
+      "end": "2023-12-31",
+      "filed": "2024-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000004/yndx-20231231x6k.htm"
+    },
+    {
+      "accession": "0001104659-24-011955",
+      "form": "6-K",
+      "end": "2024-02-08",
+      "filed": "2024-02-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465924011955/tm245327d1_6k.htm"
+    },
+    {
+      "accession": "0001513845-24-000002",
+      "form": "6-K",
+      "end": "2024-02-05",
+      "filed": "2024-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384524000002/yndx-20240205x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000044",
+      "form": "6-K",
+      "end": "2023-09-30",
+      "filed": "2023-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000044/yndx-20230930x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000041",
+      "form": "6-K",
+      "end": "2023-09-30",
+      "filed": "2023-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000041/yndx-20230930x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000038",
+      "form": "6-K",
+      "end": "2023-06-30",
+      "filed": "2023-08-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000038/yndx-20230630x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000035",
+      "form": "6-K",
+      "end": "2023-06-30",
+      "filed": "2023-07-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000035/yndx-20230630x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000032",
+      "form": "6-K",
+      "end": "2023-06-30",
+      "filed": "2023-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000032/tmb-20230630x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000029",
+      "form": "6-K",
+      "end": "2023-06-30",
+      "filed": "2023-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000029/yndx-20230630x6k.htm"
+    },
+    {
+      "accession": "0001104659-23-069784",
+      "form": "6-K",
+      "end": "2023-06-09",
+      "filed": "2023-06-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465923069784/tm2318284d1_6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000026",
+      "form": "6-K",
+      "end": "2023-06-08",
+      "filed": "2023-06-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000026/yndx-20230608x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000023",
+      "form": "6-K",
+      "end": "2023-05-25",
+      "filed": "2023-05-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000023/yndx-20230525x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000021",
+      "form": "6-K",
+      "end": "2023-03-31",
+      "filed": "2023-05-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000021/yndx-20230331x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000019",
+      "form": "6-K",
+      "end": "2023-05-16",
+      "filed": "2023-05-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000019/tmb-20230516x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000017",
+      "form": "6-K",
+      "end": "2023-04-28",
+      "filed": "2023-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000017/tmb-20230428x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000015",
+      "form": "6-K",
+      "end": "2023-03-31",
+      "filed": "2023-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000015/yndx-20230331x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000013",
+      "form": "6-K",
+      "end": "2023-04-21",
+      "filed": "2023-04-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000013/yndx-20230421x6k.htm"
+    },
+    {
+      "accession": "0001558370-23-006319",
+      "form": "20-F",
+      "end": "2022-12-31",
+      "filed": "2023-04-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000155837023006319/yndx-20221231x20f.htm"
+    },
+    {
+      "accession": "0001513845-23-000011",
+      "form": "6-K",
+      "end": "2023-03-21",
+      "filed": "2023-03-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000011/yndx-20230321x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000009",
+      "form": "6-K",
+      "end": "2023-03-15",
+      "filed": "2023-03-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000009/yndx-20230315x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000007",
+      "form": "6-K",
+      "end": "2023-03-06",
+      "filed": "2023-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000007/yndx-20230306x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000005",
+      "form": "6-K",
+      "end": "2023-02-15",
+      "filed": "2023-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000005/yndx-20230215x6k.htm"
+    },
+    {
+      "accession": "0001513845-23-000002",
+      "form": "6-K",
+      "end": "2023-01-31",
+      "filed": "2023-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384523000002/yndx-20230131x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000061",
+      "form": "6-K",
+      "end": "2022-12-22",
+      "filed": "2022-12-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000061/tmb-20221222x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000059",
+      "form": "6-K",
+      "end": "2022-12-07",
+      "filed": "2022-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000059/tmb-20221207x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000057",
+      "form": "6-K",
+      "end": "2022-11-25",
+      "filed": "2022-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000057/yndx-20221125x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000055",
+      "form": "6-K",
+      "end": "2022-09-30",
+      "filed": "2022-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000055/yndx-20220930x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000053",
+      "form": "6-K",
+      "end": "2022-09-30",
+      "filed": "2022-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000053/yndx-20220930x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000051",
+      "form": "6-K",
+      "end": "2022-09-13",
+      "filed": "2022-09-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000051/yndx-20220913x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000049",
+      "form": "6-K",
+      "end": "2022-09-12",
+      "filed": "2022-09-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000049/yndx-20220912x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000047",
+      "form": "6-K",
+      "end": "2022-06-30",
+      "filed": "2022-08-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000047/yndx-20220630x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000045",
+      "form": "6-K",
+      "end": "2022-08-23",
+      "filed": "2022-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000045/yndx-20220823x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000043",
+      "form": "6-K",
+      "end": "2022-08-15",
+      "filed": "2022-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000043/yndx-20220815x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000040",
+      "form": "6-K",
+      "end": "2022-06-30",
+      "filed": "2022-07-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000040/yndx-20220630x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000038",
+      "form": "6-K",
+      "end": "2022-06-23",
+      "filed": "2022-06-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000038/yndx-20220623x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000036",
+      "form": "6-K",
+      "end": "2022-06-22",
+      "filed": "2022-06-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000036/yndx-20220622x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000034",
+      "form": "6-K",
+      "end": "2022-06-20",
+      "filed": "2022-06-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000034/yndx-20220620x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000032",
+      "form": "6-K",
+      "end": "2022-06-16",
+      "filed": "2022-06-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000032/yndx-20220616x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000030",
+      "form": "6-K",
+      "end": "2022-06-10",
+      "filed": "2022-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000030/yndx-20220610x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000028",
+      "form": "6-K",
+      "end": "2022-06-06",
+      "filed": "2022-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000028/yndx-20220606x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000026",
+      "form": "6-K",
+      "end": "2022-06-03",
+      "filed": "2022-06-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000026/yndx-20220603x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000024",
+      "form": "6-K",
+      "end": "2022-06-01",
+      "filed": "2022-06-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000024/yndx-20220601x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000022",
+      "form": "6-K",
+      "end": "2022-03-31",
+      "filed": "2022-05-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000022/yndx-20220331x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000020",
+      "form": "6-K",
+      "end": "2022-04-29",
+      "filed": "2022-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000020/yndx-20220429x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000018",
+      "form": "6-K",
+      "end": "2022-04-28",
+      "filed": "2022-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000018/yndx-20220428x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000016",
+      "form": "6-K",
+      "end": "2022-03-31",
+      "filed": "2022-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000016/yndx-20220331x6k.htm"
+    },
+    {
+      "accession": "0001558370-22-005654",
+      "form": "20-F",
+      "end": "2021-12-31",
+      "filed": "2022-04-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000155837022005654/yndx-20211231x20f.htm"
+    },
+    {
+      "accession": "0001513845-22-000014",
+      "form": "6-K",
+      "end": "2022-03-18",
+      "filed": "2022-03-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000014/yndx-20220318x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000012",
+      "form": "6-K",
+      "end": "2022-03-15",
+      "filed": "2022-03-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000012/yndx-20220315x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000010",
+      "form": "6-K",
+      "end": "2022-03-07",
+      "filed": "2022-03-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000010/yndx-20220307x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000008",
+      "form": "6-K",
+      "end": "2022-03-07",
+      "filed": "2022-03-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000008/yndx-20220307x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000006",
+      "form": "6-K",
+      "end": "2022-03-03",
+      "filed": "2022-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000006/yndx-20220303x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000004",
+      "form": "6-K",
+      "end": "2022-02-15",
+      "filed": "2022-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000004/yndx-20220215x6k.htm"
+    },
+    {
+      "accession": "0001513845-22-000002",
+      "form": "6-K",
+      "end": "2022-01-20",
+      "filed": "2022-01-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384522000002/yndx-20220120x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000040",
+      "form": "6-K",
+      "end": "2021-12-21",
+      "filed": "2021-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000040/yndx-20211221x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000038",
+      "form": "6-K",
+      "end": "2021-12-06",
+      "filed": "2021-12-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000038/yndx-20211206x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000036",
+      "form": "6-K",
+      "end": "2021-09-30",
+      "filed": "2021-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000036/yndx-20210930x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000034",
+      "form": "6-K",
+      "end": "2021-09-30",
+      "filed": "2021-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000034/yndx-20210930x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000032",
+      "form": "6-K",
+      "end": "2021-08-31",
+      "filed": "2021-08-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000032/yndx-20210831x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000030",
+      "form": "6-K",
+      "end": "2021-06-30",
+      "filed": "2021-08-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000030/yndx-20210630x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000028",
+      "form": "6-K",
+      "end": "2021-07-28",
+      "filed": "2021-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000028/yndx-20210728x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000026",
+      "form": "6-K",
+      "end": "2021-03-31",
+      "filed": "2021-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000026/yndx-20210331x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000024",
+      "form": "6-K",
+      "end": "2021-06-28",
+      "filed": "2021-06-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000024/yndx-20210628x6k.htm"
+    },
+    {
+      "accession": "0001104659-21-079290",
+      "form": "6-K",
+      "end": "2021-06-10",
+      "filed": "2021-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465921079290/tm2119383d1_6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000022",
+      "form": "6-K",
+      "end": "2021-05-28",
+      "filed": "2021-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000022/yndx-20210528x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000020",
+      "form": "6-K",
+      "end": "2021-05-19",
+      "filed": "2021-05-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000020/yndx-20210519x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000018",
+      "form": "6-K",
+      "end": "2021-04-29",
+      "filed": "2021-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000018/yndx-20210429x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000016",
+      "form": "6-K",
+      "end": "2021-04-28",
+      "filed": "2021-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000016/yndx-20210428x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000014",
+      "form": "20-F",
+      "end": "2020-12-31",
+      "filed": "2021-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000014/yndx-20201231x20f.htm"
+    },
+    {
+      "accession": "0001513845-21-000010",
+      "form": "6-K",
+      "end": "2021-03-30",
+      "filed": "2021-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000010/yndx-20210330x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000008",
+      "form": "6-K",
+      "end": "2021-03-01",
+      "filed": "2021-03-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000008/yndx-20210301x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000006",
+      "form": "6-K",
+      "end": "2021-02-26",
+      "filed": "2021-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000006/yndx-20210226x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000004",
+      "form": "6-K",
+      "end": "2021-02-16",
+      "filed": "2021-02-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000004/yndx-20210216x6k.htm"
+    },
+    {
+      "accession": "0001513845-21-000002",
+      "form": "6-K",
+      "end": "2021-02-02",
+      "filed": "2021-02-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384521000002/yndx-20210202x6k.htm"
+    },
+    {
+      "accession": "0001104659-20-119942",
+      "form": "6-K",
+      "end": "2020-10-30",
+      "filed": "2020-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465920119942/tm2034678-1_6k.htm"
+    },
+    {
+      "accession": "0001513845-20-000021",
+      "form": "6-K",
+      "end": "2020-10-29",
+      "filed": "2020-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000021/yndx-20201029x6k.htm"
+    },
+    {
+      "accession": "0001513845-20-000019",
+      "form": "6-K",
+      "end": "2020-10-28",
+      "filed": "2020-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000019/yndx-20201028x6k.htm"
+    },
+    {
+      "accession": "0001513845-20-000017",
+      "form": "6-K",
+      "end": "2020-10-16",
+      "filed": "2020-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000017/yndx-20201016x6k.htm"
+    },
+    {
+      "accession": "0001104659-20-114184",
+      "form": "6-K",
+      "end": "2020-10-13",
+      "filed": "2020-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465920114184/tm2033036-1_6k.htm"
+    },
+    {
+      "accession": "0001104659-20-107312",
+      "form": "6-K",
+      "end": "2020-09-22",
+      "filed": "2020-09-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465920107312/a20-31501_16k.htm"
+    },
+    {
+      "accession": "0001104659-20-102631",
+      "form": "6-K",
+      "end": "2020-09-04",
+      "filed": "2020-09-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465920102631/a20-30277_16k.htm"
+    },
+    {
+      "accession": "0001104659-20-090522",
+      "form": "6-K",
+      "end": "2020-08-04",
+      "filed": "2020-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465920090522/a20-26309_16k.htm"
+    },
+    {
+      "accession": "0001513845-20-000015",
+      "form": "6-K",
+      "end": "2020-07-28",
+      "filed": "2020-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000015/yndx-20200728x6k.htm"
+    },
+    {
+      "accession": "0001104659-20-078951",
+      "form": "6-K",
+      "end": "2020-06-29",
+      "filed": "2020-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465920078951/a20-22737_76k.htm"
+    },
+    {
+      "accession": "0001104659-20-076046",
+      "form": "6-K",
+      "end": "2020-06-23",
+      "filed": "2020-06-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465920076046/a20-23100_16k.htm"
+    },
+    {
+      "accession": "0001513845-20-000013",
+      "form": "6-K",
+      "end": "2020-04-28",
+      "filed": "2020-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000013/yndx-20200428x6k.htm"
+    },
+    {
+      "accession": "0001558370-20-003551",
+      "form": "20-F",
+      "end": "2019-12-31",
+      "filed": "2020-04-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000155837020003551/f20-f.htm"
+    },
+    {
+      "accession": "0001513845-20-000010",
+      "form": "6-K",
+      "end": "2020-02-26",
+      "filed": "2020-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000010/yndx-20200226x6k.htm"
+    },
+    {
+      "accession": "0001513845-20-000008",
+      "form": "6-K",
+      "end": "2020-02-25",
+      "filed": "2020-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000008/yndx-20200225x6k.htm"
+    },
+    {
+      "accession": "0001513845-20-000006",
+      "form": "6-K",
+      "end": "2020-02-25",
+      "filed": "2020-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000006/yndx-20200225x6k.htm"
+    },
+    {
+      "accession": "0001513845-20-000004",
+      "form": "6-K",
+      "end": "2020-02-14",
+      "filed": "2020-02-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000004/yndx-20200214x6k.htm"
+    },
+    {
+      "accession": "0001513845-20-000002",
+      "form": "6-K",
+      "end": "2020-01-22",
+      "filed": "2020-01-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384520000002/yndx-20200122x6k.htm"
+    },
+    {
+      "accession": "0001513845-19-000031",
+      "form": "6-K",
+      "end": "2019-12-20",
+      "filed": "2019-12-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000031/yndx-20191220x6k.htm"
+    },
+    {
+      "accession": "0001104659-19-064941",
+      "form": "6-K",
+      "end": "2019-11-18",
+      "filed": "2019-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465919064941/a19-23249_26k.htm"
+    },
+    {
+      "accession": "0001104659-19-064935",
+      "form": "6-K",
+      "end": "2019-11-18",
+      "filed": "2019-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465919064935/a19-23249_16k.htm"
+    },
+    {
+      "accession": "0001513845-19-000029",
+      "form": "6-K",
+      "end": "2019-10-25",
+      "filed": "2019-10-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000029/yndx-20191025x6k.htm"
+    },
+    {
+      "accession": "0001513845-19-000020",
+      "form": "6-K",
+      "end": "2019-07-26",
+      "filed": "2019-07-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000020/yndx-20190726x6k.htm"
+    },
+    {
+      "accession": "0001513845-19-000017",
+      "form": "6-K",
+      "end": "2019-07-15",
+      "filed": "2019-07-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000017/yndx-20190715x6k.htm"
+    },
+    {
+      "accession": "0001513845-19-000015",
+      "form": "6-K",
+      "end": "2019-06-27",
+      "filed": "2019-06-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000015/yndx-20190627x6k.htm"
+    },
+    {
+      "accession": "0001558370-19-005597",
+      "form": "6-K",
+      "end": "2019-06-10",
+      "filed": "2019-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000155837019005597/yndx-20190610x6k.htm"
+    },
+    {
+      "accession": "0001513845-19-000013",
+      "form": "6-K",
+      "end": "2019-05-23",
+      "filed": "2019-05-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000013/yndx-20190523x6k.htm"
+    },
+    {
+      "accession": "0001513845-19-000011",
+      "form": "6-K",
+      "end": "2019-04-25",
+      "filed": "2019-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000011/yndx-20190425x6k.htm"
+    },
+    {
+      "accession": "0001513845-19-000009",
+      "form": "20-F",
+      "end": "2018-12-31",
+      "filed": "2019-04-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000009/yndx-20181231x20f.htm"
+    },
+    {
+      "accession": "0001513845-19-000002",
+      "form": "6-K",
+      "end": "2019-02-15",
+      "filed": "2019-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384519000002/yndx-20190215x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000042",
+      "form": "6-K",
+      "end": "2018-12-28",
+      "filed": "2018-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000042/yndx-20181228x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000040",
+      "form": "6-K",
+      "end": "2018-12-18",
+      "filed": "2018-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000040/yndx-20181218x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000038",
+      "form": "6-K",
+      "end": "2018-12-18",
+      "filed": "2018-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000038/yndx-20181218x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000036",
+      "form": "6-K",
+      "end": "2018-10-29",
+      "filed": "2018-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000036/yndx-20181029x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000033",
+      "form": "6-K",
+      "end": "2018-10-22",
+      "filed": "2018-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000033/yndx-20181022x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000029",
+      "form": "6-K",
+      "end": "2018-07-26",
+      "filed": "2018-07-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000029/yndx-20180726x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000027",
+      "form": "6-K",
+      "end": "2018-06-29",
+      "filed": "2018-06-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000027/yndx-20180629x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000025",
+      "form": "6-K",
+      "end": "2018-06-11",
+      "filed": "2018-06-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000025/yndx-20180611x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000022",
+      "form": "6-K",
+      "end": "2018-06-11",
+      "filed": "2018-06-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000022/yndx-20180611x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000019",
+      "form": "20-F",
+      "end": "2018-05-04",
+      "filed": "2018-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000019/yndx-20180504x20f.htm"
+    },
+    {
+      "accession": "0001513845-18-000017",
+      "form": "6-K",
+      "end": "2018-04-27",
+      "filed": "2018-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000017/yndx-20180427x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000015",
+      "form": "6-K",
+      "end": "2018-04-25",
+      "filed": "2018-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000015/yndx-20180425x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000013",
+      "form": "20-F",
+      "end": "2017-12-31",
+      "filed": "2018-03-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000013/yndx-20171231x20f.htm"
+    },
+    {
+      "accession": "0001513845-18-000005",
+      "form": "6-K",
+      "end": "2018-02-15",
+      "filed": "2018-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000005/yndx-20180215x6k.htm"
+    },
+    {
+      "accession": "0001513845-18-000002",
+      "form": "6-K",
+      "end": "2018-02-07",
+      "filed": "2018-02-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384518000002/yndx-20180207x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000025",
+      "form": "6-K",
+      "end": "2017-12-13",
+      "filed": "2017-12-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000025/yndx-20171213x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000023",
+      "form": "6-K",
+      "end": "2017-11-27",
+      "filed": "2017-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000023/yndx-20171127x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000020",
+      "form": "6-K",
+      "end": "2017-11-22",
+      "filed": "2017-11-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000020/yndx-20171122x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000018",
+      "form": "6-K",
+      "end": "2017-11-01",
+      "filed": "2017-11-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000018/yndx-20171101x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000016",
+      "form": "6-K",
+      "end": "2017-10-24",
+      "filed": "2017-10-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000016/yndx-20171024x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000013",
+      "form": "6-K",
+      "end": "2017-08-09",
+      "filed": "2017-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000013/yndx-20170809x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000011",
+      "form": "6-K",
+      "end": "2017-07-28",
+      "filed": "2017-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000011/yndx-20170728x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000009",
+      "form": "6-K",
+      "end": "2017-07-13",
+      "filed": "2017-07-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000009/yndx-20170713x6k.htm"
+    },
+    {
+      "accession": "0001104659-17-035195",
+      "form": "6-K",
+      "end": "2017-05-25",
+      "filed": "2017-05-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465917035195/a17-14136_16k.htm"
+    },
+    {
+      "accession": "0001104659-17-031544",
+      "form": "6-K",
+      "end": "2017-05-10",
+      "filed": "2017-05-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465917031544/a17-12864_26k.htm"
+    },
+    {
+      "accession": "0001104659-17-031543",
+      "form": "6-K",
+      "end": "2017-05-10",
+      "filed": "2017-05-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465917031543/a17-12864_16k.htm"
+    },
+    {
+      "accession": "0001558370-17-002967",
+      "form": "6-K",
+      "end": "2017-04-27",
+      "filed": "2017-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000155837017002967/f6-k.htm"
+    },
+    {
+      "accession": "0001513845-17-000006",
+      "form": "6-K",
+      "end": "2017-04-17",
+      "filed": "2017-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000006/yndx-20170417x6k.htm"
+    },
+    {
+      "accession": "0001513845-17-000004",
+      "form": "20-F",
+      "end": "2016-12-31",
+      "filed": "2017-03-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000004/yndx-20161231x20f.htm"
+    },
+    {
+      "accession": "0001513845-17-000002",
+      "form": "6-K",
+      "end": "2017-02-16",
+      "filed": "2017-02-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384517000002/yndx-20170216x6k.htm"
+    },
+    {
+      "accession": "0001513845-16-000005",
+      "form": "6-K",
+      "end": "2016-09-30",
+      "filed": "2016-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384516000005/yndx-20160930x6k.htm"
+    },
+    {
+      "accession": "0001104659-16-143541",
+      "form": "6-K",
+      "end": "2016-09-07",
+      "filed": "2016-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916143541/a16-17952_16k.htm"
+    },
+    {
+      "accession": "0001104659-16-134747",
+      "form": "6-K",
+      "end": "2016-07-28",
+      "filed": "2016-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916134747/a16-15580_16k.htm"
+    },
+    {
+      "accession": "0001104659-16-124157",
+      "form": "6-K",
+      "end": "2016-05-31",
+      "filed": "2016-05-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916124157/a16-12526_16k.htm"
+    },
+    {
+      "accession": "0001104659-16-121862",
+      "form": "6-K",
+      "end": "2016-05-18",
+      "filed": "2016-05-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916121862/a16-11757_16k.htm"
+    },
+    {
+      "accession": "0001104659-16-119890",
+      "form": "6-K",
+      "end": "2016-05-10",
+      "filed": "2016-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916119890/a16-11026_16k.htm"
+    },
+    {
+      "accession": "0001104659-16-119250",
+      "form": "6-K",
+      "end": "2016-05-09",
+      "filed": "2016-05-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916119250/a16-10800_16k.htm"
+    },
+    {
+      "accession": "0001104659-16-114875",
+      "form": "6-K",
+      "end": "2016-04-28",
+      "filed": "2016-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916114875/a16-9646_16k.htm"
+    },
+    {
+      "accession": "0001104659-16-108087",
+      "form": "6-K",
+      "end": "2016-03-28",
+      "filed": "2016-03-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916108087/a16-7425_16k.htm"
+    },
+    {
+      "accession": "0001047469-16-011404",
+      "form": "20-F",
+      "end": "2015-12-31",
+      "filed": "2016-03-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000104746916011404/a2227805z20-f.htm"
+    },
+    {
+      "accession": "0001104659-16-098284",
+      "form": "6-K",
+      "end": "2016-02-19",
+      "filed": "2016-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916098284/a16-4884_16k.htm"
+    },
+    {
+      "accession": "0001104659-16-096992",
+      "form": "6-K",
+      "end": "2016-02-16",
+      "filed": "2016-02-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465916096992/a16-4528_16k.htm"
+    },
+    {
+      "accession": "0001104659-15-072921",
+      "form": "6-K",
+      "end": "2015-10-27",
+      "filed": "2015-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465915072921/a15-21733_16k.htm"
+    },
+    {
+      "accession": "0001104659-15-054642",
+      "form": "6-K",
+      "end": "2015-07-30",
+      "filed": "2015-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465915054642/a15-16621_16k.htm"
+    },
+    {
+      "accession": "0001104659-15-040666",
+      "form": "6-K",
+      "end": "2015-05-26",
+      "filed": "2015-05-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465915040666/a15-12740_16k.htm"
+    },
+    {
+      "accession": "0001104659-15-034500",
+      "form": "6-K",
+      "end": "2015-05-06",
+      "filed": "2015-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465915034500/a15-10868_16k.htm"
+    },
+    {
+      "accession": "0001047469-15-004230",
+      "form": "20-F",
+      "end": "2014-12-31",
+      "filed": "2015-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000104746915004230/a2224497z20-f.htm"
+    },
+    {
+      "accession": "0001104659-15-030756",
+      "form": "6-K",
+      "end": "2015-04-28",
+      "filed": "2015-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465915030756/a15-10032_16k.htm"
+    },
+    {
+      "accession": "0001104659-15-011515",
+      "form": "6-K",
+      "end": "2015-02-18",
+      "filed": "2015-02-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465915011515/a15-4745_16k.htm"
+    },
+    {
+      "accession": "0001104659-14-073236",
+      "form": "6-K",
+      "end": "2014-10-23",
+      "filed": "2014-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914073236/a14-22867_16k.htm"
+    },
+    {
+      "accession": "0001104659-14-062778",
+      "form": "6-K",
+      "end": "2014-08-25",
+      "filed": "2014-08-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914062778/a14-19959_16k.htm"
+    },
+    {
+      "accession": "0001104659-14-062394",
+      "form": "6-K",
+      "end": "2014-08-21",
+      "filed": "2014-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914062394/a14-19419_16k.htm"
+    },
+    {
+      "accession": "0001104659-14-054261",
+      "form": "6-K",
+      "end": "2014-07-29",
+      "filed": "2014-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914054261/a14-17912_16k.htm"
+    },
+    {
+      "accession": "0001104659-14-046170",
+      "form": "6-K",
+      "end": "2014-06-16",
+      "filed": "2014-06-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914046170/a14-15358_16k.htm"
+    },
+    {
+      "accession": "0001104659-14-043507",
+      "form": "6-K",
+      "end": "2014-06-03",
+      "filed": "2014-06-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914043507/a14-14608_16k.htm"
+    },
+    {
+      "accession": "0001104659-14-041524",
+      "form": "6-K",
+      "end": "2014-05-27",
+      "filed": "2014-05-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914041524/a14-13346_16k.htm"
+    },
+    {
+      "accession": "0001104659-14-035178",
+      "form": "6-K",
+      "end": "2014-05-06",
+      "filed": "2014-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914035178/a13-25771_76k.htm"
+    },
+    {
+      "accession": "0001104659-14-029744",
+      "form": "6-K",
+      "end": "2014-04-24",
+      "filed": "2014-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914029744/a14-11109_16k.htm"
+    },
+    {
+      "accession": "0001047469-14-003438",
+      "form": "20-F",
+      "end": "2013-12-31",
+      "filed": "2014-04-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000104746914003438/a2219180z20-f.htm"
+    },
+    {
+      "accession": "0001104659-14-011633",
+      "form": "6-K",
+      "end": "2014-02-20",
+      "filed": "2014-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465914011633/a14-6408_16k.htm"
+    },
+    {
+      "accession": "0001104659-13-091403",
+      "form": "6-K",
+      "end": "2013-12-20",
+      "filed": "2013-12-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913091403/a13-25874_76k.htm"
+    },
+    {
+      "accession": "0001104659-13-089736",
+      "form": "6-K",
+      "end": "2013-12-11",
+      "filed": "2013-12-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913089736/a13-25874_66k.htm"
+    },
+    {
+      "accession": "0001047469-13-011111",
+      "form": "6-K",
+      "end": "2013-12-10",
+      "filed": "2013-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000104746913011111/a2217654z6-k.htm"
+    },
+    {
+      "accession": "0001104659-13-089406",
+      "form": "6-K",
+      "end": "2013-12-10",
+      "filed": "2013-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913089406/a13-25874_46k.htm"
+    },
+    {
+      "accession": "0001104659-13-077462",
+      "form": "6-K",
+      "end": "2013-10-24",
+      "filed": "2013-10-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913077462/a13-22762_16k.htm"
+    },
+    {
+      "accession": "0001104659-13-056459",
+      "form": "6-K",
+      "end": "2013-07-25",
+      "filed": "2013-07-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913056459/a13-17173_16k.htm"
+    },
+    {
+      "accession": "0001104659-13-056419",
+      "form": "6-K",
+      "end": "2013-07-25",
+      "filed": "2013-07-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913056419/a13-17173_26k.htm"
+    },
+    {
+      "accession": "0001104659-13-043805",
+      "form": "6-K",
+      "end": "2013-05-22",
+      "filed": "2013-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913043805/a13-13066_16k.htm"
+    },
+    {
+      "accession": "0001104659-13-037369",
+      "form": "6-K",
+      "end": "2013-05-06",
+      "filed": "2013-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913037369/a13-4866_56k.htm"
+    },
+    {
+      "accession": "0001104659-13-032670",
+      "form": "6-K",
+      "end": "2013-04-25",
+      "filed": "2013-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913032670/a13-10777_16k.htm"
+    },
+    {
+      "accession": "0001104659-13-020085",
+      "form": "6-K",
+      "end": "2013-03-13",
+      "filed": "2013-03-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913020085/a13-7348_26k.htm"
+    },
+    {
+      "accession": "0001104659-13-019823",
+      "form": "6-K",
+      "end": "2013-03-12",
+      "filed": "2013-03-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913019823/a13-7348_16k.htm"
+    },
+    {
+      "accession": "0001104659-13-019371",
+      "form": "6-K",
+      "end": "2013-03-11",
+      "filed": "2013-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913019371/a13-7274_16k.htm"
+    },
+    {
+      "accession": "0001047469-13-002533",
+      "form": "20-F",
+      "end": "2012-12-31",
+      "filed": "2013-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000104746913002533/a2213494z20-f.htm"
+    },
+    {
+      "accession": "0001104659-13-011526",
+      "form": "6-K",
+      "end": "2013-02-19",
+      "filed": "2013-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465913011526/a13-5474_16k.htm"
+    },
+    {
+      "accession": "0001104659-12-072102",
+      "form": "6-K",
+      "end": "2012-10-30",
+      "filed": "2012-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465912072102/a12-25565_16k.htm"
+    },
+    {
+      "accession": "0001104659-12-052565",
+      "form": "6-K",
+      "end": "2012-07-31",
+      "filed": "2012-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465912052565/a12-17362_16k.htm"
+    },
+    {
+      "accession": "0001104659-12-037740",
+      "form": "6-K",
+      "end": "2012-05-16",
+      "filed": "2012-05-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465912037740/a12-12330_16k.htm"
+    },
+    {
+      "accession": "0001047469-12-004908",
+      "form": "6-K",
+      "end": "2012-04-27",
+      "filed": "2012-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000104746912004908/a2209123z6-k.htm"
+    },
+    {
+      "accession": "0001104659-12-028684",
+      "form": "6-K",
+      "end": "2012-04-26",
+      "filed": "2012-04-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465912028684/a12-10505_16k.htm"
+    },
+    {
+      "accession": "0001047469-12-002052",
+      "form": "20-F",
+      "end": "2011-12-31",
+      "filed": "2012-03-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000104746912002052/a2207688z20-f.htm"
+    },
+    {
+      "accession": "0001104659-12-011510",
+      "form": "6-K",
+      "end": "2012-02-22",
+      "filed": "2012-02-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465912011510/a12-5589_16k.htm"
+    },
+    {
+      "accession": "0001104659-12-006343",
+      "form": "6-K",
+      "end": "2012-02-03",
+      "filed": "2012-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465912006343/a12-4218_16k.htm"
+    },
+    {
+      "accession": "0001104659-12-001260",
+      "form": "6-K",
+      "end": "2012-01-10",
+      "filed": "2012-01-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465912001260/a12-2392_16k.htm"
+    },
+    {
+      "accession": "0001104659-11-058220",
+      "form": "6-K",
+      "end": "2011-10-27",
+      "filed": "2011-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465911058220/a11-28675_16k.htm"
+    },
+    {
+      "accession": "0001104659-11-055343",
+      "form": "6-K",
+      "end": "2011-10-07",
+      "filed": "2011-10-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465911055343/a11-27701_16k.htm"
+    },
+    {
+      "accession": "0001104659-11-041292",
+      "form": "6-K",
+      "end": "2011-07-28",
+      "filed": "2011-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465911041292/a11-22681_16k.htm"
+    },
+    {
+      "accession": "0001047469-11-004187",
+      "form": "F-1",
+      "end": "",
+      "filed": "2011-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000104746911004187/a2203514zf-1.htm"
+    }
+  ],
+  "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/NBIS?period1=1325376000&period2=1797638400&interval=1d",
+  "price": {
+    "date": "2026-12-18",
+    "close": 106.16999816894531
+  },
+  "history": [
+    {
+      "fy": 2022,
+      "date": null,
+      "close": null,
+      "marketCap": null
+    },
+    {
+      "fy": 2023,
+      "date": null,
+      "close": null,
+      "marketCap": null
+    },
+    {
+      "fy": 2024,
+      "date": "2024-12-31",
+      "close": 27.700000762939453,
+      "marketCap": 6530.374899865723
+    },
+    {
+      "fy": 2025,
+      "date": "2025-12-31",
+      "close": 83.70500183105469,
+      "marketCap": 21178.786020842912
+    }
+  ]
+}

@@ -271,6 +271,13 @@ cases and leave weighted figures unavailable. Do not default to equal weights.
 
 ### Updates and invalidation
 
+For capital-intensive or loss-making companies, show terminal share-price CAGR
+separately from funding-adjusted shareholder IRR. Model negative equity cash
+flows as explicit capital contributions (or use an explicitly modeled dilution
+path instead); do not count both costs twice. Include those contributions when
+solving required terminal EPS for the target shareholder return. Distinguish
+contracted backlog and annualized run-rate revenue from recognized revenue.
+
 - Record the strongest contrary evidence and measurable thesis invalidation conditions: KPI, threshold, observation period, source and affected assumption.
 - On each update, separate price changes from forecast revisions. Recalculate returns at the new price using the prior assumptions before updating the model. Record the old and new inputs.
 - For material drawdowns, report changes in earnings, cash flow, competitive position and financing costs where supported. Do not infer undervaluation from a price decline.

@@ -1,0 +1,2302 @@
+{
+  "ticker": "CRWV",
+  "cutoff": "2026-12-18",
+  "annual": [
+    {
+      "revenue": 15.83,
+      "op": -22.88,
+      "net": -31.055,
+      "eps": -0.17,
+      "ocf": 0.91,
+      "capex": 72.404,
+      "sbc": 1.49,
+      "assets": null,
+      "equity": -11,
+      "shares": null,
+      "cash": null,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "fy": 2022,
+      "q": 0,
+      "end": "2022-12-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm",
+      "facts": {
+        "revenue": {
+          "v": 15.83,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "op": {
+          "v": -22.88,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "net": {
+          "v": -31.055,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "eps": {
+          "v": -0.17,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "ocf": {
+          "v": 0.91,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "capex": {
+          "v": 72.404,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "sbc": {
+          "v": 1.49,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "equity": {
+          "v": -11,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -71.494,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "revenue": 229,
+      "op": -14,
+      "net": -594,
+      "eps": -3.09,
+      "ocf": 1833,
+      "capex": 2943,
+      "sbc": 15,
+      "assets": 4976.975,
+      "equity": -597,
+      "shares": null,
+      "cash": 217.147,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 171.865,
+      "debtLong": 1351.389,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "fy": 2023,
+      "q": 0,
+      "end": "2023-12-31",
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+      "facts": {
+        "revenue": {
+          "v": 229,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        },
+        "op": {
+          "v": -14,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        },
+        "net": {
+          "v": -594,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        },
+        "eps": {
+          "v": -3.09,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        },
+        "ocf": {
+          "v": 1833,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        },
+        "capex": {
+          "v": 2943,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        },
+        "sbc": {
+          "v": 15,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        },
+        "equity": {
+          "v": -597,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+        },
+        "cash": {
+          "v": 217.147,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "assets": {
+          "v": 4976.975,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "debtCurrent": {
+          "v": 171.865,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        },
+        "debtLong": {
+          "v": 1351.389,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -1110,
+      "debt": 1523.254,
+      "liquid": 217.147,
+      "netDebt": 1306.107
+    },
+    {
+      "fy": 2024,
+      "q": 0,
+      "end": "2024-12-31",
+      "revenue": 1915,
+      "op": 324,
+      "net": -863,
+      "eps": -4.3,
+      "ocf": 2749,
+      "capex": 8702,
+      "sbc": 31,
+      "assets": 17833,
+      "equity": -414,
+      "shares": null,
+      "cash": 1361,
+      "investmentCurrent": 0,
+      "investmentLong": 29,
+      "strategic": 50,
+      "debtCurrent": 2468,
+      "debtLong": 5458,
+      "debtCombined": 7926,
+      "lease": 2602,
+      "leaseC": 213,
+      "leaseL": 2389,
+      "financeLease": 92,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+      "facts": {
+        "revenue": {
+          "v": 1915,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": 324,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -863,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -4.3,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 2749,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 8702,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 31,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 17833,
+          "tag": "Assets",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": -414,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 1361,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "MarketableSecuritiesCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "investmentLong": {
+          "v": 29,
+          "tag": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "strategic": {
+          "v": 50,
+          "tag": "EquitySecuritiesWithoutReadilyDeterminableFairValueAmount",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "debtCurrent": {
+          "v": 2468,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 5458,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 7926,
+          "tag": "LongTermDebt",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 2602,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 213,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 2389,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 92,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -5953,
+      "debt": 7926,
+      "liquid": 1390,
+      "netDebt": 6536
+    },
+    {
+      "fy": 2025,
+      "q": 0,
+      "end": "2025-12-31",
+      "revenue": 5131,
+      "op": -46,
+      "net": -1167,
+      "eps": -2.81,
+      "ocf": 3058,
+      "capex": 10309,
+      "sbc": 630,
+      "assets": 49302,
+      "equity": 3335,
+      "shares": null,
+      "cash": 3127,
+      "investmentCurrent": 34,
+      "investmentLong": 0,
+      "strategic": null,
+      "debtCurrent": 6708,
+      "debtLong": 14665,
+      "debtCombined": 21373,
+      "lease": 8195,
+      "leaseC": 427,
+      "leaseL": 7768,
+      "financeLease": 254,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+      "facts": {
+        "revenue": {
+          "v": 5131,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -46,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -1167,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -2.81,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 3058,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 10309,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 630,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 49302,
+          "tag": "Assets",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 3335,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 3127,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 34,
+          "tag": "MarketableSecuritiesCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "investmentLong": {
+          "v": 0,
+          "tag": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "strategic": null,
+        "debtCurrent": {
+          "v": 6708,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 14665,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 21373,
+          "tag": "LongTermDebt",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 8195,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 427,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 7768,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 254,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -7251,
+      "debt": 21373,
+      "liquid": 3161,
+      "netDebt": 18212
+    }
+  ],
+  "quarterly": [
+    {
+      "fy": 2024,
+      "q": 4,
+      "end": "2024-12-31",
+      "revenue": 747,
+      "op": null,
+      "net": -51,
+      "eps": -0.34,
+      "ocf": 186.56399999999985,
+      "capex": 3497.749,
+      "sbc": 7.533999999999999,
+      "assets": 17832.599,
+      "equity": -413.598,
+      "shares": null,
+      "cash": 1361.083,
+      "investmentCurrent": 0,
+      "investmentLong": 29.308,
+      "strategic": 102.22,
+      "debtCurrent": 2468.425,
+      "debtLong": 5457.915,
+      "debtCombined": 7926.34,
+      "lease": 2602,
+      "leaseC": 213.104,
+      "leaseL": 2388.912,
+      "financeLease": 92,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000014/crwv-20250331.htm",
+      "facts": {
+        "revenue": {
+          "v": 747,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm"
+        },
+        "op": null,
+        "net": {
+          "v": -51,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm"
+        },
+        "eps": {
+          "v": -0.34,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm"
+        },
+        "ocf": {
+          "v": 186.56399999999985,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 2562.436,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001769628-25-000062",
+            "filed": "2025-11-13",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 3497.749,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 5204.251,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001769628-25-000062",
+            "filed": "2025-11-13",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 7.533999999999999,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 23.466,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001769628-25-000062",
+            "filed": "2025-11-13",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 17832.599,
+          "tag": "Assets",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": -413.598,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 1361.083,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "MarketableSecuritiesCurrent",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "investmentLong": {
+          "v": 29.308,
+          "tag": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "strategic": {
+          "v": 102.22,
+          "tag": "EquitySecuritiesWithoutReadilyDeterminableFairValueAmount",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "debtCurrent": {
+          "v": 2468.425,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 5457.915,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 7926.34,
+          "tag": "LongTermDebt",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 2602,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 213.104,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 2388.912,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 92,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -3311.185,
+      "debt": 7926.34,
+      "liquid": 1390.391,
+      "netDebt": 6535.9490000000005
+    },
+    {
+      "fy": 2025,
+      "q": 1,
+      "end": "2025-03-31",
+      "revenue": 981.632,
+      "op": -27.47,
+      "net": -314.641,
+      "eps": -1.49,
+      "ocf": 61.168,
+      "capex": 1407.359,
+      "sbc": 183.973,
+      "assets": 21860.383,
+      "equity": 1906.123,
+      "shares": null,
+      "cash": 1276.456,
+      "investmentCurrent": null,
+      "investmentLong": 0,
+      "strategic": 102.22,
+      "debtCurrent": 3776.595,
+      "debtLong": 4935.071,
+      "debtCombined": 8711.666,
+      "lease": 3107.387,
+      "leaseC": 239.549,
+      "leaseL": 2867.838,
+      "financeLease": null,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000014/crwv-20250331.htm",
+      "facts": {
+        "revenue": {
+          "v": 981.632,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -27.47,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -314.641,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -1.49,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 61.168,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 1407.359,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 183.973,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 21860.383,
+          "tag": "Assets",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 1906.123,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 1276.456,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": null,
+        "investmentLong": {
+          "v": 0,
+          "tag": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "strategic": {
+          "v": 102.22,
+          "tag": "EquitySecuritiesWithoutReadilyDeterminableFairValueAmount",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "debtCurrent": {
+          "v": 3776.595,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 4935.071,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 8711.666,
+          "tag": "LongTermDebt",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 3107.387,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 239.549,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 2867.838,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-25-000014",
+          "filed": "2025-05-15",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -1346.191,
+      "debt": 8711.666,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2025,
+      "q": 2,
+      "end": "2025-06-30",
+      "revenue": 1212.788,
+      "op": 19.209,
+      "net": -290.509,
+      "eps": -0.6,
+      "ocf": -251.251,
+      "capex": 2452.992,
+      "sbc": 145.005,
+      "assets": 26241.363,
+      "equity": 2657.647,
+      "shares": null,
+      "cash": 1152.883,
+      "investmentCurrent": null,
+      "investmentLong": 0,
+      "strategic": 117.22,
+      "debtCurrent": 3627.664,
+      "debtLong": 7423.837,
+      "debtCombined": 11051.501,
+      "lease": 3447.472,
+      "leaseC": 279.08,
+      "leaseL": 3168.392,
+      "financeLease": null,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000041/crwv-20250630.htm",
+      "facts": {
+        "revenue": {
+          "v": 1212.788,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": 19.209,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -290.509,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.6,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": -251.251,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 61.168,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001769628-25-000014",
+            "filed": "2025-05-15",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 2452.992,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 1407.359,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001769628-25-000014",
+            "filed": "2025-05-15",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 145.005,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 183.973,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001769628-25-000014",
+            "filed": "2025-05-15",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 26241.363,
+          "tag": "Assets",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 2657.647,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 1152.883,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": null,
+        "investmentLong": {
+          "v": 0,
+          "tag": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "strategic": {
+          "v": 117.22,
+          "tag": "EquitySecuritiesWithoutReadilyDeterminableFairValueAmount",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "debtCurrent": {
+          "v": 3627.664,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 7423.837,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 11051.501,
+          "tag": "LongTermDebt",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 3447.472,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 279.08,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 3168.392,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-25-000041",
+          "filed": "2025-08-13",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -2704.2430000000004,
+      "debt": 11051.501,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2025,
+      "q": 3,
+      "end": "2025-09-30",
+      "revenue": 1364.676,
+      "op": 51.85,
+      "net": -110.124,
+      "eps": -0.22,
+      "ocf": 1689.134,
+      "capex": 2388.8879999999995,
+      "sbc": 144.43099999999998,
+      "assets": 32910.498,
+      "equity": 3878.014,
+      "shares": null,
+      "cash": 1894.399,
+      "investmentCurrent": 47.449,
+      "investmentLong": 0,
+      "strategic": null,
+      "debtCurrent": 3712.177,
+      "debtLong": 10322.757,
+      "debtCombined": 14034.934,
+      "lease": 4724.341,
+      "leaseC": 345.472,
+      "leaseL": 4378.869,
+      "financeLease": null,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000062/crwv-20250930.htm",
+      "facts": {
+        "revenue": {
+          "v": 1364.676,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": 51.85,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -110.124,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.22,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 1689.134,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap",
+          "previous": {
+            "v": -190.083,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001769628-25-000041",
+            "filed": "2025-08-13",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 2388.8879999999995,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 3860.351,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001769628-25-000041",
+            "filed": "2025-08-13",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 144.43099999999998,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 328.978,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001769628-25-000041",
+            "filed": "2025-08-13",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 32910.498,
+          "tag": "Assets",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 3878.014,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 1894.399,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 47.449,
+          "tag": "MarketableSecuritiesCurrent",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "investmentLong": {
+          "v": 0,
+          "tag": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "strategic": null,
+        "debtCurrent": {
+          "v": 3712.177,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 10322.757,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 14034.934,
+          "tag": "LongTermDebt",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 4724.341,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 345.472,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 4378.869,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-25-000062",
+          "filed": "2025-11-13",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -699.7539999999995,
+      "debt": 14034.934,
+      "liquid": 1941.848,
+      "netDebt": 12093.086
+    },
+    {
+      "fy": 2025,
+      "q": 4,
+      "end": "2025-12-31",
+      "revenue": 1571.904,
+      "op": -89.589,
+      "net": -451.7259999999999,
+      "eps": -0.89,
+      "ocf": 1558.949,
+      "capex": 4059.7610000000004,
+      "sbc": 156.591,
+      "assets": 49302,
+      "equity": 3335,
+      "shares": null,
+      "cash": 3127,
+      "investmentCurrent": 34,
+      "investmentLong": 0,
+      "strategic": null,
+      "debtCurrent": 6708,
+      "debtLong": 14665,
+      "debtCombined": 21373,
+      "lease": 8195,
+      "leaseC": 427,
+      "leaseL": 7768,
+      "financeLease": 254,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+      "facts": {
+        "revenue": {
+          "v": 1571.904,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 981.632,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001769628-25-000014",
+              "filed": "2025-05-15",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 1212.788,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001769628-25-000041",
+              "filed": "2025-08-13",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 1364.676,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001769628-25-000062",
+              "filed": "2025-11-13",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "op": {
+          "v": -89.589,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": -27.47,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001769628-25-000014",
+              "filed": "2025-05-15",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 19.209,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001769628-25-000041",
+              "filed": "2025-08-13",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 51.85,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001769628-25-000062",
+              "filed": "2025-11-13",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "net": {
+          "v": -451.7259999999999,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": -314.641,
+              "tag": "NetIncomeLoss",
+              "accession": "0001769628-25-000014",
+              "filed": "2025-05-15",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -290.509,
+              "tag": "NetIncomeLoss",
+              "accession": "0001769628-25-000041",
+              "filed": "2025-08-13",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -110.124,
+              "tag": "NetIncomeLoss",
+              "accession": "0001769628-25-000062",
+              "filed": "2025-11-13",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "eps": {
+          "v": -0.89,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm"
+        },
+        "ocf": {
+          "v": 1558.949,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 61.168,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001769628-25-000014",
+              "filed": "2025-05-15",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -251.251,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001769628-25-000041",
+              "filed": "2025-08-13",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 61.168,
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accession": "0001769628-25-000014",
+                "filed": "2025-05-15",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 1689.134,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001769628-25-000062",
+              "filed": "2025-11-13",
+              "ns": "us-gaap",
+              "previous": {
+                "v": -190.083,
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accession": "0001769628-25-000041",
+                "filed": "2025-08-13",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "capex": {
+          "v": 4059.7610000000004,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 1407.359,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001769628-25-000014",
+              "filed": "2025-05-15",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 2452.992,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001769628-25-000041",
+              "filed": "2025-08-13",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 1407.359,
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accession": "0001769628-25-000014",
+                "filed": "2025-05-15",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 2388.8879999999995,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001769628-25-000062",
+              "filed": "2025-11-13",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 3860.351,
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accession": "0001769628-25-000041",
+                "filed": "2025-08-13",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "sbc": {
+          "v": 156.591,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 183.973,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001769628-25-000014",
+              "filed": "2025-05-15",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 145.005,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001769628-25-000041",
+              "filed": "2025-08-13",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 183.973,
+                "tag": "ShareBasedCompensation",
+                "accession": "0001769628-25-000014",
+                "filed": "2025-05-15",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 144.43099999999998,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001769628-25-000062",
+              "filed": "2025-11-13",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 328.978,
+                "tag": "ShareBasedCompensation",
+                "accession": "0001769628-25-000041",
+                "filed": "2025-08-13",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "assets": {
+          "v": 49302,
+          "tag": "Assets",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 3335,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 3127,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 34,
+          "tag": "MarketableSecuritiesCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "investmentLong": {
+          "v": 0,
+          "tag": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "strategic": null,
+        "debtCurrent": {
+          "v": 6708,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 14665,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 21373,
+          "tag": "LongTermDebt",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 8195,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 427,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 7768,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 254,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-26-000104",
+          "filed": "2026-03-02",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -2500.8120000000004,
+      "debt": 21373,
+      "liquid": 3161,
+      "netDebt": 18212
+    },
+    {
+      "fy": 2026,
+      "q": 1,
+      "end": "2026-03-31",
+      "revenue": 2078,
+      "op": -144,
+      "net": -740,
+      "eps": -1.4,
+      "ocf": 2984,
+      "capex": 7695,
+      "sbc": 153,
+      "assets": 55573,
+      "equity": 4759,
+      "shares": null,
+      "cash": 2244,
+      "investmentCurrent": 22,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 7547,
+      "debtLong": 17312,
+      "debtCombined": 24859,
+      "lease": 10050,
+      "leaseC": 487,
+      "leaseL": 9563,
+      "financeLease": 238,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000222/crwv-20260331.htm",
+      "facts": {
+        "revenue": {
+          "v": 2078,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -144,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -740,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -1.4,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 2984,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 7695,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 153,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 55573,
+          "tag": "Assets",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 4759,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 2244,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 22,
+          "tag": "MarketableSecuritiesCurrent",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 7547,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 17312,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 24859,
+          "tag": "LongTermDebt",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 10050,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 487,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 9563,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 238,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-26-000222",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -4711,
+      "debt": 24859,
+      "liquid": 2266,
+      "netDebt": 22593
+    },
+    {
+      "fy": 2026,
+      "q": 2,
+      "end": "2026-06-30",
+      "revenue": 2575,
+      "op": -49,
+      "net": -626,
+      "eps": -1.14,
+      "ocf": 679,
+      "capex": 6422,
+      "sbc": 165,
+      "assets": 77070,
+      "equity": 5024,
+      "shares": null,
+      "cash": 5524,
+      "investmentCurrent": 15,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 7513,
+      "debtLong": 27555,
+      "debtCombined": null,
+      "lease": 16319,
+      "leaseC": 584,
+      "leaseL": 15735,
+      "financeLease": 221,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm",
+      "facts": {
+        "revenue": {
+          "v": 2575,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -49,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -626,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -1.14,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 679,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 2984,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001769628-26-000222",
+            "filed": "2026-05-08",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 6422,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 7695,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001769628-26-000222",
+            "filed": "2026-05-08",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 165,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 153,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001769628-26-000222",
+            "filed": "2026-05-08",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 77070,
+          "tag": "Assets",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 5024,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 5524,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 15,
+          "tag": "MarketableSecuritiesCurrent",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 7513,
+          "tag": "recoursedebtcurrent + nonrecoursedebtcurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm"
+        },
+        "debtLong": {
+          "v": 27555,
+          "tag": "recoursedebtnoncurrent + nonrecoursedebtnoncurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm"
+        },
+        "debtCombined": null,
+        "lease": {
+          "v": 16319,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 584,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 15735,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 221,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-26-000366",
+          "filed": "2026-08-12",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -5743,
+      "debt": 35068,
+      "liquid": 5539,
+      "netDebt": 29529
+    },
+    {
+      "fy": 2026,
+      "q": 3,
+      "end": "2026-09-30",
+      "revenue": 3661,
+      "op": 207,
+      "net": -709,
+      "eps": -1.27,
+      "ocf": 1975,
+      "capex": 9441,
+      "sbc": 160,
+      "assets": 91481,
+      "equity": 4025,
+      "shares": 554.415098,
+      "cash": 4122,
+      "investmentCurrent": 62,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 10572,
+      "debtLong": 36301,
+      "debtCombined": null,
+      "lease": 18697,
+      "leaseC": 668,
+      "leaseL": 18029,
+      "financeLease": 649,
+      "preferred": 0,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      "facts": {
+        "revenue": {
+          "v": 3661,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": 207,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -709,
+          "tag": "NetIncomeLoss",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -1.27,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 1975,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 3663,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001769628-26-000366",
+            "filed": "2026-08-12",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 9441,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 14117,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001769628-26-000366",
+            "filed": "2026-08-12",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 160,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 318,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001769628-26-000366",
+            "filed": "2026-08-12",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 91481,
+          "tag": "Assets",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 4025,
+          "tag": "StockholdersEquity",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "shares": {
+          "v": 554.415098,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm"
+        },
+        "cash": {
+          "v": 4122,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 62,
+          "tag": "MarketableSecuritiesCurrent",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 10572,
+          "tag": "recoursedebtcurrent + nonrecoursedebtcurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+        },
+        "debtLong": {
+          "v": 36301,
+          "tag": "recoursedebtnoncurrent + nonrecoursedebtnoncurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+        },
+        "debtCombined": null,
+        "lease": {
+          "v": 18697,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 668,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 18029,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 649,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "preferred": {
+          "v": 0,
+          "tag": "PreferredStockValue",
+          "accession": "0001769628-26-000465",
+          "filed": "2026-11-12",
+          "ns": "us-gaap"
+        },
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -7466,
+      "debt": 46873,
+      "liquid": 4184,
+      "netDebt": 42689
+    }
+  ],
+  "filings": [
+    {
+      "accession": "0001769628-26-000465",
+      "form": "10-Q",
+      "end": "2026-09-30",
+      "filed": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+    },
+    {
+      "accession": "0001769628-26-000366",
+      "form": "10-Q",
+      "end": "2026-06-30",
+      "filed": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm"
+    },
+    {
+      "accession": "0001769628-26-000222",
+      "form": "10-Q",
+      "end": "2026-03-31",
+      "filed": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000222/crwv-20260331.htm"
+    },
+    {
+      "accession": "0001769628-26-000104",
+      "form": "10-K",
+      "end": "2025-12-31",
+      "filed": "2026-03-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+    },
+    {
+      "accession": "0001769628-25-000062",
+      "form": "10-Q",
+      "end": "2025-09-30",
+      "filed": "2025-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000062/crwv-20250930.htm"
+    },
+    {
+      "accession": "0001769628-25-000041",
+      "form": "10-Q",
+      "end": "2025-06-30",
+      "filed": "2025-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000041/crwv-20250630.htm"
+    },
+    {
+      "accession": "0001769628-25-000014",
+      "form": "10-Q",
+      "end": "2025-03-31",
+      "filed": "2025-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000014/crwv-20250331.htm"
+    },
+    {
+      "accession": "0001193125-25-067651",
+      "form": "424B4",
+      "end": "",
+      "filed": "2025-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525067651/d899798d424b4.htm"
+    },
+    {
+      "accession": "0001193125-25-044231",
+      "form": "S-1",
+      "end": "",
+      "filed": "2025-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525044231/d899798ds1.htm"
+    }
+  ],
+  "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/CRWV?period1=1325376000&period2=1797638400&interval=1d",
+  "price": {
+    "date": "2026-12-18",
+    "close": 55.5099983215332
+  },
+  "history": [
+    {
+      "fy": 2022,
+      "date": null,
+      "close": null,
+      "marketCap": null
+    },
+    {
+      "fy": 2023,
+      "date": null,
+      "close": null,
+      "marketCap": null
+    },
+    {
+      "fy": 2024,
+      "date": null,
+      "close": null,
+      "marketCap": null
+    },
+    {
+      "fy": 2025,
+      "date": "2025-12-31",
+      "close": 71.61000061035156,
+      "marketCap": null
+    }
+  ]
+}
