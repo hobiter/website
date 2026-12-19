@@ -1,0 +1,10 @@
+import UBER from "./UBER.json";
+import CRWV from "./CRWV.json";
+import NBIS from "./NBIS.json";
+import IREN from "./IREN.json";
+import CRM from "./CRM.json";
+import NOW from "./NOW.json";
+export type Ticker="UBER"|"CRWV"|"NBIS"|"IREN"|"CRM"|"NOW";
+export type Row={fy:number;q:number;end:string;source:string;basis:string;revenue:number|null;op:number|null;net:number|null;eps:number|null;ocf:number|null;capex:number|null;fcf:number|null;sbc:number|null;assets:number|null;equity:number|null;shares:number|null;cash:number|null;investmentCurrent:number|null;investmentLong:number|null;strategic:number|null;liquid:number|null;debtCurrent:number|null;debtLong:number|null;debt:number|null;netDebt:number|null;lease:number|null;financeLease:number|null;preferred:number|null;interest:number|null;facts:Record<string,unknown>};
+export type Dataset={ticker:Ticker;cutoff:string;annual:Row[];quarterly:Row[];price:{date:string;close:number};priceSource:string;history:{fy:number;date:string|null;close:number|null;marketCap:number|null}[];filings:{accession:string;form:string;end:string;filed:string;url:string}[]};
+export const datasets={UBER,CRWV,NBIS,IREN,CRM,NOW} as unknown as Record<Ticker,Dataset>;

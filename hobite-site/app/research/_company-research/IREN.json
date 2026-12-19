@@ -1,0 +1,4336 @@
+{
+  "ticker": "IREN",
+  "cutoff": "2026-12-18",
+  "annual": [
+    {
+      "fy": 2021,
+      "q": 0,
+      "end": "2021-06-30",
+      "revenue": 7.898,
+      "op": -0.524,
+      "net": -60.39,
+      "eps": -2.9274,
+      "ocf": 1.761,
+      "capex": 7.3,
+      "sbc": null,
+      "assets": 134.468,
+      "equity": -49.454,
+      "shares": null,
+      "cash": 38.99,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": 0.311,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122033208/brhc10041484_20f.htm",
+      "facts": {
+        "revenue": {
+          "v": 7.898,
+          "tag": "Revenue",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "op": {
+          "v": -0.524,
+          "tag": "ProfitLossFromOperatingActivities",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "net": {
+          "v": -60.39,
+          "tag": "ProfitLoss",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "eps": {
+          "v": -2.9274,
+          "tag": "DilutedEarningsLossPerShare",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "ocf": {
+          "v": 1.761,
+          "tag": "CashFlowsFromUsedInOperatingActivities",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "capex": {
+          "v": 7.3,
+          "tag": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "sbc": null,
+        "assets": {
+          "v": 134.468,
+          "tag": "Assets",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": -49.454,
+          "tag": "Equity",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "shares": null,
+        "cash": {
+          "v": 38.99,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": {
+          "v": 0.311,
+          "tag": "InterestExpense",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        }
+      },
+      "basis": "ifrs-full",
+      "fcf": -5.539,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2022,
+      "q": 0,
+      "end": "2022-06-30",
+      "revenue": 59.037,
+      "op": 0.307,
+      "net": -419.77,
+      "eps": -10.253,
+      "ocf": 21.557,
+      "capex": 83.654,
+      "sbc": null,
+      "assets": 570.46,
+      "equity": 437.405,
+      "shares": null,
+      "cash": 109.97,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": 5.343,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122033208/brhc10041484_20f.htm",
+      "facts": {
+        "revenue": {
+          "v": 59.037,
+          "tag": "Revenue",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "op": {
+          "v": 0.307,
+          "tag": "ProfitLossFromOperatingActivities",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "net": {
+          "v": -419.77,
+          "tag": "ProfitLoss",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "eps": {
+          "v": -10.253,
+          "tag": "DilutedEarningsLossPerShare",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "ocf": {
+          "v": 21.557,
+          "tag": "CashFlowsFromUsedInOperatingActivities",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "capex": {
+          "v": 83.654,
+          "tag": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "sbc": null,
+        "assets": {
+          "v": 570.46,
+          "tag": "Assets",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 437.405,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 109.97,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": {
+          "v": 5.343,
+          "tag": "InterestExpense",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        }
+      },
+      "basis": "ifrs-full",
+      "fcf": -62.096999999999994,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2023,
+      "q": 0,
+      "end": "2023-06-30",
+      "revenue": 75.509,
+      "op": -157.241,
+      "net": -171.827,
+      "eps": -3.14,
+      "ocf": 5.729,
+      "capex": 116.064,
+      "sbc": 14.356,
+      "assets": 332.074,
+      "equity": 305.448,
+      "shares": null,
+      "cash": 68.894,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": 15.213,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123043816/brhc20058647_20f.htm",
+      "facts": {
+        "revenue": {
+          "v": 75.509,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -157.241,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -171.827,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -3.14,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 5.729,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 116.064,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 14.356,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 332.074,
+          "tag": "Assets",
+          "accession": "0001140361-23-043816",
+          "filed": "2023-09-13",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 305.448,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 68.894,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-23-043816",
+          "filed": "2023-09-13",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": {
+          "v": 15.213,
+          "tag": "InterestExpense",
+          "accession": "0001140361-23-043816",
+          "filed": "2023-09-13",
+          "ns": "ifrs-full"
+        }
+      },
+      "basis": "ifrs-full",
+      "fcf": -110.335,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2024,
+      "q": 0,
+      "end": "2024-06-30",
+      "revenue": 187.192,
+      "op": -27.234,
+      "net": -28.92,
+      "eps": -0.29,
+      "ocf": 52.219,
+      "capex": 141.855,
+      "sbc": 23.636,
+      "assets": 1152.819,
+      "equity": 1097.471,
+      "shares": null,
+      "cash": 404.601,
+      "investmentCurrent": 6.53,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": 0,
+      "debtCombined": null,
+      "lease": 1.321,
+      "leaseC": 0.289,
+      "leaseL": 1.032,
+      "financeLease": null,
+      "preferred": null,
+      "interest": 0,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000063/iren-20250630.htm",
+      "facts": {
+        "revenue": {
+          "v": 187.192,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -27.234,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -28.92,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.29,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 52.219,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 141.855,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 23.636,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 1152.819,
+          "tag": "Assets",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 1097.471,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 404.601,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 6.53,
+          "tag": "ShortTermInvestments",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": {
+          "v": 0,
+          "tag": "ConvertibleLongTermNotesPayable",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "debtCombined": null,
+        "lease": {
+          "v": 1.321,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 0.289,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 1.032,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": null,
+        "interest": {
+          "v": 0,
+          "tag": "InterestExpense",
+          "accession": "0001628280-24-038677",
+          "filed": "2024-08-28",
+          "ns": "ifrs-full"
+        }
+      },
+      "basis": "us-gaap",
+      "fcf": -89.636,
+      "debt": null,
+      "liquid": 411.131,
+      "netDebt": null
+    },
+    {
+      "fy": 2025,
+      "q": 0,
+      "end": "2025-06-30",
+      "revenue": 501.023,
+      "op": 17.327,
+      "net": 86.941,
+      "eps": 0.39,
+      "ocf": 245.886,
+      "capex": 573.456,
+      "sbc": 42.642,
+      "assets": 2940.323,
+      "equity": 1817.488,
+      "shares": null,
+      "cash": 564.526,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 0,
+      "debtLong": 962.765,
+      "debtCombined": 962.765,
+      "lease": 1.467,
+      "leaseC": 0.404,
+      "leaseL": 1.063,
+      "financeLease": 0,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000063/iren-20250630.htm",
+      "facts": {
+        "revenue": {
+          "v": 501.023,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": 17.327,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": 86.941,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": 0.39,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 245.886,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 573.456,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 42.642,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 2940.323,
+          "tag": "Assets",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 1817.488,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 564.526,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "ShortTermInvestments",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 0,
+          "tag": "ConvertibleNotesPayableCurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 962.765,
+          "tag": "ConvertibleLongTermNotesPayable",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 962.765,
+          "tag": "LongTermDebt",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 1.467,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 0.404,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 1.063,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 0,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -327.57000000000005,
+      "debt": 962.765,
+      "liquid": 564.526,
+      "netDebt": 398.23900000000003
+    },
+    {
+      "fy": 2026,
+      "q": 0,
+      "end": "2026-06-30",
+      "revenue": 707.007,
+      "op": -1046.714,
+      "net": -702.621,
+      "eps": -2.22,
+      "ocf": 2100.418,
+      "capex": 2998.006,
+      "sbc": 205.023,
+      "assets": 15790.039,
+      "equity": 4185.613,
+      "shares": 380.193608,
+      "cash": 5895.591,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 169.37,
+      "debtLong": 7423.574,
+      "debtCombined": 7592.944,
+      "lease": 2.786,
+      "leaseC": 0.555,
+      "leaseL": 2.231,
+      "financeLease": 243.796,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+      "facts": {
+        "revenue": {
+          "v": 707.007,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -1046.714,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -702.621,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -2.22,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 2100.418,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 2998.006,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 205.023,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 15790.039,
+          "tag": "Assets",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 4185.613,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "shares": {
+          "v": 380.193608,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+        },
+        "cash": {
+          "v": 5895.591,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 169.37,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 7423.574,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 7592.944,
+          "tag": "LongTermDebt",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "lease": null,
+        "leaseC": {
+          "v": 0.555,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 2.231,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 243.796,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -897.5879999999997,
+      "debt": 7592.9439999999995,
+      "liquid": 5895.591,
+      "netDebt": 1697.3529999999992
+    }
+  ],
+  "quarterly": [
+    {
+      "fy": 2021,
+      "q": 4,
+      "end": "2021-06-30",
+      "revenue": null,
+      "op": null,
+      "net": null,
+      "eps": null,
+      "ocf": null,
+      "capex": null,
+      "sbc": null,
+      "assets": 134.468,
+      "equity": -49.454,
+      "shares": null,
+      "cash": 38.99,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122033208/brhc10041484_20f.htm",
+      "facts": {
+        "revenue": null,
+        "op": null,
+        "net": null,
+        "eps": null,
+        "ocf": null,
+        "capex": null,
+        "sbc": null,
+        "assets": {
+          "v": 134.468,
+          "tag": "Assets",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": -49.454,
+          "tag": "Equity",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "shares": null,
+        "cash": {
+          "v": 38.99,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "ifrs-full",
+      "fcf": null,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2022,
+      "q": 4,
+      "end": "2022-06-30",
+      "revenue": null,
+      "op": null,
+      "net": null,
+      "eps": null,
+      "ocf": null,
+      "capex": null,
+      "sbc": null,
+      "assets": 570.46,
+      "equity": 437.405,
+      "shares": null,
+      "cash": 109.97,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122033208/brhc10041484_20f.htm",
+      "facts": {
+        "revenue": null,
+        "op": null,
+        "net": null,
+        "eps": null,
+        "ocf": null,
+        "capex": null,
+        "sbc": null,
+        "assets": {
+          "v": 570.46,
+          "tag": "Assets",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 437.405,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 109.97,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-22-033208",
+          "filed": "2022-09-13",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "ifrs-full",
+      "fcf": null,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2023,
+      "q": 2,
+      "end": "2022-12-31",
+      "revenue": 13.755,
+      "op": -128.047,
+      "net": -143.954,
+      "eps": -2.7146,
+      "ocf": null,
+      "capex": null,
+      "sbc": null,
+      "assets": 411.955,
+      "equity": 270.123,
+      "shares": null,
+      "cash": 40.661,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": 9.868,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123007261/brhc10048129_6k.htm",
+      "facts": {
+        "revenue": {
+          "v": 13.755,
+          "tag": "Revenue",
+          "accession": "0001140361-23-007261",
+          "filed": "2023-02-15",
+          "ns": "ifrs-full"
+        },
+        "op": {
+          "v": -128.047,
+          "tag": "ProfitLossFromOperatingActivities",
+          "accession": "0001140361-23-007261",
+          "filed": "2023-02-15",
+          "ns": "ifrs-full"
+        },
+        "net": {
+          "v": -143.954,
+          "tag": "ProfitLoss",
+          "accession": "0001140361-23-007261",
+          "filed": "2023-02-15",
+          "ns": "ifrs-full"
+        },
+        "eps": {
+          "v": -2.7146,
+          "tag": "DilutedEarningsLossPerShare",
+          "accession": "0001140361-23-007261",
+          "filed": "2023-02-15",
+          "ns": "ifrs-full"
+        },
+        "ocf": null,
+        "capex": null,
+        "sbc": null,
+        "assets": {
+          "v": 411.955,
+          "tag": "Assets",
+          "accession": "0001140361-23-007261",
+          "filed": "2023-02-15",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 270.123,
+          "tag": "Equity",
+          "accession": "0001140361-23-007261",
+          "filed": "2023-02-15",
+          "ns": "ifrs-full"
+        },
+        "shares": null,
+        "cash": {
+          "v": 40.661,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-23-007261",
+          "filed": "2023-02-15",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": {
+          "v": 9.868,
+          "tag": "InterestExpense",
+          "accession": "0001140361-23-007261",
+          "filed": "2023-02-15",
+          "ns": "ifrs-full"
+        }
+      },
+      "basis": "ifrs-full",
+      "fcf": null,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2023,
+      "q": 4,
+      "end": "2023-06-30",
+      "revenue": null,
+      "op": null,
+      "net": null,
+      "eps": null,
+      "ocf": 6.727,
+      "capex": 22.44399999999999,
+      "sbc": null,
+      "assets": 332.074,
+      "equity": 305.448,
+      "shares": null,
+      "cash": 68.894,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123043816/brhc20058647_20f.htm",
+      "facts": {
+        "revenue": null,
+        "op": null,
+        "net": null,
+        "eps": null,
+        "ocf": {
+          "v": 6.727,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "previous": {
+            "v": -0.998,
+            "tag": "CashFlowsFromUsedInOperatingActivities",
+            "accession": "0001140361-24-026268",
+            "filed": "2024-05-15",
+            "ns": "ifrs-full"
+          }
+        },
+        "capex": {
+          "v": 22.44399999999999,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 93.62,
+            "tag": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+            "accession": "0001140361-24-026268",
+            "filed": "2024-05-15",
+            "ns": "ifrs-full"
+          }
+        },
+        "sbc": null,
+        "assets": {
+          "v": 332.074,
+          "tag": "Assets",
+          "accession": "0001140361-23-043816",
+          "filed": "2023-09-13",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 305.448,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 68.894,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-23-043816",
+          "filed": "2023-09-13",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "ifrs-full",
+      "fcf": -15.716999999999988,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2024,
+      "q": 2,
+      "end": "2023-12-31",
+      "revenue": 42.574,
+      "op": -2.221,
+      "net": -5.228,
+      "eps": -0.072,
+      "ocf": 17.371,
+      "capex": 22.659,
+      "sbc": null,
+      "assets": 417.167,
+      "equity": 381.848,
+      "shares": null,
+      "cash": 90.307,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124008183/ef20015356_6k.htm",
+      "facts": {
+        "revenue": {
+          "v": 42.574,
+          "tag": "Revenue",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full"
+        },
+        "op": {
+          "v": -2.221,
+          "tag": "ProfitLossFromOperatingActivities",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full"
+        },
+        "net": {
+          "v": -5.228,
+          "tag": "ProfitLoss",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full"
+        },
+        "eps": {
+          "v": -0.072,
+          "tag": "DilutedEarningsLossPerShare",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full"
+        },
+        "ocf": {
+          "v": 17.371,
+          "tag": "CashFlowsFromUsedInOperatingActivities",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full",
+          "previous": {
+            "v": 3.875,
+            "tag": "CashFlowsFromUsedInOperatingActivities",
+            "accession": "0001878848-24-000036",
+            "filed": "2024-11-26",
+            "ns": "ifrs-full"
+          }
+        },
+        "capex": {
+          "v": 22.659,
+          "tag": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full",
+          "previous": {
+            "v": 8.73,
+            "tag": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+            "accession": "0001878848-24-000036",
+            "filed": "2024-11-26",
+            "ns": "ifrs-full"
+          }
+        },
+        "sbc": null,
+        "assets": {
+          "v": 417.167,
+          "tag": "Assets",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 381.848,
+          "tag": "Equity",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full"
+        },
+        "shares": null,
+        "cash": {
+          "v": 90.307,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-24-008183",
+          "filed": "2024-02-15",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "ifrs-full",
+      "fcf": -5.288,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2024,
+      "q": 3,
+      "end": "2024-03-31",
+      "revenue": 54.349,
+      "op": 6.023,
+      "net": 8.638,
+      "eps": 0.077,
+      "ocf": 26.643000000000004,
+      "capex": 81.275,
+      "sbc": null,
+      "assets": 723.603,
+      "equity": 677.24,
+      "shares": null,
+      "cash": 259.695,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124026268/ef20027345_6k.htm",
+      "facts": {
+        "revenue": {
+          "v": 54.349,
+          "tag": "Revenue",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full"
+        },
+        "op": {
+          "v": 6.023,
+          "tag": "ProfitLossFromOperatingActivities",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full"
+        },
+        "net": {
+          "v": 8.638,
+          "tag": "ProfitLoss",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full"
+        },
+        "eps": {
+          "v": 0.077,
+          "tag": "DilutedEarningsLossPerShare",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full"
+        },
+        "ocf": {
+          "v": 26.643000000000004,
+          "tag": "CashFlowsFromUsedInOperatingActivities",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full",
+          "previous": {
+            "v": 21.246,
+            "tag": "CashFlowsFromUsedInOperatingActivities",
+            "accession": "0001140361-24-008183",
+            "filed": "2024-02-15",
+            "ns": "ifrs-full"
+          }
+        },
+        "capex": {
+          "v": 81.275,
+          "tag": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full",
+          "previous": {
+            "v": 31.389,
+            "tag": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+            "accession": "0001140361-24-008183",
+            "filed": "2024-02-15",
+            "ns": "ifrs-full"
+          }
+        },
+        "sbc": null,
+        "assets": {
+          "v": 723.603,
+          "tag": "Assets",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 677.24,
+          "tag": "Equity",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full"
+        },
+        "shares": null,
+        "cash": {
+          "v": 259.695,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001140361-24-026268",
+          "filed": "2024-05-15",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "ifrs-full",
+      "fcf": -54.632000000000005,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2024,
+      "q": 4,
+      "end": "2024-06-30",
+      "revenue": null,
+      "op": null,
+      "net": null,
+      "eps": null,
+      "ocf": 4.329999999999998,
+      "capex": 29.19099999999999,
+      "sbc": null,
+      "assets": 1152.819,
+      "equity": 1097.471,
+      "shares": null,
+      "cash": 404.601,
+      "investmentCurrent": 6.53,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": 0,
+      "debtCombined": null,
+      "lease": 1.321,
+      "leaseC": 0.289,
+      "leaseL": 1.032,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000063/iren-20250630.htm",
+      "facts": {
+        "revenue": null,
+        "op": null,
+        "net": null,
+        "eps": null,
+        "ocf": {
+          "v": 4.329999999999998,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 47.889,
+            "tag": "CashFlowsFromUsedInOperatingActivities",
+            "accession": "0001140361-24-026268",
+            "filed": "2024-05-15",
+            "ns": "ifrs-full"
+          }
+        },
+        "capex": {
+          "v": 29.19099999999999,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 112.664,
+            "tag": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+            "accession": "0001140361-24-026268",
+            "filed": "2024-05-15",
+            "ns": "ifrs-full"
+          }
+        },
+        "sbc": null,
+        "assets": {
+          "v": 1152.819,
+          "tag": "Assets",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 1097.471,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 404.601,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 6.53,
+          "tag": "ShortTermInvestments",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": {
+          "v": 0,
+          "tag": "ConvertibleLongTermNotesPayable",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "debtCombined": null,
+        "lease": {
+          "v": 1.321,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 0.289,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 1.032,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -24.86099999999999,
+      "debt": null,
+      "liquid": 411.131,
+      "netDebt": null
+    },
+    {
+      "fy": 2025,
+      "q": 1,
+      "end": "2024-09-30",
+      "revenue": 52.764,
+      "op": -47.086,
+      "net": -51.703,
+      "eps": -0.27,
+      "ocf": -3.915,
+      "capex": 105.831,
+      "sbc": 8.184,
+      "assets": 1281.211,
+      "equity": 1129.677,
+      "shares": null,
+      "cash": 98.589,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000036/iren-20240930.htm",
+      "facts": {
+        "revenue": {
+          "v": 52.764,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -47.086,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -51.703,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.27,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": -3.915,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 105.831,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 8.184,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 1281.211,
+          "tag": "Assets",
+          "accession": "0001878848-24-000036",
+          "filed": "2024-11-26",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 1129.677,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 98.589,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001878848-24-000036",
+          "filed": "2024-11-26",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "ifrs-full",
+      "fcf": -109.74600000000001,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2025,
+      "q": 2,
+      "end": "2024-12-31",
+      "revenue": 116.144,
+      "op": 17.31,
+      "net": -21.888,
+      "eps": -0.1,
+      "ocf": 53.556,
+      "capex": 139.05899999999997,
+      "sbc": 7.975,
+      "assets": 1852.082,
+      "equity": 1245.645,
+      "shares": null,
+      "cash": 427.273,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000009/iren-20241231.htm",
+      "facts": {
+        "revenue": {
+          "v": 116.144,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": 17.31,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -21.888,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.1,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 53.556,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap",
+          "previous": {
+            "v": -3.915,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001878848-25-000081",
+            "filed": "2025-11-06",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 139.05899999999997,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 105.831,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001878848-25-000081",
+            "filed": "2025-11-06",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 7.975,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 8.184,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001878848-25-000081",
+            "filed": "2025-11-06",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 1852.082,
+          "tag": "Assets",
+          "accession": "0001878848-25-000009",
+          "filed": "2025-02-12",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 1245.645,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 427.273,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001878848-25-000009",
+          "filed": "2025-02-12",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "ifrs-full",
+      "fcf": -85.50299999999997,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2025,
+      "q": 3,
+      "end": "2025-03-31",
+      "revenue": 144.823,
+      "op": 29.215,
+      "net": -16.144,
+      "eps": -0.07,
+      "ocf": 93.10400000000001,
+      "capex": 144.452,
+      "sbc": 7.77,
+      "assets": 1989.755,
+      "equity": 1344.558,
+      "shares": null,
+      "cash": 184.333,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": null,
+      "debtLong": null,
+      "debtCombined": null,
+      "lease": null,
+      "leaseC": null,
+      "leaseL": null,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000043/iren-20250331.htm",
+      "facts": {
+        "revenue": {
+          "v": 144.823,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": 29.215,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -16.144,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.07,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 93.10400000000001,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 49.641,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001878848-26-000015",
+            "filed": "2026-02-05",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 144.452,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 244.89,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001878848-26-000015",
+            "filed": "2026-02-05",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 7.77,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 16.159,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001878848-26-000015",
+            "filed": "2026-02-05",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 1989.755,
+          "tag": "Assets",
+          "accession": "0001878848-25-000043",
+          "filed": "2025-05-14",
+          "ns": "ifrs-full"
+        },
+        "equity": {
+          "v": 1344.558,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 184.333,
+          "tag": "CashAndCashEquivalents",
+          "accession": "0001878848-25-000043",
+          "filed": "2025-05-14",
+          "ns": "ifrs-full"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": null,
+        "debtLong": null,
+        "debtCombined": null,
+        "lease": null,
+        "leaseC": null,
+        "leaseL": null,
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "ifrs-full",
+      "fcf": -51.347999999999985,
+      "debt": null,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2025,
+      "q": 4,
+      "end": "2025-06-30",
+      "revenue": 187.29200000000003,
+      "op": 17.888,
+      "net": 176.67600000000002,
+      "eps": null,
+      "ocf": 103.14099999999999,
+      "capex": 184.11400000000003,
+      "sbc": 18.713000000000005,
+      "assets": 2940.323,
+      "equity": 1817.488,
+      "shares": null,
+      "cash": 564.526,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 0,
+      "debtLong": 962.765,
+      "debtCombined": 962.765,
+      "lease": 1.467,
+      "leaseC": 0.404,
+      "leaseL": 1.063,
+      "financeLease": 0,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000063/iren-20250630.htm",
+      "facts": {
+        "revenue": {
+          "v": 187.29200000000003,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 52.764,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 116.144,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 144.823,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "op": {
+          "v": 17.888,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": -47.086,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 17.31,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 29.215,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "net": {
+          "v": 176.67600000000002,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": -51.703,
+              "tag": "NetIncomeLoss",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -21.888,
+              "tag": "NetIncomeLoss",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -16.144,
+              "tag": "NetIncomeLoss",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "eps": null,
+        "ocf": {
+          "v": 103.14099999999999,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": -3.915,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 53.556,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap",
+              "previous": {
+                "v": -3.915,
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accession": "0001878848-25-000081",
+                "filed": "2025-11-06",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 93.10400000000001,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 49.641,
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accession": "0001878848-26-000015",
+                "filed": "2026-02-05",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "capex": {
+          "v": 184.11400000000003,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 105.831,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 139.05899999999997,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 105.831,
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accession": "0001878848-25-000081",
+                "filed": "2025-11-06",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 144.452,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 244.89,
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accession": "0001878848-26-000015",
+                "filed": "2026-02-05",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "sbc": {
+          "v": 18.713000000000005,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 8.184,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 7.975,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 8.184,
+                "tag": "ShareBasedCompensation",
+                "accession": "0001878848-25-000081",
+                "filed": "2025-11-06",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 7.77,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 16.159,
+                "tag": "ShareBasedCompensation",
+                "accession": "0001878848-26-000015",
+                "filed": "2026-02-05",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "assets": {
+          "v": 2940.323,
+          "tag": "Assets",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 1817.488,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 564.526,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "ShortTermInvestments",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 0,
+          "tag": "ConvertibleNotesPayableCurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 962.765,
+          "tag": "ConvertibleLongTermNotesPayable",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 962.765,
+          "tag": "ConvertibleNotesPayable",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "lease": {
+          "v": 1.467,
+          "tag": "OperatingLeaseLiability",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "leaseC": {
+          "v": 0.404,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 1.063,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-25-000063",
+          "filed": "2025-08-28",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 0,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -80.97300000000004,
+      "debt": 962.765,
+      "liquid": 564.526,
+      "netDebt": 398.23900000000003
+    },
+    {
+      "fy": 2026,
+      "q": 1,
+      "end": "2025-09-30",
+      "revenue": 240.295,
+      "op": -76.405,
+      "net": 384.611,
+      "eps": 1.08,
+      "ocf": 142.353,
+      "capex": 180.307,
+      "sbc": 72.405,
+      "assets": 4267.374,
+      "equity": 2876.167,
+      "shares": null,
+      "cash": 1032.263,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 0,
+      "debtLong": 964.209,
+      "debtCombined": 964.209,
+      "lease": 1.423,
+      "leaseC": 0.4,
+      "leaseL": 1.023,
+      "financeLease": null,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000081/iren-20250930.htm",
+      "facts": {
+        "revenue": {
+          "v": 240.295,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -76.405,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": 384.611,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": 1.08,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 142.353,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 180.307,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 72.405,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 4267.374,
+          "tag": "Assets",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 2876.167,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 1032.263,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 0,
+          "tag": "ConvertibleNotesPayableCurrent",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 964.209,
+          "tag": "ConvertibleLongTermNotesPayable",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 964.209,
+          "tag": "ConvertibleNotesPayable",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "lease": null,
+        "leaseC": {
+          "v": 0.4,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 1.023,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-25-000081",
+          "filed": "2025-11-06",
+          "ns": "us-gaap"
+        },
+        "financeLease": null,
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -37.95399999999998,
+      "debt": 964.209,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2026,
+      "q": 2,
+      "end": "2025-12-31",
+      "revenue": 184.692,
+      "op": -116.403,
+      "net": -155.407,
+      "eps": -0.52,
+      "ocf": 71.65099999999998,
+      "capex": 539.694,
+      "sbc": 58.230999999999995,
+      "assets": 7027.577,
+      "equity": 2511.193,
+      "shares": null,
+      "cash": 3260.589,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 0,
+      "debtLong": 3685.296,
+      "debtCombined": 3685.296,
+      "lease": 1.338,
+      "leaseC": 0.402,
+      "leaseL": 0.936,
+      "financeLease": 155.914,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/iren-20251231.htm",
+      "facts": {
+        "revenue": {
+          "v": 184.692,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -116.403,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -155.407,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.52,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 71.65099999999998,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 142.353,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001878848-25-000081",
+            "filed": "2025-11-06",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 539.694,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 180.307,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001878848-25-000081",
+            "filed": "2025-11-06",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 58.230999999999995,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 72.405,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001878848-25-000081",
+            "filed": "2025-11-06",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 7027.577,
+          "tag": "Assets",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 2511.193,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 3260.589,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 0,
+          "tag": "ConvertibleNotesPayableCurrent",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 3685.296,
+          "tag": "ConvertibleLongTermNotesPayable",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 3685.296,
+          "tag": "ConvertibleNotesPayable",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "lease": null,
+        "leaseC": {
+          "v": 0.402,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 0.936,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 155.914,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001878848-26-000015",
+          "filed": "2026-02-05",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -468.043,
+      "debt": 3685.296,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2026,
+      "q": 3,
+      "end": "2026-03-31",
+      "revenue": 144.795,
+      "op": -233.523,
+      "net": -247.827,
+      "eps": -0.74,
+      "ocf": 75.32200000000003,
+      "capex": 949.156,
+      "sbc": 31.486999999999995,
+      "assets": 7264.897,
+      "equity": 2664.528,
+      "shares": null,
+      "cash": 2213.274,
+      "investmentCurrent": null,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 0,
+      "debtLong": 3687.832,
+      "debtCombined": 3687.832,
+      "lease": 2.825,
+      "leaseC": 0.54,
+      "leaseL": 2.285,
+      "financeLease": 274.256,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000026/iren-20260331.htm",
+      "facts": {
+        "revenue": {
+          "v": 144.795,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "op": {
+          "v": -233.523,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -247.827,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.74,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 75.32200000000003,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 214.004,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "accession": "0001878848-26-000015",
+            "filed": "2026-02-05",
+            "ns": "us-gaap"
+          }
+        },
+        "capex": {
+          "v": 949.156,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 720.001,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "accession": "0001878848-26-000015",
+            "filed": "2026-02-05",
+            "ns": "us-gaap"
+          }
+        },
+        "sbc": {
+          "v": 31.486999999999995,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap",
+          "previous": {
+            "v": 130.636,
+            "tag": "ShareBasedCompensation",
+            "accession": "0001878848-26-000015",
+            "filed": "2026-02-05",
+            "ns": "us-gaap"
+          }
+        },
+        "assets": {
+          "v": 7264.897,
+          "tag": "Assets",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 2664.528,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "shares": null,
+        "cash": {
+          "v": 2213.274,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": null,
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 0,
+          "tag": "ConvertibleNotesPayableCurrent",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 3687.832,
+          "tag": "ConvertibleLongTermNotesPayable",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 3687.832,
+          "tag": "ConvertibleNotesPayable",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "lease": null,
+        "leaseC": {
+          "v": 0.54,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 2.285,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 274.256,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001878848-26-000026",
+          "filed": "2026-05-08",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -873.834,
+      "debt": 3687.832,
+      "liquid": null,
+      "netDebt": null
+    },
+    {
+      "fy": 2026,
+      "q": 4,
+      "end": "2026-06-30",
+      "revenue": 137.22500000000002,
+      "op": -620.3829999999999,
+      "net": -683.9979999999999,
+      "eps": null,
+      "ocf": 1811.092,
+      "capex": 1328.849,
+      "sbc": 42.900000000000006,
+      "assets": 15790.039,
+      "equity": 4185.613,
+      "shares": 380.193608,
+      "cash": 5895.591,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 169.37,
+      "debtLong": 7423.574,
+      "debtCombined": 7592.944,
+      "lease": 2.786,
+      "leaseC": 0.555,
+      "leaseL": 2.231,
+      "financeLease": 243.796,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+      "facts": {
+        "revenue": {
+          "v": 137.22500000000002,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 240.295,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 184.692,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 144.795,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "op": {
+          "v": -620.3829999999999,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": -76.405,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -116.403,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -233.523,
+              "tag": "OperatingIncomeLoss",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "net": {
+          "v": -683.9979999999999,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 384.611,
+              "tag": "NetIncomeLoss",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -155.407,
+              "tag": "NetIncomeLoss",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap"
+            },
+            {
+              "v": -247.827,
+              "tag": "NetIncomeLoss",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap"
+            }
+          ]
+        },
+        "eps": null,
+        "ocf": {
+          "v": 1811.092,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 142.353,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 71.65099999999998,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 142.353,
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accession": "0001878848-25-000081",
+                "filed": "2025-11-06",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 75.32200000000003,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 214.004,
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accession": "0001878848-26-000015",
+                "filed": "2026-02-05",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "capex": {
+          "v": 1328.849,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 180.307,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 539.694,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 180.307,
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accession": "0001878848-25-000081",
+                "filed": "2025-11-06",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 949.156,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 720.001,
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accession": "0001878848-26-000015",
+                "filed": "2026-02-05",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "sbc": {
+          "v": 42.900000000000006,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap",
+          "components": [
+            {
+              "v": 72.405,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001878848-25-000081",
+              "filed": "2025-11-06",
+              "ns": "us-gaap"
+            },
+            {
+              "v": 58.230999999999995,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001878848-26-000015",
+              "filed": "2026-02-05",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 72.405,
+                "tag": "ShareBasedCompensation",
+                "accession": "0001878848-25-000081",
+                "filed": "2025-11-06",
+                "ns": "us-gaap"
+              }
+            },
+            {
+              "v": 31.486999999999995,
+              "tag": "ShareBasedCompensation",
+              "accession": "0001878848-26-000026",
+              "filed": "2026-05-08",
+              "ns": "us-gaap",
+              "previous": {
+                "v": 130.636,
+                "tag": "ShareBasedCompensation",
+                "accession": "0001878848-26-000015",
+                "filed": "2026-02-05",
+                "ns": "us-gaap"
+              }
+            }
+          ]
+        },
+        "assets": {
+          "v": 15790.039,
+          "tag": "Assets",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 4185.613,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "shares": {
+          "v": 380.193608,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+        },
+        "cash": {
+          "v": 5895.591,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 169.37,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 7423.574,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 7592.944,
+          "tag": "LongTermDebt",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "lease": null,
+        "leaseC": {
+          "v": 0.555,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 2.231,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 243.796,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001878848-26-000052",
+          "filed": "2026-08-27",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": 482.24300000000017,
+      "debt": 7592.9439999999995,
+      "liquid": 5895.591,
+      "netDebt": 1697.3529999999992
+    },
+    {
+      "fy": 2027,
+      "q": 1,
+      "end": "2026-09-30",
+      "revenue": 228,
+      "op": -186,
+      "net": -263,
+      "eps": -0.66,
+      "ocf": 529,
+      "capex": 2131,
+      "sbc": 106,
+      "assets": 20613,
+      "equity": 5116,
+      "shares": 406.865943,
+      "cash": 3522,
+      "investmentCurrent": 0,
+      "investmentLong": null,
+      "strategic": null,
+      "debtCurrent": 950,
+      "debtLong": 8947,
+      "debtCombined": 9897,
+      "lease": 7,
+      "leaseC": 3,
+      "leaseL": 4,
+      "financeLease": 311,
+      "preferred": null,
+      "interest": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+      "facts": {
+        "revenue": {
+          "v": 228,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+        },
+        "op": {
+          "v": -186,
+          "tag": "OperatingIncomeLoss",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "net": {
+          "v": -263,
+          "tag": "NetIncomeLoss",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "eps": {
+          "v": -0.66,
+          "tag": "EarningsPerShareDiluted",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "ocf": {
+          "v": 529,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "capex": {
+          "v": 2131,
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "sbc": {
+          "v": 106,
+          "tag": "ShareBasedCompensation",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "assets": {
+          "v": 20613,
+          "tag": "Assets",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "equity": {
+          "v": 5116,
+          "tag": "StockholdersEquity",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "shares": {
+          "v": 406.865943,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+        },
+        "cash": {
+          "v": 3522,
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "investmentCurrent": {
+          "v": 0,
+          "tag": "Reported financial statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+        },
+        "investmentLong": null,
+        "strategic": null,
+        "debtCurrent": {
+          "v": 950,
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "debtLong": {
+          "v": 8947,
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "debtCombined": {
+          "v": 9897,
+          "tag": "LongTermDebt",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "lease": null,
+        "leaseC": {
+          "v": 3,
+          "tag": "OperatingLeaseLiabilityCurrent",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "leaseL": {
+          "v": 4,
+          "tag": "OperatingLeaseLiabilityNoncurrent",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "financeLease": {
+          "v": 311,
+          "tag": "FinanceLeaseLiability",
+          "accession": "0001878848-26-000066",
+          "filed": "2026-11-05",
+          "ns": "us-gaap"
+        },
+        "preferred": null,
+        "interest": null
+      },
+      "basis": "us-gaap",
+      "fcf": -1602,
+      "debt": 9897,
+      "liquid": 3522,
+      "netDebt": 6375
+    }
+  ],
+  "filings": [
+    {
+      "accession": "0001878848-26-000066",
+      "form": "10-Q",
+      "end": "2026-09-30",
+      "filed": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+    },
+    {
+      "accession": "0001878848-26-000052",
+      "form": "10-K",
+      "end": "2026-06-30",
+      "filed": "2026-08-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+    },
+    {
+      "accession": "0001878848-26-000026",
+      "form": "10-Q",
+      "end": "2026-03-31",
+      "filed": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000026/iren-20260331.htm"
+    },
+    {
+      "accession": "0001878848-26-000015",
+      "form": "10-Q",
+      "end": "2025-12-31",
+      "filed": "2026-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/iren-20251231.htm"
+    },
+    {
+      "accession": "0001878848-25-000081",
+      "form": "10-Q",
+      "end": "2025-09-30",
+      "filed": "2025-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000081/iren-20250930.htm"
+    },
+    {
+      "accession": "0001878848-25-000063",
+      "form": "10-K",
+      "end": "2025-06-30",
+      "filed": "2025-08-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000063/iren-20250630.htm"
+    },
+    {
+      "accession": "0001878848-25-000047",
+      "form": "6-K",
+      "end": "2025-06-30",
+      "filed": "2025-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000047/irenlimited-6kbusinessupda.htm"
+    },
+    {
+      "accession": "0001140361-25-022454",
+      "form": "6-K",
+      "end": "2025-06-13",
+      "filed": "2025-06-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125022454/ef20050570_6k.htm"
+    },
+    {
+      "accession": "0001140361-25-022117",
+      "form": "6-K",
+      "end": "2025-06-11",
+      "filed": "2025-06-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125022117/ef20050462_6k.htm"
+    },
+    {
+      "accession": "0001140361-25-022103",
+      "form": "6-K",
+      "end": "2025-06-10",
+      "filed": "2025-06-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125022103/ef20050459_6k.htm"
+    },
+    {
+      "accession": "0001878848-25-000045",
+      "form": "6-K",
+      "end": "2025-06-30",
+      "filed": "2025-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000045/form6-kmay2025monthlyupdate.htm"
+    },
+    {
+      "accession": "0001878848-25-000043",
+      "form": "6-K",
+      "end": "2025-03-31",
+      "filed": "2025-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000043/iren-20250331.htm"
+    },
+    {
+      "accession": "0001878848-25-000037",
+      "form": "6-K",
+      "end": "2025-05-06",
+      "filed": "2025-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000037/form6-kapril2025monthlyupd.htm"
+    },
+    {
+      "accession": "0001878848-25-000034",
+      "form": "6-K",
+      "end": "2025-04-16",
+      "filed": "2025-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000034/irenlimited-6kbusinessupda.htm"
+    },
+    {
+      "accession": "0001878848-25-000031",
+      "form": "6-K",
+      "end": "2025-03-31",
+      "filed": "2025-04-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000031/form6-kmarch2025monthlyupd.htm"
+    },
+    {
+      "accession": "0001878848-25-000029",
+      "form": "6-K",
+      "end": "2025-03-31",
+      "filed": "2025-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000029/irenlimited-6kbusinessupda.htm"
+    },
+    {
+      "accession": "0001878848-25-000027",
+      "form": "6-K",
+      "end": "2025-03-20",
+      "filed": "2025-03-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000027/irenlimited-6krestatemento.htm"
+    },
+    {
+      "accession": "0001878848-25-000013",
+      "form": "6-K",
+      "end": "2025-03-17",
+      "filed": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000013/irenlimited-6ksweetwater2m.htm"
+    },
+    {
+      "accession": "0001878848-25-000011",
+      "form": "6-K",
+      "end": "2025-02-28",
+      "filed": "2025-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000011/form6-kfeb2025monthlyupdate.htm"
+    },
+    {
+      "accession": "0001878848-25-000009",
+      "form": "6-K",
+      "end": "2024-12-31",
+      "filed": "2025-02-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000009/iren-20241231.htm"
+    },
+    {
+      "accession": "0001878848-25-000005",
+      "form": "6-K",
+      "end": "2025-02-06",
+      "filed": "2025-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000005/form6-kjan2025monthlyupdate.htm"
+    },
+    {
+      "accession": "0001140361-25-001477",
+      "form": "6-K",
+      "end": "2025-01-21",
+      "filed": "2025-01-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125001477/ny20037451x2_6k.htm"
+    },
+    {
+      "accession": "0001878848-25-000003",
+      "form": "6-K",
+      "end": "2025-01-07",
+      "filed": "2025-01-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000003/form6-kdec2024monthlyupdate.htm"
+    },
+    {
+      "accession": "0001878848-24-000045",
+      "form": "6-K",
+      "end": "2024-12-23",
+      "filed": "2024-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000045/a6-kcover23dec24.htm"
+    },
+    {
+      "accession": "0001140361-24-048698",
+      "form": "6-K",
+      "end": "2024-12-06",
+      "filed": "2024-12-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124048698/ef20039649_6k.htm"
+    },
+    {
+      "accession": "0001878848-24-000043",
+      "form": "6-K",
+      "end": "2024-12-06",
+      "filed": "2024-12-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000043/form6-knovmonthlyupdate.htm"
+    },
+    {
+      "accession": "0001140361-24-048343",
+      "form": "6-K",
+      "end": "2024-12-04",
+      "filed": "2024-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124048343/ef20039452_6k.htm"
+    },
+    {
+      "accession": "0001878848-24-000041",
+      "form": "6-K",
+      "end": "2024-12-02",
+      "filed": "2024-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000041/a6-kcover2dec24.htm"
+    },
+    {
+      "accession": "0001878848-24-000039",
+      "form": "6-K",
+      "end": "2024-11-29",
+      "filed": "2024-11-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000039/a6-kcoveragmresult29nov2024.htm"
+    },
+    {
+      "accession": "0001878848-24-000036",
+      "form": "6-K",
+      "end": "2024-09-30",
+      "filed": "2024-11-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000036/iren-20240930.htm"
+    },
+    {
+      "accession": "0001878848-24-000029",
+      "form": "6-K",
+      "end": "2024-11-06",
+      "filed": "2024-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000029/form6-koctmonthlyupdate.htm"
+    },
+    {
+      "accession": "0001878848-24-000026",
+      "form": "6-K",
+      "end": "2024-10-16",
+      "filed": "2024-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000026/a6-kcover16oct24.htm"
+    },
+    {
+      "accession": "0001878848-24-000023",
+      "form": "6-K",
+      "end": "2024-10-10",
+      "filed": "2024-10-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000023/form6-kagm2024.htm"
+    },
+    {
+      "accession": "0001878848-24-000017",
+      "form": "6-K",
+      "end": "2024-10-04",
+      "filed": "2024-10-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000017/form6-ksepmonthlyupdate.htm"
+    },
+    {
+      "accession": "0001878848-24-000014",
+      "form": "6-K",
+      "end": "2024-09-23",
+      "filed": "2024-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000014/a6-kcover.htm"
+    },
+    {
+      "accession": "0001878848-24-000012",
+      "form": "6-K",
+      "end": "2024-09-16",
+      "filed": "2024-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000012/a6-knvidiah200purchase.htm"
+    },
+    {
+      "accession": "0001878848-24-000009",
+      "form": "6-K",
+      "end": "2024-09-09",
+      "filed": "2024-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000009/form6-kirenfy24australiana.htm"
+    },
+    {
+      "accession": "0001878848-24-000005",
+      "form": "6-K",
+      "end": "2024-09-05",
+      "filed": "2024-09-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884824000005/form6-kaugustmonthlyupdate.htm"
+    },
+    {
+      "accession": "0001628280-24-038679",
+      "form": "6-K",
+      "end": "2024-08-28",
+      "filed": "2024-08-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000162828024038679/form6-kcoverfy24results.htm"
+    },
+    {
+      "accession": "0001628280-24-038677",
+      "form": "20-F",
+      "end": "2024-06-30",
+      "filed": "2024-08-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000162828024038677/iren-20240630.htm"
+    },
+    {
+      "accession": "0001628280-24-034967",
+      "form": "6-K",
+      "end": "2024-08-06",
+      "filed": "2024-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000162828024034967/form6-kjulymonthlyupdate6a.htm"
+    },
+    {
+      "accession": "0001628280-24-032690",
+      "form": "6-K",
+      "end": "2024-07-24",
+      "filed": "2024-07-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000162828024032690/form6-kcover24july24vs.htm"
+    },
+    {
+      "accession": "0001628280-24-032505",
+      "form": "6-K",
+      "end": "2024-07-23",
+      "filed": "2024-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000162828024032505/form6-kcover23july24vs.htm"
+    },
+    {
+      "accession": "0001628280-24-031927",
+      "form": "6-K",
+      "end": "2024-07-16",
+      "filed": "2024-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000162828024031927/form6-kcover16july24vs.htm"
+    },
+    {
+      "accession": "0001628280-24-031225",
+      "form": "6-K",
+      "end": "2024-07-05",
+      "filed": "2024-07-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000162828024031225/form6-kjunemonthlyupdate5j.htm"
+    },
+    {
+      "accession": "0001140361-24-031860",
+      "form": "6-K",
+      "end": "2024-07-01",
+      "filed": "2024-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124031860/ef20031976_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-029066",
+      "form": "6-K",
+      "end": "2024-06-06",
+      "filed": "2024-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124029066/ef20030723_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-026268",
+      "form": "6-K",
+      "end": "2024-03-31",
+      "filed": "2024-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124026268/ef20027345_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-024431",
+      "form": "6-K",
+      "end": "2024-05-06",
+      "filed": "2024-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124024431/ef20028541_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-022673",
+      "form": "6-K",
+      "end": "2024-04-29",
+      "filed": "2024-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124022673/ef20027927_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-018471",
+      "form": "6-K",
+      "end": "2024-04-08",
+      "filed": "2024-04-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124018471/ef20026364_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-017811",
+      "form": "6-K",
+      "end": "2024-04-04",
+      "filed": "2024-04-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124017811/ef20026073_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-016752",
+      "form": "6-K",
+      "end": "2024-04-01",
+      "filed": "2024-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124016752/ef20025647_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-014505",
+      "form": "6-K",
+      "end": "2024-03-21",
+      "filed": "2024-03-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124014505/ny20024712x2_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-011575",
+      "form": "6-K",
+      "end": "2024-03-06",
+      "filed": "2024-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124011575/ef20023430_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-009334",
+      "form": "6-K",
+      "end": "2024-02-26",
+      "filed": "2024-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124009334/ef20022447_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-008183",
+      "form": "6-K",
+      "end": "2023-12-31",
+      "filed": "2024-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124008183/ef20015356_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-007666",
+      "form": "6-K",
+      "end": "2024-02-14",
+      "filed": "2024-02-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124007666/ef20021677_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-006216",
+      "form": "6-K",
+      "end": "2024-02-08",
+      "filed": "2024-02-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124006216/ef20021117_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-005947",
+      "form": "6-K",
+      "end": "2024-02-07",
+      "filed": "2024-02-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124005947/ef20020920_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-003281",
+      "form": "6-K",
+      "end": "2024-01-23",
+      "filed": "2024-01-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124003281/ef20019506_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-002189",
+      "form": "6-K",
+      "end": "2024-01-16",
+      "filed": "2024-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124002189/ef20018887_6k.htm"
+    },
+    {
+      "accession": "0001140361-24-000809",
+      "form": "6-K",
+      "end": "2024-01-05",
+      "filed": "2024-01-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036124000809/ef20018183_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-058745",
+      "form": "6-K",
+      "end": "2023-12-21",
+      "filed": "2023-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123058745/ef20017172_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-057724",
+      "form": "6-K",
+      "end": "2023-12-15",
+      "filed": "2023-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123057724/ef20016735_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-056563",
+      "form": "6-K",
+      "end": "2023-12-07",
+      "filed": "2023-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123056563/ef20016217_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-056444",
+      "form": "6-K",
+      "end": "2023-12-06",
+      "filed": "2023-12-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123056444/ef20016123_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-055324",
+      "form": "6-K",
+      "end": "2023-11-30",
+      "filed": "2023-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123055324/ef20015516_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-054211",
+      "form": "6-K",
+      "end": "2023-11-21",
+      "filed": "2023-11-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123054211/ef20015071_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-051704",
+      "form": "6-K",
+      "end": "2023-11-07",
+      "filed": "2023-11-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123051704/ef20014192_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-049227",
+      "form": "6-K",
+      "end": "2023-10-24",
+      "filed": "2023-10-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123049227/ef20013064_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-048935",
+      "form": "6-K",
+      "end": "2023-10-19",
+      "filed": "2023-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123048935/ef20012850_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-048916",
+      "form": "6-K",
+      "end": "2023-10-19",
+      "filed": "2023-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123048916/ef20012849_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-047243",
+      "form": "6-K",
+      "end": "2023-10-06",
+      "filed": "2023-10-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123047243/ef20012126_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-047077",
+      "form": "6-K",
+      "end": "2023-10-05",
+      "filed": "2023-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123047077/ef20012021_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-043825",
+      "form": "6-K",
+      "end": "2023-09-13",
+      "filed": "2023-09-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123043825/ef20010616_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-043816",
+      "form": "20-F",
+      "end": "2023-06-30",
+      "filed": "2023-09-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123043816/brhc20058647_20f.htm"
+    },
+    {
+      "accession": "0001140361-23-042844",
+      "form": "6-K",
+      "end": "2023-09-06",
+      "filed": "2023-09-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123042844/brhc20058546_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-041550",
+      "form": "6-K",
+      "end": "2023-08-29",
+      "filed": "2023-08-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123041550/brhc20058156_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-039183",
+      "form": "6-K",
+      "end": "2023-08-11",
+      "filed": "2023-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123039183/brhc20057412_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-037771",
+      "form": "6-K",
+      "end": "2023-08-03",
+      "filed": "2023-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123037771/brhc20056976_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-034881",
+      "form": "6-K",
+      "end": "2023-07-18",
+      "filed": "2023-07-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123034881/brhc20056018_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-033601",
+      "form": "6-K",
+      "end": "2023-07-07",
+      "filed": "2023-07-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123033601/brhc20055660_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-030386",
+      "form": "6-K",
+      "end": "2023-06-20",
+      "filed": "2023-06-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123030386/brhc20054635_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-028474",
+      "form": "6-K",
+      "end": "2023-06-06",
+      "filed": "2023-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123028474/brhc20054092_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-025866",
+      "form": "6-K",
+      "end": "2023-05-22",
+      "filed": "2023-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123025866/brhc20053301_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-023096",
+      "form": "6-K",
+      "end": "2023-05-05",
+      "filed": "2023-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123023096/brhc20052559_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-020410",
+      "form": "6-K",
+      "end": "2023-04-26",
+      "filed": "2023-04-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123020410/brhc20051994_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-019286",
+      "form": "6-K",
+      "end": "2023-04-20",
+      "filed": "2023-04-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123019286/brhc20051688_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-018117",
+      "form": "6-K",
+      "end": "2023-04-13",
+      "filed": "2023-04-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123018117/brhc20051418_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-016921",
+      "form": "6-K",
+      "end": "2023-04-06",
+      "filed": "2023-04-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123016921/brhc10051144_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-015624",
+      "form": "6-K",
+      "end": "2023-04-03",
+      "filed": "2023-04-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123015624/brhc10050847_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-013234",
+      "form": "6-K",
+      "end": "2023-03-23",
+      "filed": "2023-03-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123013234/brhc10050200_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-011293",
+      "form": "6-K",
+      "end": "2023-03-13",
+      "filed": "2023-03-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123011293/brhc10049683_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-010398",
+      "form": "6-K",
+      "end": "2023-03-07",
+      "filed": "2023-03-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123010398/brhc10049433_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-007261",
+      "form": "6-K",
+      "end": "2022-12-31",
+      "filed": "2023-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123007261/brhc10048129_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-006173",
+      "form": "6-K",
+      "end": "2023-02-13",
+      "filed": "2023-02-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123006173/brhc10048150_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-004859",
+      "form": "6-K",
+      "end": "2023-02-07",
+      "filed": "2023-02-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123004859/brhc10047684_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-002653",
+      "form": "6-K",
+      "end": "2023-01-24",
+      "filed": "2023-01-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123002653/brhc10047017_6k.htm"
+    },
+    {
+      "accession": "0001140361-23-001425",
+      "form": "6-K",
+      "end": "2023-01-12",
+      "filed": "2023-01-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036123001425/brhc10046583_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-046058",
+      "form": "6-K",
+      "end": "2022-12-19",
+      "filed": "2022-12-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122046058/brhc10045582_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-045327",
+      "form": "6-K",
+      "end": "2022-12-13",
+      "filed": "2022-12-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122045327/brhc10045374_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-042419",
+      "form": "6-K",
+      "end": "2022-11-21",
+      "filed": "2022-11-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122042419/ny20005141x6_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-040205",
+      "form": "6-K",
+      "end": "2022-11-07",
+      "filed": "2022-11-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122040205/brhc10043825_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-040124",
+      "form": "6-K",
+      "end": "2022-11-07",
+      "filed": "2022-11-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122040124/brhc10043824_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-039870",
+      "form": "6-K",
+      "end": "2022-11-03",
+      "filed": "2022-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122039870/brhc10043708_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-039464",
+      "form": "6-K",
+      "end": "2022-11-02",
+      "filed": "2022-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122039464/brhc10043621_6-k.htm"
+    },
+    {
+      "accession": "0001140361-22-037032",
+      "form": "6-K",
+      "end": "2022-10-13",
+      "filed": "2022-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122037032/brhc10042843_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-036514",
+      "form": "6-K",
+      "end": "2022-10-07",
+      "filed": "2022-10-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122036514/brhc10042779_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-034785",
+      "form": "6-K",
+      "end": "2022-09-27",
+      "filed": "2022-09-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122034785/brhc10042311_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-034467",
+      "form": "F-1",
+      "end": "",
+      "filed": "2022-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122034467/ny20005141x1_f1.htm"
+    },
+    {
+      "accession": "0001140361-22-034465",
+      "form": "6-K",
+      "end": "2022-09-23",
+      "filed": "2022-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122034465/ny20005141x2_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-033208",
+      "form": "20-F",
+      "end": "2022-06-30",
+      "filed": "2022-09-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122033208/brhc10041484_20f.htm"
+    },
+    {
+      "accession": "0001140361-22-033184",
+      "form": "6-K",
+      "end": "2022-09-13",
+      "filed": "2022-09-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122033184/brhc10041815_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-032488",
+      "form": "6-K",
+      "end": "2022-09-07",
+      "filed": "2022-09-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122032488/brhc10041690_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-028827",
+      "form": "6-K",
+      "end": "2022-08-09",
+      "filed": "2022-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122028827/brhc10040595_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-028560",
+      "form": "6-K",
+      "end": "2022-08-08",
+      "filed": "2022-08-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122028560/brhc10040538_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-027558",
+      "form": "6-K",
+      "end": "2022-08-01",
+      "filed": "2022-08-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122027558/brhc10040234_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-025326",
+      "form": "6-K",
+      "end": "2022-07-07",
+      "filed": "2022-07-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122025326/brhc10039406_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-023553",
+      "form": "6-K",
+      "end": "2022-06-21",
+      "filed": "2022-06-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122023553/brhc10038941_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-022087",
+      "form": "6-K",
+      "end": "2022-06-07",
+      "filed": "2022-06-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122022087/brhc10038493_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-019377",
+      "form": "6-K",
+      "end": "2022-05-16",
+      "filed": "2022-05-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122019377/brhc10037765_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-018660",
+      "form": "6-K",
+      "end": "2022-05-11",
+      "filed": "2022-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122018660/brhc10037367_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-017746",
+      "form": "6-K",
+      "end": "2022-05-05",
+      "filed": "2022-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122017746/brhc10037185_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-013470",
+      "form": "6-K",
+      "end": "2022-04-07",
+      "filed": "2022-04-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122013470/brhc10036222_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-011289",
+      "form": "6-K",
+      "end": "2022-03-28",
+      "filed": "2022-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122011289/brhc10035767_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-008268",
+      "form": "6-K",
+      "end": "2022-03-08",
+      "filed": "2022-03-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122008268/brhc10034779_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-004329",
+      "form": "6-K",
+      "end": "2022-02-09",
+      "filed": "2022-02-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122004329/brhc10033638_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-003999",
+      "form": "6-K",
+      "end": "2022-02-04",
+      "filed": "2022-02-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122003999/brhc10033528_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-003997",
+      "form": "6-K",
+      "end": "2022-02-07",
+      "filed": "2022-02-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122003997/brhc10033560_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-002298",
+      "form": "6-K",
+      "end": "2022-01-21",
+      "filed": "2022-01-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122002298/brhc10033000_6k.htm"
+    },
+    {
+      "accession": "0001140361-22-001204",
+      "form": "6-K",
+      "end": "2022-01-11",
+      "filed": "2022-01-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036122001204/brhc10032650_6k.htm"
+    },
+    {
+      "accession": "0001140361-21-040953",
+      "form": "6-K",
+      "end": "2021-12-08",
+      "filed": "2021-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036121040953/brhc10031628_6k.htm"
+    },
+    {
+      "accession": "0001140361-21-038558",
+      "form": "424B4",
+      "end": "",
+      "filed": "2021-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036121038558/ny20000275x14_424b4.htm"
+    },
+    {
+      "accession": "0001140361-21-035328",
+      "form": "F-1",
+      "end": "",
+      "filed": "2021-10-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036121035328/ny20000275x5_f1.htm"
+    }
+  ],
+  "priceSource": "https://query1.finance.yahoo.com/v8/finance/chart/IREN?period1=1325376000&period2=1797638400&interval=1d",
+  "price": {
+    "date": "2026-12-18",
+    "close": 14.180000305175781
+  },
+  "history": [
+    {
+      "fy": 2021,
+      "date": null,
+      "close": null,
+      "marketCap": null
+    },
+    {
+      "fy": 2022,
+      "date": "2022-06-30",
+      "close": 3.3499999046325684,
+      "marketCap": null
+    },
+    {
+      "fy": 2023,
+      "date": "2023-06-30",
+      "close": 4.659999847412109,
+      "marketCap": null
+    },
+    {
+      "fy": 2024,
+      "date": "2024-06-28",
+      "close": 11.289999961853027,
+      "marketCap": null
+    },
+    {
+      "fy": 2025,
+      "date": "2025-06-30",
+      "close": 14.569999694824219,
+      "marketCap": null
+    },
+    {
+      "fy": 2026,
+      "date": "2026-06-30",
+      "close": 45.72999954223633,
+      "marketCap": 17386.253519801176
+    }
+  ]
+}
