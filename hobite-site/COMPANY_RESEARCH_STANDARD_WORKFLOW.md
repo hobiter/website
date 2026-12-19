@@ -11,6 +11,7 @@ Create a publishable, institutional-grade company research page with:
 - Operating metrics
 - Company-specific economics
 - Forecast and valuation model
+- Price-implied expectations, 5- and 10-year returns, and downside risk (Phase 6A)
 - Historical valuation context
 - Chart dashboard
 - Source audit
@@ -209,6 +210,70 @@ Output:
 
 - `forecastModel.ts`
 
+## Phase 6A: Price-Implied Expectations and Returns
+
+Required for new company reports and valuation updates. Use the same dated price,
+share basis and operating forecasts as Phase 6 in both languages. Start with
+reverse DCF and the expectations gap. Keep reported results, company guidance,
+analyst consensus and Hobite assumptions in separate columns.
+
+### Price and growth
+
+Record the closing price `P0`, date, currency, listing, split adjustments, ADR
+ratio where relevant, and latest available filing. Run both 5- and 10-year
+horizons. Show the following side by side:
+
+| Measure | Calculation or source |
+| --- | --- |
+| Reverse DCF | Solve for one operating driver, such as revenue CAGR, that makes modeled equity value per share equal to `P0`. Disclose the fixed margin, reinvestment, dilution, discount rate, terminal assumptions and enterprise-to-equity bridge. |
+| Implied EPS CAGR | For positive normalized EPS and a stated exit P/E, solve for the EPS path consistent with `P0` at the modeled cost of equity. Label this a conditional estimate, not analyst consensus. |
+| Hobite base case | Derive growth from the latest annual and quarterly figures and company-specific operating drivers, independently of the share price. |
+| Expectations gap | Hobite growth minus price-implied growth, in percentage points. Match the metric, starting period, accounting basis and horizon. Never subtract EPS growth from revenue growth. |
+| Growth required for a 15% annual return | Re-run the EPS calculation at a 15% shareholder return hurdle. Show required terminal EPS and EPS CAGR. This is a benchmark, not a forecast or an automatic DCF discount rate. |
+
+For a horizon of `N` years, annual equity return `r`, exit multiple `M` and
+year-end dividends per share `D_t`, use:
+
+```text
+Required EPS_N = (P0 * (1 + r)^N - sum(D_t * (1 + r)^(N - t), t=1..N)) / M
+Required EPS CAGR = (Required EPS_N / EPS_0)^(1/N) - 1
+```
+
+Use diluted per-share forecasts. Do not count buybacks again as cash distributions.
+If EPS is nonpositive or the multiple is unsuitable, mark EPS CAGR unavailable
+and use a supported alternative, such as FCF per share or a bank equity model.
+Report an unsolved reverse valuation as unavailable with the reason.
+
+### Scenarios and risk
+
+For each horizon, show bear, base and bull assumptions, probability, present fair
+value, terminal price, dividends and annualized total return. Cite the operating
+evidence for each probability. If weights cannot be justified, show unweighted
+cases and leave weighted figures unavailable. Do not default to equal weights.
+
+| Measure | Definition |
+| --- | --- |
+| Probability-weighted fair value | Sum of each scenario's **present** per-share value times its probability. Keep this separate from future prices. |
+| Expected 5Y / 10Y CAGR | Annualize probability-weighted terminal wealth: `(sum(p_i * W_i) / P0)^(1/N) - 1`. Define `W_i` as terminal price plus accumulated dividends under a disclosed reinvestment assumption. Do not average scenario CAGRs. |
+| Downside risk | Bear-case total return `W_bear / P0 - 1`, with horizon. A scenario loss is not a maximum drawdown. |
+| Reward/risk ratio | Bull-case gain divided by absolute bear-case loss over the same horizon. Only report when the cases straddle break-even. |
+| Margin of safety | `1 - P0 / fair value` for positive present fair value. Identify the reference case and retain negative results. |
+| Interest-rate sensitivity | Reprice at the base discount rate and at +/-50 and +/-100 basis points. Hold operating inputs fixed. Date the benchmark yield; distinguish it from WACC and cost of equity. |
+
+### Updates and invalidation
+
+- Record the strongest contrary evidence and measurable thesis invalidation conditions: KPI, threshold, observation period, source and affected assumption.
+- On each update, separate price changes from forecast revisions. Recalculate returns at the new price using the prior assumptions before updating the model. Record the old and new inputs.
+- For material drawdowns, report changes in earnings, cash flow, competitive position and financing costs where supported. Do not infer undervaluation from a price decline.
+- For portfolio work only, show position weight and portfolio loss under the bear case when holdings are available. Keep price trends and technical levels separate from intrinsic value.
+
+Use descriptive headings, short tables, dates and units. For data-only requests,
+omit opinions, rhetorical questions, trade recommendations and illustrative scenarios.
+
+Method references: [Kobeissi Letter, 13 Dec 2026](https://x.com/KobeissiLetter/status/2132142721993204221)
+and [Damodaran, intrinsic valuation](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/intrinsicvsrelative.htm).
+The 15% hurdle and reporting conventions are Hobite assumptions.
+
 ## Phase 7: Historical Valuation
 
 Join historical year-end market data with annual financials.
@@ -249,8 +314,9 @@ Recommended sections:
 9. Competition
 10. Management
 11. Risks
-12. Valuation
-13. Investment Conclusion
+12. Valuation and price-implied expectations
+13. Five- and ten-year returns, downside and thesis invalidation
+14. Investment Conclusion
 
 Output:
 
@@ -265,6 +331,7 @@ The page should render:
 - Finished investment report
 - Chart dashboard
 - Forecast and DCF
+- Phase 6A comparison and risk tables, with unavailable values explained
 - Historical valuation
 - Operating metrics database
 - Company-specific economics database
@@ -293,6 +360,7 @@ Recommended chart groups:
 - Operating metrics
 - Company-specific economics
 - Valuation and forecast
+- Price-implied vs. base-case vs. hurdle growth, 5Y/10Y scenario returns and discount-rate sensitivity
 
 Charts should be scan-friendly and backed by typed data modules.
 
@@ -325,6 +393,10 @@ Checks:
 - Source URL shape
 - Representative source endpoints
 - Market data endpoint
+- Reverse valuation reproduces the dated price within the stated tolerance; required EPS reproduces the return hurdle.
+- Scenario weights are nonnegative and sum to 100% when used. Present values and terminal wealth are reconciled separately.
+- Match firm cash flows to WACC and equity cash flows to cost of equity. Exclude perpetual-growth cases with growth at or above the discount rate.
+- Confirm matching units, horizons, source dates and values across tables, charts and language versions.
 - Company IR endpoint
 - Build command status
 
@@ -386,6 +458,7 @@ Implementation is complete when:
 - Major historical financials are SEC-backed.
 - Company-specific economics are included.
 - Forecast and valuation are included.
+- Phase 6A is complete for both horizons, with data gaps and unsupported calculations explicitly marked.
 - Historical valuation is included.
 - Chart dashboard is included.
 - Source audit is included.
