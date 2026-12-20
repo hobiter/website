@@ -631,17 +631,17 @@
         "assets": 206.803,
         "equity": 157.293,
         "cash": 10.605,
-        "investments": 39.065,
-        "longInvestments": null,
+        "investments": 51.951,
+        "longInvestments": 22.251,
         "currentDebt": 0.999,
         "longDebt": 7.469,
         "combinedDebt": 8.468,
         "leases": 2.944,
         "sbc": 6.386,
         "debt": 8.468,
-        "liquid": 49.67,
-        "cashAndInvestments": null,
-        "netDebt": -41.202,
+        "liquid": 62.556,
+        "cashAndInvestments": 84.807,
+        "netDebt": -54.087999999999994,
         "evidence": {
           "assets": {
             "value": 206.803,
@@ -659,11 +659,15 @@
             "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm"
           },
           "investments": {
-            "value": 39.065,
-            "tag": "DebtSecuritiesCurrent",
-            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/0001045810-26-000052-index.htm"
+            "value": 51.951,
+            "tag": "Balance-sheet marketable debt and equity securities",
+            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           },
-          "longInvestments": null,
+          "longInvestments": {
+            "value": 22.251,
+            "tag": "Non-marketable securities; not assumed liquid",
+            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+          },
           "currentDebt": {
             "value": 0.999,
             "tag": "DebtCurrent",
@@ -1885,17 +1889,17 @@
         "assets": 206.803,
         "equity": 157.293,
         "cash": 10.605,
-        "investments": 39.065,
-        "longInvestments": null,
+        "investments": 51.951,
+        "longInvestments": 22.251,
         "currentDebt": 0.999,
         "longDebt": 7.469,
         "combinedDebt": 8.468,
         "leases": 2.944,
         "sbc": null,
         "debt": 8.468,
-        "liquid": 49.67,
-        "cashAndInvestments": null,
-        "netDebt": -41.202,
+        "liquid": 62.556,
+        "cashAndInvestments": 84.807,
+        "netDebt": -54.087999999999994,
         "evidence": {
           "assets": {
             "value": 206.803,
@@ -1913,11 +1917,15 @@
             "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm"
           },
           "investments": {
-            "value": 39.065,
-            "tag": "DebtSecuritiesCurrent",
-            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/0001045810-26-000052-index.htm"
+            "value": 51.951,
+            "tag": "Balance-sheet marketable debt and equity securities",
+            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           },
-          "longInvestments": null,
+          "longInvestments": {
+            "value": 22.251,
+            "tag": "Non-marketable securities; not assumed liquid",
+            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+          },
           "currentDebt": {
             "value": 0.999,
             "tag": "DebtCurrent",
@@ -2074,17 +2082,17 @@
         "assets": 372.188,
         "equity": 266.666,
         "cash": 29.089,
-        "investments": 24.423,
-        "longInvestments": 11.777,
+        "investments": 68.642,
+        "longInvestments": 65.528,
         "currentDebt": 0,
         "longDebt": 32.371,
         "combinedDebt": 32.371,
         "leases": 6.342,
         "sbc": null,
         "debt": 32.371,
-        "liquid": 53.512,
-        "cashAndInvestments": 65.289,
-        "netDebt": -21.141,
+        "liquid": 97.731,
+        "cashAndInvestments": 163.25900000000001,
+        "netDebt": -65.35999999999999,
         "evidence": {
           "assets": {
             "value": 372.188,
@@ -2102,14 +2110,14 @@
             "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
           },
           "investments": {
-            "value": 24.423,
-            "tag": "DebtSecuritiesCurrent",
-            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+            "value": 68.642,
+            "tag": "Balance-sheet marketable debt and equity securities",
+            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           },
           "longInvestments": {
-            "value": 11.777,
-            "tag": "Total available-for-sale debt securities less current debt securities",
-            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+            "value": 65.528,
+            "tag": "Non-marketable securities; not assumed liquid",
+            "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
           },
           "currentDebt": {
             "value": 0,
@@ -2143,36 +2151,56 @@
         "end": "2015-12-31",
         "fy": 2015,
         "q": 0,
-        "assets": null,
-        "equity": 1194.9701,
+        "assets": 1657.3974,
+        "equity": 1194.0077,
         "cash": 562.6889,
-        "investments": null,
-        "longInvestments": null,
-        "currentDebt": null,
-        "longDebt": null,
+        "investments": 23.4719,
+        "longInvestments": 10.9018,
+        "currentDebt": 62.9916,
+        "longDebt": 191.9976,
         "combinedDebt": null,
         "leases": null,
         "sbc": null,
-        "debt": null,
-        "liquid": null,
-        "cashAndInvestments": null,
-        "netDebt": null,
+        "debt": 254.9892,
+        "liquid": 586.1608,
+        "cashAndInvestments": 597.0626,
+        "netDebt": -331.1716,
         "evidence": {
-          "assets": null,
+          "assets": {
+            "value": 1657.3974,
+            "tag": "2015 audited IFRS consolidated balance sheet; current investments FVPL + AFS + HTM; noncurrent AFS + HTM; debt short loans + current portion and bonds + bank loans",
+            "source": "https://investor.tsmc.com/sites/ir/sec-filings/20F-2015.pdf"
+          },
           "equity": {
-            "value": 1194.9701,
-            "tag": "Equity",
-            "source": "https://www.sec.gov/Archives/edgar/data/1046179/000119312518121866/0001193125-18-121866-index.htm"
+            "value": 1194.0077,
+            "tag": "2015 audited IFRS consolidated balance sheet; current investments FVPL + AFS + HTM; noncurrent AFS + HTM; debt short loans + current portion and bonds + bank loans",
+            "source": "https://investor.tsmc.com/sites/ir/sec-filings/20F-2015.pdf"
           },
           "cash": {
             "value": 562.6889,
             "tag": "CashAndCashEquivalents",
             "source": "https://www.sec.gov/Archives/edgar/data/1046179/000119312518121866/0001193125-18-121866-index.htm"
           },
-          "investments": null,
-          "longInvestments": null,
-          "currentDebt": null,
-          "longDebt": null,
+          "investments": {
+            "value": 23.4719,
+            "tag": "2015 audited IFRS consolidated balance sheet; current investments FVPL + AFS + HTM; noncurrent AFS + HTM; debt short loans + current portion and bonds + bank loans",
+            "source": "https://investor.tsmc.com/sites/ir/sec-filings/20F-2015.pdf"
+          },
+          "longInvestments": {
+            "value": 10.9018,
+            "tag": "2015 audited IFRS consolidated balance sheet; current investments FVPL + AFS + HTM; noncurrent AFS + HTM; debt short loans + current portion and bonds + bank loans",
+            "source": "https://investor.tsmc.com/sites/ir/sec-filings/20F-2015.pdf"
+          },
+          "currentDebt": {
+            "value": 62.9916,
+            "tag": "2015 audited IFRS consolidated balance sheet; current investments FVPL + AFS + HTM; noncurrent AFS + HTM; debt short loans + current portion and bonds + bank loans",
+            "source": "https://investor.tsmc.com/sites/ir/sec-filings/20F-2015.pdf"
+          },
+          "longDebt": {
+            "value": 191.9976,
+            "tag": "2015 audited IFRS consolidated balance sheet; current investments FVPL + AFS + HTM; noncurrent AFS + HTM; debt short loans + current portion and bonds + bank loans",
+            "source": "https://investor.tsmc.com/sites/ir/sec-filings/20F-2015.pdf"
+          },
           "combinedDebt": null,
           "leases": null,
           "sbc": null
@@ -9124,15 +9152,15 @@
         "cash": 4.0965,
         "investments": 0.3054,
         "longInvestments": null,
-        "currentDebt": null,
+        "currentDebt": 0.0256,
         "longDebt": 4.3853,
         "combinedDebt": null,
         "leases": null,
         "sbc": null,
-        "debt": null,
+        "debt": 4.4109,
         "liquid": 4.4018999999999995,
         "cashAndInvestments": null,
-        "netDebt": null,
+        "netDebt": 0.009000000000000341,
         "evidence": {
           "assets": {
             "value": 31.912599999999998,
@@ -9155,11 +9183,15 @@
             "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
           },
           "longInvestments": null,
-          "currentDebt": null,
+          "currentDebt": {
+            "value": 0.0256,
+            "tag": "IFRS statutory interim carrying value: current debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000093796622000019/statutoryinterimreport2022.htm"
+          },
           "longDebt": {
             "value": 4.3853,
-            "tag": "Long-term debt",
-            "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+            "tag": "IFRS statutory interim carrying value: noncurrent debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000093796622000019/statutoryinterimreport2022.htm"
           },
           "combinedDebt": null,
           "leases": null,
@@ -9336,15 +9368,15 @@
         "cash": 6.3413,
         "investments": 0.0050999999999999995,
         "longInvestments": null,
-        "currentDebt": null,
+        "currentDebt": 0.7479,
         "longDebt": 4.5178,
         "combinedDebt": null,
         "leases": null,
         "sbc": null,
-        "debt": null,
+        "debt": 5.265700000000001,
         "liquid": 6.3464,
         "cashAndInvestments": null,
-        "netDebt": null,
+        "netDebt": -1.0806999999999993,
         "evidence": {
           "assets": {
             "value": 36.9285,
@@ -9367,11 +9399,15 @@
             "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
           },
           "longInvestments": null,
-          "currentDebt": null,
+          "currentDebt": {
+            "value": 0.7479,
+            "tag": "IFRS statutory interim carrying value: current debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000093796623000026/asmlstatutoryinterimrepo.htm"
+          },
           "longDebt": {
             "value": 4.5178,
-            "tag": "Long-term debt",
-            "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+            "tag": "IFRS statutory interim carrying value: noncurrent debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000093796623000026/asmlstatutoryinterimrepo.htm"
           },
           "combinedDebt": null,
           "leases": null,
@@ -9548,15 +9584,15 @@
         "cash": 4.8136,
         "investments": 0.2053,
         "longInvestments": null,
-        "currentDebt": null,
+        "currentDebt": 0.0001,
         "longDebt": 4.6082,
         "combinedDebt": null,
         "leases": null,
         "sbc": null,
-        "debt": null,
+        "debt": 4.6083,
         "liquid": 5.0189,
         "cashAndInvestments": null,
-        "netDebt": null,
+        "netDebt": -0.4106000000000005,
         "evidence": {
           "assets": {
             "value": 40.741,
@@ -9579,11 +9615,15 @@
             "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
           },
           "longInvestments": null,
-          "currentDebt": null,
+          "currentDebt": {
+            "value": 0.0001,
+            "tag": "IFRS statutory interim carrying value: current debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000019/asmlstatutoryinterimrepo.htm"
+          },
           "longDebt": {
             "value": 4.6082,
-            "tag": "Long-term debt",
-            "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+            "tag": "IFRS statutory interim carrying value: noncurrent debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000019/asmlstatutoryinterimrepo.htm"
           },
           "combinedDebt": null,
           "leases": null,
@@ -9756,15 +9796,15 @@
         "cash": 7.2435,
         "investments": 0.0054,
         "longInvestments": null,
-        "currentDebt": null,
+        "currentDebt": 1.0069,
         "longDebt": 3.6989,
         "combinedDebt": null,
         "leases": null,
         "sbc": null,
-        "debt": null,
+        "debt": 4.7058,
         "liquid": 7.2489,
         "cashAndInvestments": null,
-        "netDebt": null,
+        "netDebt": -2.5431,
         "evidence": {
           "assets": {
             "value": 44.8491,
@@ -9787,11 +9827,15 @@
             "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
           },
           "longInvestments": null,
-          "currentDebt": null,
+          "currentDebt": {
+            "value": 1.0069,
+            "tag": "IFRS statutory interim carrying value: current debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000162828025034992/statutoryinterimreport20.htm"
+          },
           "longDebt": {
             "value": 3.6989,
-            "tag": "Long-term debt",
-            "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+            "tag": "IFRS statutory interim carrying value: noncurrent debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000162828025034992/statutoryinterimreport20.htm"
           },
           "combinedDebt": null,
           "leases": null,
@@ -9964,15 +10008,15 @@
         "cash": 6.6719,
         "investments": 0.9096000000000001,
         "longInvestments": null,
-        "currentDebt": null,
-        "longDebt": 1.9844000000000002,
+        "currentDebt": 1.7353,
+        "longDebt": 1.9844,
         "combinedDebt": null,
         "leases": null,
         "sbc": null,
-        "debt": null,
+        "debt": 3.7197,
         "liquid": 7.5815,
         "cashAndInvestments": null,
-        "netDebt": null,
+        "netDebt": -3.8618,
         "evidence": {
           "assets": {
             "value": 50.214800000000004,
@@ -9995,11 +10039,15 @@
             "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
           },
           "longInvestments": null,
-          "currentDebt": null,
+          "currentDebt": {
+            "value": 1.7353,
+            "tag": "IFRS statutory interim carrying value: current debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm"
+          },
           "longDebt": {
-            "value": 1.9844000000000002,
-            "tag": "Long-term debt",
-            "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+            "value": 1.9844,
+            "tag": "IFRS statutory interim carrying value: noncurrent debt",
+            "source": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm"
           },
           "combinedDebt": null,
           "leases": null,

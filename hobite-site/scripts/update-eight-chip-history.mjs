@@ -190,6 +190,10 @@ for(const [ticker,end,fiscalYear,quarter,rev,cash,capex,eps,url] of [
     capex:press(capex*1e6,url,"Capital investment"),eps:press(eps,url,"Diluted EPS")});
 }
 for(const rows of Object.values(quarters))rows.sort((a,b)=>a.end.localeCompare(b.end));
+const q4Detail=JSON.parse(await readFile(new URL('../app/research/_chip-trends/q4Detail.json',import.meta.url),'utf8'));
+for(const [ticker,rows] of Object.entries(q4Detail))for(const r of quarters[ticker])if(rows[r.end]?.eps){
+  const e=rows[r.end].eps;r.eps=press(e.value,e.source,e.tag);
+}
 if (process.argv.includes("--write")) {
   await writeFile(new URL("../app/research/_chip-trends/history.json", import.meta.url), JSON.stringify(history,null,2)+"\n");
   await writeFile(new URL("../app/research/_chip-trends/quarters.json", import.meta.url), JSON.stringify(quarters,null,2)+"\n");

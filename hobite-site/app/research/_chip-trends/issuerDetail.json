@@ -1,0 +1,2754 @@
+{
+  "ASML": {
+    "2024-06-30": {
+      "gross": {
+        "value": 3.2121999999999997,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "op": {
+        "value": 1.8346,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "net": {
+        "value": 1.5779,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "rd": {
+        "value": 1.1005999999999998,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "systemSales": {
+        "value": 4.7608999999999995,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "serviceSales": {
+        "value": 1.4819,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "basic": {
+        "value": 0.3932,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "diluted": {
+        "value": 0.3935,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "sbc": {
+        "value": 0.0465,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "buyback": {
+        "value": 0.1149,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "dividends": {
+        "value": 0.6882999999999999,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "issuance": {
+        "value": 0.0312,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2024-09-29": {
+      "gross": {
+        "value": 3.7934,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "op": {
+        "value": 2.4412,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "net": {
+        "value": 2.0765,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "rd": {
+        "value": 1.0552000000000001,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "systemSales": {
+        "value": 5.926,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "serviceSales": {
+        "value": 1.5413,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "basic": {
+        "value": 0.3932,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "diluted": {
+        "value": 0.3936,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "sbc": {
+        "value": 0.0533,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "buyback": {
+        "value": 0.0,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "dividends": {
+        "value": 0.5958,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "issuance": {
+        "value": 0.0315,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2024-12-31": {
+      "gross": {
+        "value": 4.7898000000000005,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "op": {
+        "value": 3.3554,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "net": {
+        "value": 2.6934,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "rd": {
+        "value": 1.116,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "systemSales": {
+        "value": 7.1159,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "serviceSales": {
+        "value": 2.1469,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "basic": {
+        "value": 0.39330000000000004,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "diluted": {
+        "value": 0.3936,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "sbc": {
+        "value": 0.053,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "buyback": {
+        "value": 0.0,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "dividends": {
+        "value": 0.5978,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "issuance": {
+        "value": 0.032,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2025-03-30": {
+      "gross": {
+        "value": 4.1796999999999995,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "op": {
+        "value": 2.7379000000000002,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "net": {
+        "value": 2.355,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "rd": {
+        "value": 1.1610999999999998,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "systemSales": {
+        "value": 5.740399999999999,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "serviceSales": {
+        "value": 2.0011,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "basic": {
+        "value": 0.39230000000000004,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "diluted": {
+        "value": 0.3925,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "sbc": {
+        "value": 0.04,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "buyback": {
+        "value": 2.5926,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "dividends": {
+        "value": 0.5972000000000001,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "issuance": {
+        "value": 0.038,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2025-06-29": {
+      "gross": {
+        "value": 4.1295,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "op": {
+        "value": 2.6641,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "net": {
+        "value": 2.2903000000000002,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "rd": {
+        "value": 1.1667,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "systemSales": {
+        "value": 5.596100000000001,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "serviceSales": {
+        "value": 2.0956,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "basic": {
+        "value": 0.3882,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "diluted": {
+        "value": 0.38839999999999997,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "sbc": {
+        "value": 0.049,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "buyback": {
+        "value": 1.4852,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "dividends": {
+        "value": 0.7143999999999999,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "issuance": {
+        "value": 0.0364,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2023-07-02": {
+      "gross": {
+        "value": 3.544,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "op": {
+        "value": 2.263,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "net": {
+        "value": 1.9417,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "rd": {
+        "value": 0.9999,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "systemSales": {
+        "value": 5.6061000000000005,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "serviceSales": {
+        "value": 1.2962,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "basic": {
+        "value": 0.39380000000000004,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "diluted": {
+        "value": 0.394,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "sbc": {
+        "value": 0.0334,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "buyback": {
+        "value": 0.49260000000000004,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "dividends": {
+        "value": 0.6661,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "issuance": {
+        "value": 0.0251,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2023-10-01": {
+      "gross": {
+        "value": 3.4616,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "op": {
+        "value": 2.1824,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "net": {
+        "value": 1.8934000000000002,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "rd": {
+        "value": 0.9914,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "systemSales": {
+        "value": 5.3082,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "serviceSales": {
+        "value": 1.3648,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "basic": {
+        "value": 0.39339999999999997,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "diluted": {
+        "value": 0.3937,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "sbc": {
+        "value": 0.0415,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "buyback": {
+        "value": 0.11109999999999999,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "dividends": {
+        "value": 0.5704,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "issuance": {
+        "value": 0.0257,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      }
+    },
+    "2023-12-31": {
+      "gross": {
+        "value": 3.7173000000000003,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "op": {
+        "value": 2.3919,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "net": {
+        "value": 2.0481,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "rd": {
+        "value": 1.0413,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "systemSales": {
+        "value": 5.6825,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "serviceSales": {
+        "value": 1.5545,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "basic": {
+        "value": 0.39339999999999997,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "diluted": {
+        "value": 0.39380000000000004,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "sbc": {
+        "value": 0.0416,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "buyback": {
+        "value": 0.0,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "dividends": {
+        "value": 0.5708,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "issuance": {
+        "value": 0.0259,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      }
+    },
+    "2024-03-31": {
+      "gross": {
+        "value": 2.6966,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "op": {
+        "value": 1.3914000000000002,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "net": {
+        "value": 1.2238,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "rd": {
+        "value": 1.0319,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "systemSales": {
+        "value": 3.9659,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "serviceSales": {
+        "value": 1.3240999999999998,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "basic": {
+        "value": 0.39339999999999997,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "diluted": {
+        "value": 0.3937,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "sbc": {
+        "value": 0.0198,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "buyback": {
+        "value": 0.3851,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "dividends": {
+        "value": 0.571,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "issuance": {
+        "value": 0.0293,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2022-04-03": {
+      "gross": {
+        "value": 1.731,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "op": {
+        "value": 0.7846000000000001,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "net": {
+        "value": 0.6952999999999999,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "rd": {
+        "value": 0.7387,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "systemSales": {
+        "value": 2.2872,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "serviceSales": {
+        "value": 1.2472,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "basic": {
+        "value": 0.4011,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "diluted": {
+        "value": 0.4015,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "sbc": {
+        "value": 0.0115,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "buyback": {
+        "value": 2.0382000000000002,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "dividends": {
+        "value": 0.0,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "issuance": {
+        "value": 0.0215,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      }
+    },
+    "2022-07-03": {
+      "gross": {
+        "value": 2.6645,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "op": {
+        "value": 1.6534,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "net": {
+        "value": 1.4109,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "rd": {
+        "value": 0.7891,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "systemSales": {
+        "value": 4.1405,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "serviceSales": {
+        "value": 1.29,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "basic": {
+        "value": 0.3983,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "diluted": {
+        "value": 0.3986,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "sbc": {
+        "value": 0.013900000000000001,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "buyback": {
+        "value": 1.1785,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "dividends": {
+        "value": 1.4753,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "issuance": {
+        "value": 0.0215,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2022-10-02": {
+      "gross": {
+        "value": 2.9937,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "op": {
+        "value": 1.9385,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "net": {
+        "value": 1.7015,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "rd": {
+        "value": 0.8194,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "systemSales": {
+        "value": 4.2547,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "serviceSales": {
+        "value": 1.5235999999999998,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "basic": {
+        "value": 0.3962,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "diluted": {
+        "value": 0.3966,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "sbc": {
+        "value": 0.0225,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "buyback": {
+        "value": 1.0879,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "dividends": {
+        "value": 0.5435,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "issuance": {
+        "value": 0.019899999999999998,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2022-12-31": {
+      "gross": {
+        "value": 3.3109,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "op": {
+        "value": 2.1241999999999996,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "net": {
+        "value": 1.8165,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "rd": {
+        "value": 0.9063,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "systemSales": {
+        "value": 4.7479,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "serviceSales": {
+        "value": 1.6823,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "basic": {
+        "value": 0.3949,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "diluted": {
+        "value": 0.3952,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "sbc": {
+        "value": 0.021,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "buyback": {
+        "value": 0.335,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "dividends": {
+        "value": 0.5411,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "issuance": {
+        "value": 0.0189,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2023-04-02": {
+      "gross": {
+        "value": 3.4132,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "op": {
+        "value": 2.205,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "net": {
+        "value": 1.9558,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "rd": {
+        "value": 0.9479,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "systemSales": {
+        "value": 5.3418,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "serviceSales": {
+        "value": 1.4044,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "basic": {
+        "value": 0.3945,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "diluted": {
+        "value": 0.3948,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "sbc": {
+        "value": 0.0183,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "buyback": {
+        "value": 0.3962,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "dividends": {
+        "value": 0.5411,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "issuance": {
+        "value": 0.022699999999999998,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2025-09-28": {
+      "gross": {
+        "value": 3.8803,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "op": {
+        "value": 2.4684,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "net": {
+        "value": 2.1245,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "rd": {
+        "value": 1.1087,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "systemSales": {
+        "value": 5.5538,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "serviceSales": {
+        "value": 1.9622,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "basic": {
+        "value": 0.38730000000000003,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "diluted": {
+        "value": 0.3876,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "sbc": {
+        "value": 0.0577,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "buyback": {
+        "value": 0.1722,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "dividends": {
+        "value": 0.6196,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "issuance": {
+        "value": 0.0353,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2025-12-31": {
+      "gross": {
+        "value": 5.0686,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "op": {
+        "value": 3.4311,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "net": {
+        "value": 2.8396,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "rd": {
+        "value": 1.2623,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "systemSales": {
+        "value": 7.584,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "serviceSales": {
+        "value": 2.1341,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "basic": {
+        "value": 0.3865,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "diluted": {
+        "value": 0.387,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "sbc": {
+        "value": 0.055600000000000004,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "buyback": {
+        "value": 1.7,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "dividends": {
+        "value": 0.6192000000000001,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "issuance": {
+        "value": 0.0327,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2026-03-29": {
+      "gross": {
+        "value": 4.645,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "op": {
+        "value": 3.1578000000000004,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "net": {
+        "value": 2.7567,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "rd": {
+        "value": 1.1849,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "systemSales": {
+        "value": 6.2794,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "serviceSales": {
+        "value": 2.4875,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "basic": {
+        "value": 0.38539999999999996,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "diluted": {
+        "value": 0.3857,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "sbc": {
+        "value": 0.031100000000000003,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "buyback": {
+        "value": 1.0,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "dividends": {
+        "value": 0.617,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "issuance": {
+        "value": 0.035,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2026-06-28": {
+      "gross": {
+        "value": 5.035399999999999,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "op": {
+        "value": 3.4560999999999997,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "net": {
+        "value": 2.9175999999999997,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "rd": {
+        "value": 1.2766,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "systemSales": {
+        "value": 6.5648,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "serviceSales": {
+        "value": 2.7617,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "basic": {
+        "value": 0.3845,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "diluted": {
+        "value": 0.38489999999999996,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "sbc": {
+        "value": 0.0585,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "buyback": {
+        "value": 1.0775,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "dividends": {
+        "value": 1.0385,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "issuance": {
+        "value": 0.0367,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2026-09-27": {
+      "gross": {
+        "value": 6.6998,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "op": {
+        "value": 5.1728000000000005,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "net": {
+        "value": 4.9604,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "rd": {
+        "value": 1.1744,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "systemSales": {
+        "value": 8.3732,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "serviceSales": {
+        "value": 3.2888,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "basic": {
+        "value": 0.3831,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "diluted": {
+        "value": 0.3835,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "sbc": {
+        "value": 0.0732,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "buyback": {
+        "value": 4.071,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "dividends": {
+        "value": 0.7212999999999999,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "issuance": {
+        "value": 0.0368,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      }
+    },
+    "2021-12-31": {
+      "gross": {
+        "value": 2.7006,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "op": {
+        "value": 2.0312,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "net": {
+        "value": 1.7734,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "rd": {
+        "value": 0.6806,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "systemSales": {
+        "value": 3.4631999999999996,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "serviceSales": {
+        "value": 1.5224000000000002,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "basic": {
+        "value": 0.4043,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "diluted": {
+        "value": 0.405,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "sbc": {
+        "value": 0.0335,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "buyback": {
+        "value": 2.6071999999999997,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "dividends": {
+        "value": 0.7292000000000001,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "issuance": {
+        "value": 0.012,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      }
+    },
+    "2021-04-04": {
+      "gross": {
+        "value": 2.3524000000000003,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "op": {
+        "value": 1.5606,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "net": {
+        "value": 1.3314000000000001,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "rd": {
+        "value": 0.6234,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "systemSales": {
+        "value": 3.1288,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "serviceSales": {
+        "value": 1.2350999999999999,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "basic": {
+        "value": 0.4153,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "diluted": {
+        "value": 0.4158,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "sbc": {
+        "value": 0.021,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "buyback": {
+        "value": 1.5675999999999999,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "dividends": {
+        "value": 0.0,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "issuance": {
+        "value": 0.011,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      }
+    },
+    "2021-07-04": {
+      "gross": {
+        "value": 2.0446,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "op": {
+        "value": 1.239,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "net": {
+        "value": 1.0382,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "rd": {
+        "value": 0.6337999999999999,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "systemSales": {
+        "value": 2.9495999999999998,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "serviceSales": {
+        "value": 1.0706,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "basic": {
+        "value": 0.4115,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "diluted": {
+        "value": 0.412,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "sbc": {
+        "value": 0.029,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "buyback": {
+        "value": 1.9839,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "dividends": {
+        "value": 0.6391,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "issuance": {
+        "value": 0.0136,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      }
+    },
+    "2021-10-03": {
+      "gross": {
+        "value": 2.7114000000000003,
+        "tag": "Gross profit",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "op": {
+        "value": 1.9193,
+        "tag": "Income from operations",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "net": {
+        "value": 1.7402,
+        "tag": "Net income",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "rd": {
+        "value": 0.6092000000000001,
+        "tag": "Research and development costs",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "systemSales": {
+        "value": 4.1111,
+        "tag": "Net system sales",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "serviceSales": {
+        "value": 1.1302,
+        "tag": "Net service and field option sales",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "basic": {
+        "value": 0.4079,
+        "tag": "Basic",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "diluted": {
+        "value": 0.4086,
+        "tag": "Diluted",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "sbc": {
+        "value": 0.034,
+        "tag": "Share-based compensation expense",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "buyback": {
+        "value": 2.4015999999999997,
+        "tag": "Purchase of treasury shares",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "dividends": {
+        "value": 0.0,
+        "tag": "Dividend paid",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "issuance": {
+        "value": 0.0123,
+        "tag": "Net proceeds from issuance of shares",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      }
+    }
+  },
+  "ARM": {
+    "2022-03-31": {
+      "gross": {
+        "value": 0.62,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": -0.084,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": -0.029,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.341,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.025,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.025,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": -0.001,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2022-06-30": {
+      "gross": {
+        "value": 0.667,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.294,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.225,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.218,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.025,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.026,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.013,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2022-09-30": {
+      "gross": {
+        "value": 0.605,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.183,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.114,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.248,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.025,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.027,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.034,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2022-12-31": {
+      "gross": {
+        "value": 0.695,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.244,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.182,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.286,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.025,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.028,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.038,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2023-03-31": {
+      "gross": {
+        "value": 0.606,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": -0.05,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.003,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.381,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.025,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.029,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.051,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2023-06-30": {
+      "gross": {
+        "value": 0.644,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.111,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.105,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.337,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.025,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.029,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.14,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2023-09-30": {
+      "gross": {
+        "value": 0.76,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": -0.156,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": -0.11,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.626,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.025,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.025,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.513,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2023-12-31": {
+      "gross": {
+        "value": 0.788,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.134,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.087,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.432,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.027,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.049,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.199,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2024-03-31": {
+      "gross": {
+        "value": 0.887,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.022,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.224,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.584,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.032,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.058,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.185,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2024-06-30": {
+      "gross": {
+        "value": 0.906,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.182,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.223,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.485,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.044,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.06,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.182,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2024-09-30": {
+      "gross": {
+        "value": 0.812,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.064,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.107,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.507,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.049,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.063,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.218,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2024-12-31": {
+      "gross": {
+        "value": 0.955,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.175,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.252,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.533,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.052,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.064,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.227,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2025-03-31": {
+      "gross": {
+        "value": 1.213,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.41,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.21,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.546,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.055,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.065,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.193,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2025-06-30": {
+      "gross": {
+        "value": 1.023,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.114,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.13,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.65,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.058,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.065,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.241,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2025-09-30": {
+      "gross": {
+        "value": 1.106,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.163,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.238,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.691,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.06,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.069,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.265,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2025-12-31": {
+      "gross": {
+        "value": 1.212,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.185,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.223,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.737,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.062,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.069,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.285,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2026-03-31": {
+      "gross": {
+        "value": 1.458,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.438,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.313,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.698,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.063,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.068,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.261,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2026-06-30": {
+      "gross": {
+        "value": 1.253,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.091,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.27,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.838,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.066,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.078,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.343,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2026-09-30": {
+      "gross": {
+        "value": 1.401,
+        "tag": "Gross profit (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "op": {
+        "value": 0.201,
+        "tag": "Operating income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "net": {
+        "value": 0.13,
+        "tag": "Net income (loss)",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "rd": {
+        "value": 0.857,
+        "tag": "Research and development",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "basic": {
+        "value": 1.069,
+        "tag": "Basic",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "diluted": {
+        "value": 1.079,
+        "tag": "Diluted",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "sbc": {
+        "value": 0.376,
+        "tag": "Share-based compensation cost",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    }
+  },
+  "TSM": {
+    "2021-09-30": {
+      "gross": {
+        "value": 212.848684,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "op": {
+        "value": 171.003548,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "net": {
+        "value": 156.258287,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "rd": {
+        "value": 30.866634,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "outstanding": {
+        "value": 25.9303805,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      }
+    },
+    "2021-12-31": {
+      "outstanding": {
+        "value": 25.9303805,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022006898/tsm-ex991_7.htm"
+      }
+    },
+    "2022-03-31": {
+      "gross": {
+        "value": 273.203166,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "op": {
+        "value": 223.790118,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "net": {
+        "value": 202.732975,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "rd": {
+        "value": 36.04854,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "outstanding": {
+        "value": 25.9317675,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "basic": {
+        "value": 25.929791,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "diluted": {
+        "value": 25.929834,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      }
+    },
+    "2022-06-30": {
+      "gross": {
+        "value": 315.467994,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "op": {
+        "value": 262.123749,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "net": {
+        "value": 237.027317,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "rd": {
+        "value": 39.64913,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "outstanding": {
+        "value": 25.9303805,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "basic": {
+        "value": 25.928993,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "diluted": {
+        "value": 25.929167,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      }
+    },
+    "2022-09-30": {
+      "gross": {
+        "value": 370.498717,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "op": {
+        "value": 310.324214,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "net": {
+        "value": 280.86578,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "rd": {
+        "value": 42.977507,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "outstanding": {
+        "value": 25.9303805,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "basic": {
+        "value": 25.928993,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "diluted": {
+        "value": 25.929165,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      }
+    },
+    "2022-12-31": {
+      "outstanding": {
+        "value": 25.9303805,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459023002381/tsm-ex991_50.htm"
+      }
+    },
+    "2023-03-31": {
+      "gross": {
+        "value": 286.500392,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "op": {
+        "value": 231.238157,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "net": {
+        "value": 206.986561,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "rd": {
+        "value": 39.157036,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "outstanding": {
+        "value": 25.932071,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "basic": {
+        "value": 25.929088,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "diluted": {
+        "value": 25.929376,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      }
+    },
+    "2023-06-30": {
+      "gross": {
+        "value": 260.199847,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "op": {
+        "value": 201.958043,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "net": {
+        "value": 181.799021,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "rd": {
+        "value": 41.665278,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "outstanding": {
+        "value": 25.932071,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "basic": {
+        "value": 25.929268,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "diluted": {
+        "value": 25.929415,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      }
+    },
+    "2023-09-30": {
+      "gross": {
+        "value": 296.642464,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "op": {
+        "value": 228.064903,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "net": {
+        "value": 210.999939,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "rd": {
+        "value": 51.137762,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "outstanding": {
+        "value": 25.932071,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "basic": {
+        "value": 25.929267,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "diluted": {
+        "value": 25.929358,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      }
+    },
+    "2023-12-31": {
+      "outstanding": {
+        "value": 25.932071,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000020/a-workivaxtsmc2023q4consol.htm"
+      }
+    },
+    "2024-03-31": {
+      "gross": {
+        "value": 314.505269,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "op": {
+        "value": 249.018306,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "net": {
+        "value": 225.484877,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "rd": {
+        "value": 46.108936,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "outstanding": {
+        "value": 25.9336292,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "basic": {
+        "value": 25.929267,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "diluted": {
+        "value": 25.929757,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      }
+    },
+    "2024-06-30": {
+      "gross": {
+        "value": 358.124478,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "op": {
+        "value": 286.555542,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "net": {
+        "value": 247.845528,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "rd": {
+        "value": 48.057704,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "outstanding": {
+        "value": 25.9336292,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "basic": {
+        "value": 25.928972,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "diluted": {
+        "value": 25.930812,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      }
+    },
+    "2024-09-30": {
+      "gross": {
+        "value": 439.345666,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "op": {
+        "value": 360.766289,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "net": {
+        "value": 325.257571,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "rd": {
+        "value": 52.783826,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "outstanding": {
+        "value": 25.9327332,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "basic": {
+        "value": 25.926018,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "diluted": {
+        "value": 25.928224,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      }
+    },
+    "2024-12-31": {
+      "outstanding": {
+        "value": 25.9327332,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm"
+      }
+    },
+    "2025-03-31": {
+      "gross": {
+        "value": 493.395076,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "op": {
+        "value": 407.080808,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "net": {
+        "value": 361.564128,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "rd": {
+        "value": 56.547493,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "outstanding": {
+        "value": 25.9326155,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "basic": {
+        "value": 25.926789,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "diluted": {
+        "value": 25.928799,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      }
+    },
+    "2025-06-30": {
+      "gross": {
+        "value": 547.369238,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "op": {
+        "value": 463.423638,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "net": {
+        "value": 398.273102,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "rd": {
+        "value": 61.279719,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "outstanding": {
+        "value": 25.9326155,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "basic": {
+        "value": 25.928255,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "diluted": {
+        "value": 25.928877,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      }
+    },
+    "2025-09-30": {
+      "gross": {
+        "value": 588.542829,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "op": {
+        "value": 500.684818,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "net": {
+        "value": 452.301407,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "rd": {
+        "value": 63.742245,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "outstanding": {
+        "value": 25.9325245,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "basic": {
+        "value": 25.928614,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "diluted": {
+        "value": 25.930043,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      }
+    },
+    "2025-12-31": {
+      "outstanding": {
+        "value": 25.9325245,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm"
+      }
+    },
+    "2026-03-31": {
+      "gross": {
+        "value": 751.295421,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "op": {
+        "value": 658.966142,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "net": {
+        "value": 572.479752,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "rd": {
+        "value": 67.756685,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "outstanding": {
+        "value": 25.9323701,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "basic": {
+        "value": 25.929767,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "diluted": {
+        "value": 25.931285,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      }
+    },
+    "2026-06-30": {
+      "gross": {
+        "value": 860.310695,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "op": {
+        "value": 766.602651,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "net": {
+        "value": 706.561938,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "rd": {
+        "value": 73.146138,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "outstanding": {
+        "value": 25.9323701,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "basic": {
+        "value": 25.930549,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "diluted": {
+        "value": 25.931771,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      }
+    },
+    "2026-09-30": {
+      "gross": {
+        "value": 992.37865,
+        "tag": "^GROSS PROFIT(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "op": {
+        "value": 876.445164,
+        "tag": "^(?:INCOME FROM OPERATIONS|OPERATING INCOME|PROFIT FROM OPERATIONS)(?:\\s|$)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "net": {
+        "value": 763.064422,
+        "tag": "^Shareholders of the parent$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "rd": {
+        "value": 88.979578,
+        "tag": "^Research and development",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "outstanding": {
+        "value": 25.932365,
+        "tag": "Capital stock / NT$10 par value (rounded)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "basic": {
+        "value": 25.930729,
+        "tag": "^Weighted average number of common shares outstanding used in the computation of basic EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "diluted": {
+        "value": 25.931952,
+        "tag": "^Weighted average number of common shares used in the computation of diluted EPS",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      }
+    }
+  }
+}

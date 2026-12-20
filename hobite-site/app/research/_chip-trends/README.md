@@ -49,3 +49,33 @@ annual stock compensation when available across the normalization window; the
 equity cash proxy is discounted at the modeled cost of equity with fixed shares.
 The exit-multiple calculation uses the original scenario share paths instead.
 The CSV/JSON downloads include both financial histories and balance data.
+
+## Complete research edition
+
+The primary eight reports now use `deepProfiles.ts` for company-specific
+technology, operating conditions and phased growth/margin assumptions;
+`deepModel.ts` uses reported TTM financials where complete, actual outstanding
+shares for market capitalization/DCF, and modeled diluted shares for EPS.
+The previous constant-growth exit model is explicitly archived. Annual and
+quarterly ownership history uses original filing-date split normalization,
+quarterly issuer workbooks, and verified equity-statement counts. Public float
+is not inferred from SEC dollar float or weighted shares. ASML interim actual
+share and debt counts are from separately identified statutory IFRS statements.
+
+Regeneration order (the Q4 recovery step uses the prior generated detail for
+the revenue/net income/share-count reconciliation):
+
+    python scripts/update-chip-detail-issuer.py
+    node scripts/update-chip-detail.mjs
+    python scripts/update-chip-q4.py
+    node scripts/update-eight-chip-history.mjs --write
+    node scripts/update-chip-detail.mjs
+    node scripts/update-chip-balance.mjs
+    node scripts/test-eight-chip-history.mjs
+    node scripts/test-chip-balance.mjs
+    npm run build
+    node scripts/test-eight-chip-charts.mjs
+
+`detail.json` retains filings, price dates, reported shares, split factors and
+field-level evidence. The data endpoint exports full historical and modeled
+series plus reverse valuation; no probability-weighted estimates are fabricated.

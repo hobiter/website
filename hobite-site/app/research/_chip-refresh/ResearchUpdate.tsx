@@ -3,6 +3,8 @@ import { chips, priceDate as defaultPriceDate, project, requiredGrowth, revenueA
 import { TsmcStory } from "../tsmc-complete-fundamental-analysis/TsmcStory";
 import { FinancialTrends } from "../_chip-trends/FinancialTrends";
 import { BalanceValuation } from "../_chip-trends/BalanceValuation";
+import { DeepSnapshot, DeepIndustry, DeepHistory, DeepValuation, FilingInventory, QuarterlyGrowth, ForecastCashBridge } from "../_chip-trends/DeepResearch";
+import { TechnologyDiagram } from "../_chip-trends/TechnologyDiagram";
 
 const usd = (x: number) => "$" + x.toFixed(2);
 const pct = (x: number) => (x * 100).toFixed(1) + "%";
@@ -41,6 +43,7 @@ export function ResearchUpdate({
       <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {metric.map(([label,value,detail])=><div key={label} className="rounded-md border border-zinc-300 p-3 dark:border-zinc-700"><dt className="text-sm">{label}</dt><dd className="text-xl font-semibold tabular-nums">{value}</dd><dd className="text-sm">{detail}</dd></div>)}
       </dl>
+      <DeepSnapshot ticker={ticker} zh={zh}/>
       <section>
         <h2 className="mb-3 text-xl font-semibold">{t("Quarterly evidence","季度经营数据")}</h2>
         <dl className="grid gap-x-6 sm:grid-cols-2">
@@ -53,13 +56,22 @@ export function ResearchUpdate({
         <h3 className="pt-2 font-semibold">{t("What could break the case","可能使假设失效的因素")}</h3><p>{r.risk[lang]}</p>
       </section>
       {ticker === "TSM" && <TsmcStory zh={zh} close={r.close} />}
+      <DeepIndustry ticker={ticker} zh={zh}/>
+      <TechnologyDiagram ticker={ticker} zh={zh}/>
       <section className="space-y-4">
-        <FinancialTrends ticker={ticker} zh={zh} source={r.sources[0][1]}
+        <FinancialTrends ticker={ticker} zh={zh} source={r.sources[0][1]} historyOnly
           anchor={ticker==='AVGO'?["FY2026 annual report: actual revenue","2026 财年年报：实际营收"]:["Quarterly report: nine-month actuals plus Q4 guidance midpoint","季度财报：前九个月实际值加第四季指引中点"]}
           input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}} />
       </section>
-      <BalanceValuation ticker={ticker} zh={zh} price={r.close} fx={r.ads?r.ads.ratio/r.ads.twdPerUsd:1} input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}}/>
-      <section className="space-y-4">
+      <DeepHistory ticker={ticker} zh={zh}/>
+      <QuarterlyGrowth ticker={ticker} zh={zh}/>
+      <BalanceValuation ticker={ticker} zh={zh} price={r.close} fx={r.ads?r.ads.ratio/r.ads.twdPerUsd:1} input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}} historyOnly/>
+      <DeepValuation ticker={ticker} zh={zh}/>
+      <ForecastCashBridge ticker={ticker} zh={zh}/>
+      {ticker==='TSM'&&<p className="text-sm">{t('TSMC exception: no separate stock-compensation adjustment is modeled; the cash-flow bridge uses conventional CFO less cash capital expenditure. The stock compensation column remains unavailable.','台积电例外：模型未单独调整股权激励，现金流调节使用常规经营现金流减现金资本支出。股权激励栏保留空值。')}</p>}
+      <FilingInventory ticker={ticker} zh={zh}/>
+      <details className="space-y-4 rounded-md border p-3">
+        <summary className="cursor-pointer font-medium">{t('Prior constant-growth valuation model (reference)','旧版固定增速估值模型（参考）')}</summary>
         <h2 className="text-xl font-semibold">{t("Five- and ten-year valuation scenarios","五年与十年估值情景")}</h2>
         <p>{ticker==='AVGO'?t("Revenue anchor: FY2026 reported full-year sales.","营收起点：2026 财年实际全年营收。"):t("Revenue anchor: first nine months plus Q4 guidance midpoint, not reported full-year sales.","营收起点：前九个月实际营收加第四季度指引中点，不是已披露全年业绩。")} {local}{num(revenueAnchor(r))}B · FY{r.fiscal} · {t("Starting modeled shares","模型起始股数")} {num(r.shares)}B.</p>
         <p className="text-sm">{ticker === "TSM" ? t("Revenue and net income remain in TWD. One ADS represents five ordinary shares; divide TWD per ADS by the modeled NT$31.80/USD. At NT$35/USD, USD values are about 9.1% lower, all else equal.","营收和净利润以新台币计。每 ADS 对应 5 股普通股，每 ADS 新台币价值以 31.80 汇率折为美元。若汇率为每美元 35 新台币，其他条件不变时美元价值约低 9.1%。") : t("Revenue, earnings and valuation are in USD.","营收、盈利和估值均以美元计。")}</p>
@@ -77,7 +89,7 @@ export function ResearchUpdate({
         </div>
         <p><strong>{t("Reverse valuation: ","反推估值：")}</strong>{t("To earn a 10% annualized five-year price return with the base margin, share count trajectory and exit multiple unchanged, sales must grow ","按照基准净利率、股数变化和退出倍数，五年实现 10% 价格年化回报需要营收年增速达到 ")}<strong>{pct(requiredGrowth(r,.10,5))}</strong>.</p>
         <p className="text-sm">{t("Revenue and share count compound separately. Projected EPS times exit P/E gives the terminal price. Returns exclude dividends, taxes and trading costs. These are illustrative assumptions, not company guidance, price targets or recommendations.","营收与股数分别复合增长。预测 EPS 乘以退出市盈率得到期末价格。回报不计股息、税费与交易成本。情景是教学假设，不是公司指引、目标价或投资建议。")}</p>
-      </section>
+      </details>
       <section className="space-y-3">
         <h2 className="text-xl font-semibold">{t("Sources and price context","来源与股价背景")}</h2>
         <p>{t("Regular-session closes (2026-10-30 to ","常规时段收盘价（2026-10-30 至 ")}{priceDate}): {usd(r.october)} → {usd(r.close)} ({pct(r.close/r.october-1)}). {t("Fixed-window price change, not a peak drawdown or total return.","固定区间价格变化，不是峰值回撤或含股息总回报。")}</p>

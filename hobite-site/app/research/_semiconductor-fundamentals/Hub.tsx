@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { asOf, project, reports } from "./data";
 import { FinancialTrends } from "../_chip-trends/FinancialTrends";
 import { BalanceValuation } from "../_chip-trends/BalanceValuation";
+import { DeepSnapshot, DeepIndustry, DeepHistory, DeepValuation, FilingInventory, QuarterlyGrowth, ForecastCashBridge } from "../_chip-trends/DeepResearch";
+import { TechnologyDiagram } from "../_chip-trends/TechnologyDiagram";
 
 type Lang = "en" | "zh";
 export type Route = { params: Promise<{ semiconductorHub: string }> };
@@ -60,17 +62,25 @@ export async function Hub({ route, lang }: { route: Route; lang: Lang }) {
     <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
       {[price(r.price),num(revenue) + "B " + r.currency,r.gross.toFixed(1) + "%",price(eps)].map((v,k)=><div className={box + " p-4"} key={marketLabels[k]}><dt className="text-sm">{marketLabels[k]}</dt><dd className="mt-1 text-xl font-semibold tabular-nums">{v}</dd></div>)}
     </dl>
+    <DeepSnapshot ticker={r.ticker} zh={Boolean(i)}/>
     <section aria-labelledby="results" className="space-y-3">
       <h2 id="results" className={heading}>{t("Latest results and segment signals","最新业绩和经营信号")} · {period}</h2>
       <dl className="grid gap-2 sm:grid-cols-2">{r.metrics.map(([label,value])=><div key={label[0]} className="flex justify-between gap-3 border-b py-2"><dt>{label[i]}</dt><dd className="whitespace-nowrap font-medium tabular-nums">{value}</dd></div>)}</dl>
       <p><strong>{t("Management outlook:","管理层指引：")}</strong> {r.guidance[i]} <a className={link} href={r.latestSource}>{r.release}</a></p>
     </section>
     {r.sections.map(([label,body])=><section key={label[0]}><h2 className={heading}>{label[i]}</h2><p className="max-w-4xl leading-relaxed">{body[i]}</p></section>)}
-    <FinancialTrends ticker={r.ticker} zh={Boolean(i)}
+    <DeepIndustry ticker={r.ticker} zh={Boolean(i)}/>
+    <TechnologyDiagram ticker={r.ticker} zh={Boolean(i)}/>
+    <FinancialTrends ticker={r.ticker} zh={Boolean(i)} historyOnly
       input={{fiscalYear:r.modelStart,salesBillions:r.modelRevenue,sharesBillions:r.shares,scenarios:r.scenarios}}
       source={r.ticker==="ASML"||r.ticker==="AMAT"?r.latestSource:r.annualSource}
       anchor={r.ticker==="ASML"?["Quarterly release: FY2026 guidance midpoint","季度财报：2026 财年指引中点"]:["Latest completed fiscal-year results","最近完整财年报告"]} />
-    <BalanceValuation ticker={r.ticker} zh={Boolean(i)} price={r.price} input={{fiscalYear:r.modelStart,salesBillions:r.modelRevenue,sharesBillions:r.shares,scenarios:r.scenarios}}/>
+    <DeepHistory ticker={r.ticker} zh={Boolean(i)}/>
+    <QuarterlyGrowth ticker={r.ticker} zh={Boolean(i)}/>
+    <BalanceValuation ticker={r.ticker} zh={Boolean(i)} price={r.price} input={{fiscalYear:r.modelStart,salesBillions:r.modelRevenue,sharesBillions:r.shares,scenarios:r.scenarios}} historyOnly/>
+    <DeepValuation ticker={r.ticker} zh={Boolean(i)}/>
+    <ForecastCashBridge ticker={r.ticker} zh={Boolean(i)}/>
+    <FilingInventory ticker={r.ticker} zh={Boolean(i)}/>
     <section className="space-y-4">
       <h2 className={heading}>{t("Selected quarterly results and price context","精选季度业绩与股价背景")}</h2>
       <p className="text-sm">{r.currency} {t("billions except EPS. Selected quarters, not a continuous series. A dash means no figure is transcribed here.","十亿，EPS 除外。季度表为选定报告期，并非连续序列。破折号表示本文未录入。")}</p>
@@ -78,7 +88,8 @@ export async function Hub({ route, lang }: { route: Route; lang: Lang }) {
       {r.quarterly.some(x=>x[4] !== undefined) && <p className="text-sm">{t("¹ Cash investment is reported capex. The subtraction is a cash-flow proxy.","¹ 投资支出采用已披露资本开支；差额是现金流近似值。")}</p>}
       <p className="text-sm">{t("October 30 to December 18 close: ","10 月 30 日至 12 月 18 日收盘：")}{price(r.octoberClose)} → {price(r.price)} ({pct(r.price / r.octoberClose - 1)}). {t("Using the same latest completed fiscal-year EPS at both dates, the reference multiple moved from ","两个日期均用同一最近已完成财年的 EPS 作分母，参考倍数从 ")}{(r.octoberClose/historicalEps).toFixed(1)}× → {(r.price/historicalEps).toFixed(1)}×. {t("This isolates the price move; it is not a point-in-time P/E series or a peak drawdown.","此比较只展示股价变化，不是逐日市盈率序列或峰值回撤。")}</p>
     </section>
-    <section className="space-y-4">
+    <details className="space-y-4 rounded-md border p-3">
+      <summary className="cursor-pointer font-medium">{t('Prior constant-growth valuation model (reference)','旧版固定增速估值模型（参考）')}</summary>
       <h2 className={heading}>{t("Valuation and return scenarios","估值与回报情景")}</h2>
       <p>{t("Starting revenue","起始营收")} {r.currency} {num(r.modelRevenue)}B · {t("starting shares (model assumption)","起始股数（模型假设）")} {num(r.shares)}B{r.ticker === "ASML" ? t(" · Revenue starts from the FY2026 guidance midpoint, not an actual."," · 营收以 2026 年指引中点为起点，非实际值。") : "."}</p>
       <p className="text-sm">{t("Revenue and share count compound annually from FY","营收与股数按年复合，起算财年：")}{r.modelStart}. {t("EPS = revenue × net margin ÷ share count. Exit price = EPS × exit P/E; annualized price return excludes dividends, taxes and FX. Each scenario uses the same inputs at both horizons; neither is guidance.","EPS = 营收 × 净利率 ÷ 股数。期末价格 = EPS × 期末市盈率；年化价格回报不含股息、税费及汇率。每种情景在两个期限使用相同假设，不代表管理层指引。")}</p>
@@ -89,7 +100,7 @@ export async function Hub({ route, lang }: { route: Route; lang: Lang }) {
       </table></div>
       <p>{t("Reverse valuation: at the base margin, dilution and exit multiple, a 10% annualized five-year price return requires annual sales growth of ","反推估值：在基准净利率、股数变化与退出倍数下，若要获得五年 10% 的年化价格回报，所需营收年增速为 ")}<strong>{pct(requiredGrowth)}</strong>.</p>
       <p className="text-sm">{t("Scenarios are conditional illustrations, not probability-weighted targets or individualized advice. Constant margins, growth and multiples can materially overstate long-run results, especially across equipment cycles and with entry into new businesses.","本情景为条件推演，不是概率加权目标价或个性化投资建议。固定增速、利润率和估值倍数可能高估长期结果，尤其在设备周期或切入新业务时。")}</p>
-    </section>
+    </details>
     <section>
       <h2 className={heading}>{t("Sources and data audit","来源与数据口径")}</h2>
       <ul className="list-disc space-y-2 pl-5">

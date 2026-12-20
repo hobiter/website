@@ -21,7 +21,7 @@ try {
     for(const slug of ["nvidia","tsmc","amd","broadcom","asml","applied-materials","lam-research","arm"])for(const lang of ["","/zh"]){
       await page.goto(url+"/research/"+slug+"-complete-fundamental-analysis"+lang);
       const charts=page.locator("[data-financial-trends]");
-      assert.equal(await charts.locator("svg:visible").count(),6);
+      assert.equal(await charts.locator("svg:visible").count(),3);
       await charts.locator("summary").first().click();
       assert.equal(await charts.locator("details[open]").count(),1);
       const quarterly = charts.locator("section[aria-labelledby='quarterly-history']");
@@ -30,16 +30,37 @@ try {
       assert.ok(await quarterly.locator("tbody a").first().isVisible());
       const balance=page.locator('#balance-valuation');
       assert.equal(await balance.locator('svg:visible').count(),1);
-      assert.equal(await balance.locator('table').count(),5);
+      assert.equal(await balance.locator('table').count(),2);
+      for(const anchor of ['current-valuation','technology','share-history','income-history','historical-valuation','deep-valuation','deep-audit','filing-inventory'])assert.ok(await page.locator(`#${anchor}`).isVisible(),`${slug} ${anchor}`);
+      assert.equal(await page.locator('#share-history table').count(),2);
+      assert.equal(await page.locator('#share-history svg').count(),4);
+      assert.ok(await page.locator('#deep-valuation table').count()>=6);
+      assert.ok(await page.locator('#deep-valuation tbody tr').count()>=48);
       const download=await balance.getByText('CSV',{exact:true}).getAttribute('href');
       const response=await page.request.get(url+download);
       assert.ok(response.ok());
       assert.match(await response.text(),/^currency,end,fy,q,assets,equity,/);
+      assert.match(await response.text(),/outstanding \(billions\)/);
+      const json=await page.request.get(url+download.split('?')[0]);
+      assert.ok(json.ok());const data=await json.json();
+      assert.ok(data.detail.currentMarketCap>0);assert.equal(data.forecast.cases.length,6);
+      assert.equal(data.forecast.cases.find(c=>c.n===10&&c.i===1).rows.length,10);
+      assert.ok(data.detail.filings.length>=3);
+      assert.ok(Math.abs(data.detail.currentMarketCap-data.detail.price.close*data.detail.currentShares.value/data.detail.shareRatio)<1e-8);
+      for(const c of data.forecast.cases){
+        assert.ok(Number.isFinite(c.fair)&&Number.isFinite(c.irr),`${slug} ${c.n} case ${c.i}`);
+        assert.ok(Math.abs(c.pv+c.terminalPV-c.fair)<1e-8);
+        assert.ok(c.rows.every(r=>Math.abs(r.net-r.sales*r.netMargin)<1e-8&&Math.abs(r.cash-r.sales*r.cashMargin)<1e-8));
+        const implied=c.rows.at(-1).eps*c.multiple;
+        assert.ok(Math.abs(implied-c.exit)<1e-8);
+        if(c.i===1){const e=data.forecast.expectations.find(x=>x.n===c.n);const target=e.eps*c.multiple+c.rows.reduce((s,r)=>s+(r.dividend-r.contribution)*1.15**(c.n-r.y),0);assert.ok(Math.abs(target-data.detail.price.close*1.15**c.n)<1e-6);}
+      }
+      assert.ok(data.quarterly.every(r=>r.eps),`${slug} quarterly EPS completeness`);
       const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
       if(overflow>1) console.log(await page.evaluate(()=>[...document.querySelectorAll("main, section, figure, table")].filter(el=>el.getBoundingClientRect().right>innerWidth+1).map(el=>[el.tagName,el.className,el.getBoundingClientRect().right]).slice(0,12)));
       assert.ok(overflow<=1,`${width} ${slug}: page overflow by ${overflow}px`);
       if(process.env.CHIP_SCREENSHOT && width===1440 && slug==="nvidia"){
-        await charts.locator("figure").first().screenshot({path:process.env.CHIP_SCREENSHOT});
+        await page.locator('#current-valuation').screenshot({path:process.env.CHIP_SCREENSHOT});
       }
       console.log(width,slug,lang||"en","passed");
     }
