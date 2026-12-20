@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { asOf, project, reports } from "./data";
 import { FinancialTrends } from "../_chip-trends/FinancialTrends";
+import { BalanceValuation } from "../_chip-trends/BalanceValuation";
 
 type Lang = "en" | "zh";
 export type Route = { params: Promise<{ semiconductorHub: string }> };
@@ -69,12 +70,13 @@ export async function Hub({ route, lang }: { route: Route; lang: Lang }) {
       input={{fiscalYear:r.modelStart,salesBillions:r.modelRevenue,sharesBillions:r.shares,scenarios:r.scenarios}}
       source={r.ticker==="ASML"||r.ticker==="AMAT"?r.latestSource:r.annualSource}
       anchor={r.ticker==="ASML"?["Quarterly release: FY2026 guidance midpoint","季度财报：2026 财年指引中点"]:["Latest completed fiscal-year results","最近完整财年报告"]} />
+    <BalanceValuation ticker={r.ticker} zh={Boolean(i)} price={r.price} input={{fiscalYear:r.modelStart,salesBillions:r.modelRevenue,sharesBillions:r.shares,scenarios:r.scenarios}}/>
     <section className="space-y-4">
       <h2 className={heading}>{t("Selected quarterly results and price context","精选季度业绩与股价背景")}</h2>
       <p className="text-sm">{r.currency} {t("billions except EPS. Selected quarters, not a continuous series. A dash means no figure is transcribed here.","十亿，EPS 除外。季度表为选定报告期，并非连续序列。破折号表示本文未录入。")}</p>
       {history(r.quarterly,t("Quarterly results","季度数据"))}
       {r.quarterly.some(x=>x[4] !== undefined) && <p className="text-sm">{t("¹ Cash investment is reported capex. The subtraction is a cash-flow proxy.","¹ 投资支出采用已披露资本开支；差额是现金流近似值。")}</p>}
-      <p className="text-sm">{t("October 30 to November 25 close: ","10 月 30 日至 11 月 25 日收盘：")}{price(r.octoberClose)} → {price(r.price)} ({pct(r.price / r.octoberClose - 1)}). {t("Using the same latest completed fiscal-year EPS at both dates, the reference multiple moved from ","两个日期均用同一最近已完成财年的 EPS 作分母，参考倍数从 ")}{(r.octoberClose/historicalEps).toFixed(1)}× → {(r.price/historicalEps).toFixed(1)}×. {t("This isolates the price move; it is not a point-in-time P/E series or a peak drawdown.","此比较只展示股价变化，不是逐日市盈率序列或峰值回撤。")}</p>
+      <p className="text-sm">{t("October 30 to December 18 close: ","10 月 30 日至 12 月 18 日收盘：")}{price(r.octoberClose)} → {price(r.price)} ({pct(r.price / r.octoberClose - 1)}). {t("Using the same latest completed fiscal-year EPS at both dates, the reference multiple moved from ","两个日期均用同一最近已完成财年的 EPS 作分母，参考倍数从 ")}{(r.octoberClose/historicalEps).toFixed(1)}× → {(r.price/historicalEps).toFixed(1)}×. {t("This isolates the price move; it is not a point-in-time P/E series or a peak drawdown.","此比较只展示股价变化，不是逐日市盈率序列或峰值回撤。")}</p>
     </section>
     <section className="space-y-4">
       <h2 className={heading}>{t("Valuation and return scenarios","估值与回报情景")}</h2>

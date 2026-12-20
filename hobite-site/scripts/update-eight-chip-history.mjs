@@ -1,7 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { TSM_ANNUAL } from "../app/research/tsmc-complete-fundamental-analysis/annualFinancials.ts";
 
-const cut = "2026-11-27";
+const cut = "2026-12-18";
 const config = {
   ASML: ["937966", "EUR", 2025, 2015],
   AMAT: ["6951", "USD", 2026, 2016],
@@ -9,7 +9,7 @@ const config = {
   ARM: ["1973239", "USD", 2026, 2017],
   TSM: ["1046179", "TWD", 2025, 2015],
   NVDA: ["1045810", "USD", 2026, 2016],
-  AVGO: ["1730168", "USD", 2025, 2016, "1649338"],
+  AVGO: ["1730168", "USD", 2026, 2016, "1649338"],
   AMD: ["2488", "USD", 2025, 2015],
 };
 const fields = {
@@ -156,8 +156,10 @@ for(const r of quarters.TSM)if(r.quarter===4&&tsmEps[r.fiscalYear]){
 }
 for(const [ticker,years,url] of [
   ["AMAT",[[2024,2.09],[2025,2.38]],"https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2025"],
+  ["AMAT",[[2026,3.40]],"https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"],
   ["AMD",[[2024,.29],[2025,.92]],"https://ir.amd.com/news-events/press-releases/detail/1276/amd-reports-fourth-quarter-and-full-year-2025-financial-results"],
   ["AVGO",[[2024,.90],[2025,1.74]],"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2025"],
+  ["AVGO",[[2026,3.22]],"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"],
   ["NVDA",[[2025,.89],[2026,1.76]],"https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx"],
   ["LRCX",[[2025,1.35]],"https://investor.lamresearch.com/2025-07-30-Lam-Research-Corporation-Reports-Financial-Results-for-the-Quarter-Ended-June-29%2C-2025"],
   ["LRCX",[[2026,1.81]],"https://investor.lamresearch.com/2026-07-29-Lam-Research-Corporation-Reports-Financial-Results-for-the-Quarter-Ended-June-28%2C-2026"],

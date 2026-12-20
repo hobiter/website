@@ -18,7 +18,7 @@ try {
   browser = await chromium.launch({executablePath:process.env.CHIP_CHROME,headless:true});
   for(const width of [390,1440]){
     const page=await browser.newPage({viewport:{width,height:900}});
-    for(const [slug,lang] of [["nvidia",""],["arm","/zh"]]){
+    for(const slug of ["nvidia","tsmc","amd","broadcom","asml","applied-materials","lam-research","arm"])for(const lang of ["","/zh"]){
       await page.goto(url+"/research/"+slug+"-complete-fundamental-analysis"+lang);
       const charts=page.locator("[data-financial-trends]");
       assert.equal(await charts.locator("svg:visible").count(),6);
@@ -28,6 +28,13 @@ try {
       await quarterly.locator("summary").click();
       assert.ok(await quarterly.locator("tbody tr").count() >= (slug==="arm" ? 19 : 20));
       assert.ok(await quarterly.locator("tbody a").first().isVisible());
+      const balance=page.locator('#balance-valuation');
+      assert.equal(await balance.locator('svg:visible').count(),1);
+      assert.equal(await balance.locator('table').count(),5);
+      const download=await balance.getByText('CSV',{exact:true}).getAttribute('href');
+      const response=await page.request.get(url+download);
+      assert.ok(response.ok());
+      assert.match(await response.text(),/^currency,end,fy,q,assets,equity,/);
       const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
       if(overflow>1) console.log(await page.evaluate(()=>[...document.querySelectorAll("main, section, figure, table")].filter(el=>el.getBoundingClientRect().right>innerWidth+1).map(el=>[el.tagName,el.className,el.getBoundingClientRect().right]).slice(0,12)));
       assert.ok(overflow<=1,`${width} ${slug}: page overflow by ${overflow}px`);

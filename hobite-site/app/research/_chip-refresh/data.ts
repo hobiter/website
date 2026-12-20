@@ -10,11 +10,11 @@ export type Chip = {
   ads?: { ratio: number; twdPerUsd: number };
 };
 
-export const priceDate = "2026-11-27";
+export const priceDate = "2026-12-18";
 const tsmQ4Fx = 31.8;
 export const chips = {
   TSM: {
-    name: "TSMC", slug: "tsmc", period: "Q3 2026", release: "2026-10-15", close: 330.97, october: 406.13, priceDate: "2026-12-11",
+    name: "TSMC", slug: "tsmc", period: "Q3 2026", release: "2026-10-15", close: 355.06, october: 406.13, priceDate: "2026-12-18",
     revenue: 1494.24, priorRevenue: 989.92, gross: 66.4, eps: 29.43, priorEps: 17.44,
     facts: [[["TIFRS operating margin", "TIFRS 营业利润率"], "58.7%"], [["Diluted earnings per ADS", "每 ADS 稀释盈利"], "$4.60"], [["N2 / N3 / N5 share of wafer revenue", "N2／N3／N5 晶圆营收占比"], "8% / 33% / 28%"], [["Q3 operating cash flow / capex / free cash flow", "Q3 经营现金流／资本支出／自由现金流"], "NT$919.77B / 443.21B / 476.56B"]],
     thesis: ["The N2 ramp is now visible in recognized wafer revenue. The investment question is whether pricing and utilization offset the cost of expanding overseas fabs and advanced packaging.", "N2 放量已经体现在确认的晶圆营收中。投资判断的关键，是定价和稼动率能否抵消海外工厂和先进封装扩产的成本。"],
@@ -30,7 +30,7 @@ export const chips = {
     ],
   },
   NVDA: {
-    name: "NVIDIA", slug: "nvidia", period: "Q3 FY2027", release: "2026-11-17", close: 150.49, october: 204.64,
+    name: "NVIDIA", slug: "nvidia", period: "Q3 FY2027", release: "2026-11-17", close: 141.22, october: 204.64,
     revenue: 115.844, priorRevenue: 57.006, gross: 74.8, eps: 2.70, priorEps: 1.30,
     facts: [[["Data Center revenue","数据中心营收"],"$107.6B (+110% YoY)"],[["GAAP operating income","GAAP 营业利润"],"$77.520B"],[["Operating cash / company-defined FCF","经营现金流／公司口径自由现金流"],"$48.253B / $43.777B"],[["Cash returned through buybacks and dividends","回购及股息返还"],"$28.1B"]],
     thesis: ["Revenue more than doubled year over year as Data Center approached 93% of sales. The price reset improves the starting yield; it does not remove hyperscaler, supply or platform-transition risks.", "营收同比翻倍以上，数据中心接近总营收的 93%。股价回调改善起始估值，但没有移除云厂商客户集中、供应和平台切换风险。"],
@@ -46,23 +46,22 @@ export const chips = {
     ],
   },
   AVGO: {
-    name: "Broadcom", slug: "broadcom", period: "Q3 FY2026", release: "2026-09-02", close: 312.34, october: 326.08,
-    revenue: 29.591, priorRevenue: 15.952, gross: 69, eps: 2.68, priorEps: .85,
-    facts: [[["AI semiconductor revenue (subset)","AI 半导体营收（子项）"],"$16.7B (+221% YoY)"],[["Semiconductors / infrastructure software","半导体／基础设施软件"],"$20.839B / $8.752B"],[["Operating cash / free cash flow","经营现金流／自由现金流"],"$14.197B / $13.665B"],[["GAAP / adjusted operating margin","GAAP／调整后营业利润率"],"53.9% / 67.9%"]],
+    name: "Broadcom", slug: "broadcom", period: "Q4 FY2026", release: "2026-12-09", close: 391.05, october: 326.08,
+    revenue: 35.442, priorRevenue: 18.015, gross: 67.67, eps: 3.22, priorEps: 1.74,
+    facts: [[["AI semiconductor revenue (subset)","AI 半导体营收（子项）"],"$22.3B (+245% YoY)"],[["Semiconductors / infrastructure software","半导体／基础设施软件"],"$26.534B / $8.908B"],[["Operating cash / free cash flow","经营现金流／自由现金流"],"$14.289B / $13.344B"],[["GAAP / adjusted operating margin","GAAP／调整后营业利润率"],"54.8% / 66.4%"]],
     thesis: ["Custom accelerators and AI networking are driving the mix, while infrastructure software remains material. The cash generation is real; its durability depends on design renewals, contract terms and enterprise software retention.", "定制加速器和 AI 网络推动结构变化，基础设施软件仍占重要地位。现金创造能力已体现，但其持续性取决于设计续单、合同条款以及企业软件客户留存。"],
-    guidance: ["Q4 guidance: $34.8B total revenue, $21.7B AI semiconductor revenue and ~66% adjusted operating margin. Q4 was scheduled for December 9 and had not been reported at this cutoff.", "第四季度指引：总营收 348 亿美元，AI 半导体营收 217 亿美元，调整后营业利润率约 66%。第四季度财报计划于 12 月 9 日发布，本截点尚未公布。"],
+    guidance: ["FY2027 Q1 guidance: $38.7B total revenue, $26B AI semiconductor revenue and approximately 66% adjusted operating margin. Quarterly dividend raised to $0.72.", "2027 财年 Q1 指引：总营收 387 亿美元，AI 半导体营收 260 亿美元，调整后营业利润率约 66%。季度股息上调至 0.72 美元。"],
     drivers: ["A custom XPU design win can generate multiyear silicon and networking revenue, but deployments are concentrated and design cycles can reset market share. Separate chip volumes, networking attach and customer-specific pricing. AI revenue is part of Semiconductor Solutions, not incremental to it.", "定制 XPU 设计定点可能带来多年芯片与网络营收，但部署集中，换代可能重置市场份额。应拆分芯片出货、网络搭售与客户定价。AI 营收是半导体解决方案的一部分，不能重复加总。"],
     risk: ["Infrastructure software is not all recurring VMware revenue. License recognition and the timing of customer cash receipts can diverge. Watch renewals, free cash flow after capex, acquisition-related amortization, stock compensation and debt service before applying a software multiple to the group.", "基础设施软件不是全部经常性 VMware 营收；授权确认与回款时间可能不同。给集团套用软件估值前，需跟踪续约、资本开支后现金流、收购相关摊销、股权激励和偿债。"],
-    ytd: 71.089, guidanceInModelCurrency: 34.8, fiscal: 2026, shares: 4.884,
+    ytd: 106.531, guidanceInModelCurrency: 0, fiscal: 2026, shares: 4.884,
     cases: [[.03,.30,.005,16], [.135,.43,0,24], [.20,.49,-.005,32]],
     sources: [
-      [["Q3 FY2026 earnings release and guidance","2026 财年 Q3 财报及指引"],"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial"],
-      [["Quarterly Form 10-Q","季度 10-Q"],"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"],
-      [["Fiscal fourth quarter reporting calendar","第四财季发布日程"],"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"],
+      [["Q4 FY2026 earnings release and guidance","2026 财年 Q4 财报及指引"],"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"],
+      [["FY2026 Form 10-K","2026 财年 10-K"],"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"],
     ],
   },
   AMD: {
-    name: "AMD", slug: "amd", period: "Q3 FY2026", release: "2026-11-03", close: 424.54, october: 504.80,
+    name: "AMD", slug: "amd", period: "Q3 FY2026", release: "2026-11-03", close: 512.84, october: 504.80,
     revenue: 13.377, priorRevenue: 9.246, gross: 54, eps: 1.46, priorEps: .75,
     facts: [[["Data Center revenue","数据中心营收"],"$8.5B (+97% YoY)"],[["Client & Gaming / Embedded","客户端及游戏／嵌入式"],"$3.7B / $1.1B"],[["Continuing-operations cash flow / FCF","持续经营现金流／自由现金流"],"$1.202B / $0.554B"],[["GAAP / adjusted diluted EPS","GAAP／调整后稀释 EPS"],"$1.46 / $2.09"]],
     thesis: ["MI450 and EPYC helped nearly double Data Center sales. The hurdle is to turn rack deployment into repeat customer purchases, GAAP margins and cash after investment and dilution.", "MI450 和 EPYC 推动数据中心营收接近翻倍。估值真正的门槛，是能否把机柜部署转为重复采购、GAAP 利润及投资与摊薄之后的现金回报。"],

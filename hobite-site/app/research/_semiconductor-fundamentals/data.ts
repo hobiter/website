@@ -10,7 +10,7 @@ type Report = {
 
 export const reports: Report[] = [
   {
-    name: "ASML", ticker: "ASML", slug: "asml-complete-fundamental-analysis", currency: "EUR", price: 1131.60, octoberClose: 1412.80,
+    name: "ASML", ticker: "ASML", slug: "asml-complete-fundamental-analysis", currency: "EUR", price: 1322.60, octoberClose: 1412.80,
     quote: "https://makkler.com/labs/markets/symbol/asml-as/history",
     basis: ["US GAAP basic EPS; Amsterdam ordinary share", "美国 GAAP 基本每股盈利；阿姆斯特丹普通股"],
     annual: [["2023", 27.559, 19.91, 5.443, 2.196], ["2024", 28.263, 19.25, 11.166, 2.083], ["2025", 32.667, 24.73, 12.659, 1.631]],
@@ -29,7 +29,7 @@ export const reports: Report[] = [
     ],
   },
   {
-    name: "Applied Materials", ticker: "AMAT", slug: "applied-materials-complete-fundamental-analysis", currency: "USD", price: 311.18, octoberClose: 390.09,
+    name: "Applied Materials", ticker: "AMAT", slug: "applied-materials-complete-fundamental-analysis", currency: "USD", price: 328.26, octoberClose: 390.09,
     quote: "https://finabase.io/symbol/amat/history", basis: ["US GAAP diluted EPS", "美国 GAAP 稀释每股盈利"],
     annual: [["FY2024",27.176,8.61],["FY2025",28.368,8.66,7.958,2.260],["FY2026",34.446,12.62,8.868,2.672]],
     quarterly: [["Q4 FY2025",6.800,2.38,2.828,.785],["Q4 FY2026",10.409,3.40,3.300,.684]],
@@ -46,7 +46,7 @@ export const reports: Report[] = [
     ],
   },
   {
-    name:"Lam Research", ticker:"LRCX", slug:"lam-research-complete-fundamental-analysis", currency:"USD", price:185.01, octoberClose:239.11,
+    name:"Lam Research", ticker:"LRCX", slug:"lam-research-complete-fundamental-analysis", currency:"USD", price:197.18, octoberClose:239.11,
     quote:"https://finabase.io/symbol/lrcx/history", basis:["US GAAP diluted EPS, split-adjusted", "美国 GAAP 稀释每股盈利，已按拆股调整"],
     annual:[["FY2024",14.905,2.90,4.652,.397],["FY2025",18.436,4.15,6.173,.759],["FY2026",23.233,5.76,5.858,.966]],
     quarterly:[["Q1 FY2026",5.324,1.24],["Q4 FY2026",6.722,1.81],["Q1 FY2027",8.219,2.19]],
@@ -64,7 +64,7 @@ export const reports: Report[] = [
     ],
   },
   {
-    name:"Arm Holdings", ticker:"ARM", slug:"arm-complete-fundamental-analysis", currency:"USD", price:161.51, octoberClose:205.97,
+    name:"Arm Holdings", ticker:"ARM", slug:"arm-complete-fundamental-analysis", currency:"USD", price:195.25, octoberClose:205.97,
     quote:"https://finabase.io/symbol/arm/history", basis:["US GAAP diluted EPS; Nasdaq ADS", "美国 GAAP 稀释每股盈利；纳斯达克 ADS"],
     annual:[["FY2024",3.233,.29,1.090,.092],["FY2025",4.007,.75,.397,.219],["FY2026",4.920,.85,1.524,.545]],
     quarterly:[["Q2 FY2026",1.135,.22],["Q4 FY2026",1.490,.29],["Q2 FY2027",1.443,.12]],
@@ -83,7 +83,7 @@ export const reports: Report[] = [
   },
 ];
 
-export const asOf = "2026-11-25";
+export const asOf = "2026-12-18";
 export function project(report: Report, scenario: Scenario, years: number) {
   const [growth, margin, shareChange, multiple] = scenario;
   const revenue = report.modelRevenue * (1 + growth) ** years;
