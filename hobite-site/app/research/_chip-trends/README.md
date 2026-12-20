@@ -34,3 +34,18 @@ year five to the three-year aggregate margin, plus explicit scenario
 spreads. Growth, share paths, forward
 profit margins, and cash conversion are analyst assumptions, not issuer
 guidance. This dashboard does not revise the existing exit-multiple model.
+
+Balance sheet and DCF update (2026-12-18):
+
+    python scripts/update-chip-balance-issuer.py
+    node scripts/update-chip-balance.mjs
+    node scripts/test-chip-balance.mjs
+
+Balances are in native currency billions; SEC and issuer evidence is stored
+per field. Current cash and investments are the conservative liquidity basis;
+long-term investments remain separate (some include strategic equity). Missing
+debt or investments are not treated as zero. DCF uses cash capex and subtracts
+annual stock compensation when available across the normalization window; the
+equity cash proxy is discounted at the modeled cost of equity with fixed shares.
+The exit-multiple calculation uses the original scenario share paths instead.
+The CSV/JSON downloads include both financial histories and balance data.

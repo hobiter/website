@@ -1,0 +1,1824 @@
+{
+  "TSM": {
+    "2021-09-30": {
+      "assets": {
+        "value": 3332.311884,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "equity": {
+        "value": 2076.020062,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "cash": {
+        "value": 853.811966,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "investments": {
+        "value": 128.567826,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "longInvestments": {
+        "value": 7.275376,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "currentDebt": {
+        "value": 121.444065,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      },
+      "longDebt": {
+        "value": 463.205638,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021056389/tsm-ex991_18.htm"
+      }
+    },
+    "2021-12-31": {
+      "assets": {
+        "value": 3725.503455,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022006898/tsm-ex991_7.htm"
+      },
+      "equity": {
+        "value": 2168.286553,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022006898/tsm-ex991_7.htm"
+      },
+      "cash": {
+        "value": 1064.990192,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022006898/tsm-ex991_7.htm"
+      },
+      "investments": {
+        "value": 123.45187,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022006898/tsm-ex991_7.htm"
+      },
+      "longInvestments": {
+        "value": 7.421283,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022006898/tsm-ex991_7.htm"
+      },
+      "currentDebt": {
+        "value": 119.488,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022006898/tsm-ex991_7.htm"
+      },
+      "longDebt": {
+        "value": 613.379783,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022006898/tsm-ex991_7.htm"
+      }
+    },
+    "2022-03-31": {
+      "assets": {
+        "value": 3992.676667,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "equity": {
+        "value": 2314.430096,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "cash": {
+        "value": 1151.589646,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "investments": {
+        "value": 130.17960300000001,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "longInvestments": {
+        "value": 21.617835,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "currentDebt": {
+        "value": 161.34256399999998,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      },
+      "longDebt": {
+        "value": 632.737935,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022019989/tsm-ex991_18.htm"
+      }
+    },
+    "2022-06-30": {
+      "assets": {
+        "value": 4345.941335,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "equity": {
+        "value": 2496.353192,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "cash": {
+        "value": 1253.189197,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "investments": {
+        "value": 172.334483,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "longInvestments": {
+        "value": 40.642973999999995,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "currentDebt": {
+        "value": 132.643961,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      },
+      "longDebt": {
+        "value": 757.208596,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022029201/tsm-ex991_18.htm"
+      }
+    },
+    "2022-09-30": {
+      "assets": {
+        "value": 4643.301766,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "equity": {
+        "value": 2737.974306,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "cash": {
+        "value": 1296.012784,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "investments": {
+        "value": 202.772324,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "longInvestments": {
+        "value": 49.132562,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "currentDebt": {
+        "value": 138.348,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      },
+      "longDebt": {
+        "value": 845.441649,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022037471/tsm-ex991_19.htm"
+      }
+    },
+    "2022-12-31": {
+      "assets": {
+        "value": 4964.778878,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459023002381/tsm-ex991_50.htm"
+      },
+      "equity": {
+        "value": 2945.653195,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459023002381/tsm-ex991_50.htm"
+      },
+      "cash": {
+        "value": 1342.814083,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459023002381/tsm-ex991_50.htm"
+      },
+      "investments": {
+        "value": 218.66916,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459023002381/tsm-ex991_50.htm"
+      },
+      "longInvestments": {
+        "value": 41.286415,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459023002381/tsm-ex991_50.htm"
+      },
+      "currentDebt": {
+        "value": 134.235222,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459023002381/tsm-ex991_50.htm"
+      },
+      "longDebt": {
+        "value": 839.096486,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000156459023002381/tsm-ex991_50.htm"
+      }
+    },
+    "2023-03-31": {
+      "assets": {
+        "value": 5045.844348,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "equity": {
+        "value": 3078.233958,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "cash": {
+        "value": 1385.23281,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "investments": {
+        "value": 203.951643,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "longInvestments": {
+        "value": 41.430558,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "currentDebt": {
+        "value": 152.59089699999998,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      },
+      "longDebt": {
+        "value": 854.7851489999999,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023017752/tsmc2023q1.htm"
+      }
+    },
+    "2023-06-30": {
+      "assets": {
+        "value": 5149.465045,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "equity": {
+        "value": 3188.750455,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "cash": {
+        "value": 1276.723984,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "investments": {
+        "value": 213.20300699999999,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "longInvestments": {
+        "value": 67.764709,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "currentDebt": {
+        "value": 123.71035,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      },
+      "longDebt": {
+        "value": 907.321437,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023029161/tsmc2023q2consolidatedfina.htm"
+      }
+    },
+    "2023-09-30": {
+      "assets": {
+        "value": 5484.556381,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "equity": {
+        "value": 3348.349657,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "cash": {
+        "value": 1311.806535,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "investments": {
+        "value": 239.478005,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "longInvestments": {
+        "value": 87.42508699999999,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "currentDebt": {
+        "value": 7.420132,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      },
+      "longDebt": {
+        "value": 937.492473,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000023/tsmc2023q3consolidatdfinan.htm"
+      }
+    },
+    "2023-12-31": {
+      "assets": {
+        "value": 5532.371215,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000020/a-workivaxtsmc2023q4consol.htm"
+      },
+      "equity": {
+        "value": 3458.913627,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000020/a-workivaxtsmc2023q4consol.htm"
+      },
+      "cash": {
+        "value": 1465.427753,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000020/a-workivaxtsmc2023q4consol.htm"
+      },
+      "investments": {
+        "value": 222.216687,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000020/a-workivaxtsmc2023q4consol.htm"
+      },
+      "longInvestments": {
+        "value": 99.825479,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000020/a-workivaxtsmc2023q4consol.htm"
+      },
+      "currentDebt": {
+        "value": 9.293266,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000020/a-workivaxtsmc2023q4consol.htm"
+      },
+      "longDebt": {
+        "value": 918.282808,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000020/a-workivaxtsmc2023q4consol.htm"
+      }
+    },
+    "2024-03-31": {
+      "assets": {
+        "value": 5787.891082,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "equity": {
+        "value": 3635.73193,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "cash": {
+        "value": 1698.195704,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "investments": {
+        "value": 224.460345,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "longInvestments": {
+        "value": 107.300313,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "currentDebt": {
+        "value": 12.500151,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      },
+      "longDebt": {
+        "value": 965.5602739999999,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000061/a0515.htm"
+      }
+    },
+    "2024-06-30": {
+      "assets": {
+        "value": 5982.364014,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "equity": {
+        "value": 3791.402874,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "cash": {
+        "value": 1799.127351,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "investments": {
+        "value": 249.506857,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "longInvestments": {
+        "value": 110.61910900000001,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "currentDebt": {
+        "value": 23.075426,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      },
+      "longDebt": {
+        "value": 974.343663,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm"
+      }
+    },
+    "2024-09-30": {
+      "assets": {
+        "value": 6165.658176,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "equity": {
+        "value": 3990.019153,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "cash": {
+        "value": 1886.780555,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "investments": {
+        "value": 280.818055,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "longInvestments": {
+        "value": 96.364426,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "currentDebt": {
+        "value": 58.804983,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      },
+      "longDebt": {
+        "value": 936.1632649999999,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+      }
+    },
+    "2024-12-31": {
+      "assets": {
+        "value": 6691.938,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm"
+      },
+      "equity": {
+        "value": 4288.545167,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm"
+      },
+      "cash": {
+        "value": 2127.627043,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm"
+      },
+      "investments": {
+        "value": 294.38167899999996,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm"
+      },
+      "longInvestments": {
+        "value": 111.619268,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm"
+      },
+      "currentDebt": {
+        "value": 59.857879,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm"
+      },
+      "longDebt": {
+        "value": 958.428892,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000019/tsmc2024q4consolidatedfina.htm"
+      }
+    },
+    "2025-03-31": {
+      "assets": {
+        "value": 7133.28742,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "equity": {
+        "value": 4564.16258,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "cash": {
+        "value": 2394.80425,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "investments": {
+        "value": 308.28105600000004,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "longInvestments": {
+        "value": 122.026638,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "currentDebt": {
+        "value": 61.771648,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      },
+      "longDebt": {
+        "value": 986.9838990000001,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000059/tsmc2025q1consolidatdfinan.htm"
+      }
+    },
+    "2025-06-30": {
+      "assets": {
+        "value": 7006.349549,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "equity": {
+        "value": 4581.073975,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "cash": {
+        "value": 2364.52434,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "investments": {
+        "value": 269.904906,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "longInvestments": {
+        "value": 103.264724,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "currentDebt": {
+        "value": 94.213641,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      },
+      "longDebt": {
+        "value": 883.671102,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+      }
+    },
+    "2025-09-30": {
+      "assets": {
+        "value": 7354.107076,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "equity": {
+        "value": 4998.306972,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "cash": {
+        "value": 2470.759384,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "investments": {
+        "value": 280.295951,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "longInvestments": {
+        "value": 112.961119,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "currentDebt": {
+        "value": 76.225613,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      },
+      "longDebt": {
+        "value": 918.2282560000001,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm"
+      }
+    },
+    "2025-12-31": {
+      "assets": {
+        "value": 7933.023878,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm"
+      },
+      "equity": {
+        "value": 5419.595994,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm"
+      },
+      "cash": {
+        "value": 2767.856402,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm"
+      },
+      "investments": {
+        "value": 300.738409,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm"
+      },
+      "longInvestments": {
+        "value": 134.337102,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm"
+      },
+      "currentDebt": {
+        "value": 136.92571,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm"
+      },
+      "longDebt": {
+        "value": 896.061999,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm"
+      }
+    },
+    "2026-03-31": {
+      "assets": {
+        "value": 8660.949685,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "equity": {
+        "value": 5890.960252,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "cash": {
+        "value": 3035.637228,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "investments": {
+        "value": 347.952804,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "longInvestments": {
+        "value": 128.801174,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "currentDebt": {
+        "value": 156.241738,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      },
+      "longDebt": {
+        "value": 901.017742,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm"
+      }
+    },
+    "2026-06-30": {
+      "assets": {
+        "value": 9375.654727,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "equity": {
+        "value": 6432.518334,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "cash": {
+        "value": 3134.218213,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "investments": {
+        "value": 383.79491,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "longInvestments": {
+        "value": 209.809336,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "currentDebt": {
+        "value": 167.409865,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      },
+      "longDebt": {
+        "value": 864.2636739999999,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm"
+      }
+    },
+    "2026-09-30": {
+      "assets": {
+        "value": 10052.887514,
+        "tag": "^(?:TOTAL|Total assets)$",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "equity": {
+        "value": 6997.901424,
+        "tag": "^(?:Equity attributable to (?:shareholders|owners) of the parent|Total equity attributable to (?:shareholders|owners) of the parent)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "cash": {
+        "value": 3621.893991,
+        "tag": "^Cash and cash equivalents",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "investments": {
+        "value": 395.065312,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "longInvestments": {
+        "value": 206.028889,
+        "tag": "Financial assets: FVPL, FVOCI and amortized cost",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "currentDebt": {
+        "value": 213.198411,
+        "tag": "Current borrowing lines",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      },
+      "longDebt": {
+        "value": 818.3808329999999,
+        "tag": "Bonds payable + long-term bank loans",
+        "source": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+      }
+    }
+  },
+  "ASML": {
+    "2024-06-30": {
+      "assets": {
+        "value": 40.741,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "equity": {
+        "value": 14.711200000000002,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "cash": {
+        "value": 4.8136,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "investments": {
+        "value": 0.2053,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "longDebt": {
+        "value": 4.6082,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2024-09-29": {
+      "assets": {
+        "value": 41.7661,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "equity": {
+        "value": 16.151600000000002,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "cash": {
+        "value": 4.9793,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "investments": {
+        "value": 0.0052,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "longDebt": {
+        "value": 4.6922,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2024-12-31": {
+      "assets": {
+        "value": 48.5896,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "equity": {
+        "value": 18.4768,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "cash": {
+        "value": 12.735899999999999,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "investments": {
+        "value": 0.0054,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "longDebt": {
+        "value": 3.6773000000000002,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2025-03-30": {
+      "assets": {
+        "value": 45.4788,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "equity": {
+        "value": 17.500700000000002,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "cash": {
+        "value": 9.0984,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "investments": {
+        "value": 0.0052,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "longDebt": {
+        "value": 3.681,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2025-06-29": {
+      "assets": {
+        "value": 44.8491,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "equity": {
+        "value": 17.6182,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "cash": {
+        "value": 7.2435,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "investments": {
+        "value": 0.0054,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "longDebt": {
+        "value": 3.6989,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2023-07-02": {
+      "assets": {
+        "value": 36.9285,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "equity": {
+        "value": 10.604899999999999,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "cash": {
+        "value": 6.3413,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "investments": {
+        "value": 0.0050999999999999995,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "longDebt": {
+        "value": 4.5178,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2023-10-01": {
+      "assets": {
+        "value": 37.5135,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "equity": {
+        "value": 11.9949,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "cash": {
+        "value": 4.9755,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "investments": {
+        "value": 0.0054,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "longDebt": {
+        "value": 4.5223,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      }
+    },
+    "2023-12-31": {
+      "assets": {
+        "value": 39.9575,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "equity": {
+        "value": 13.4523,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "cash": {
+        "value": 7.0047,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "investments": {
+        "value": 0.0054,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      },
+      "longDebt": {
+        "value": 4.6315,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/c13ecf86-f3cc-4319-980e-685676ad5542"
+      }
+    },
+    "2024-03-31": {
+      "assets": {
+        "value": 39.0426,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "equity": {
+        "value": 13.7941,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "cash": {
+        "value": 5.1008000000000004,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "investments": {
+        "value": 0.3053,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      },
+      "longDebt": {
+        "value": 4.612,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/cbbd645c-3e26-4f06-a11c-7e86f466901d"
+      }
+    },
+    "2022-04-03": {
+      "assets": {
+        "value": 30.2318,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "equity": {
+        "value": 8.8104,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "cash": {
+        "value": 4.3241000000000005,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "investments": {
+        "value": 0.3985,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "longDebt": {
+        "value": 3.9516999999999998,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      }
+    },
+    "2022-07-03": {
+      "assets": {
+        "value": 31.912599999999998,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "equity": {
+        "value": 7.6486,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "cash": {
+        "value": 4.0965,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "investments": {
+        "value": 0.3054,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "longDebt": {
+        "value": 4.3853,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2022-10-02": {
+      "assets": {
+        "value": 32.8035,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "equity": {
+        "value": 7.955100000000001,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "cash": {
+        "value": 3.1528,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "investments": {
+        "value": 0.21,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "longDebt": {
+        "value": 3.5031,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2022-12-31": {
+      "assets": {
+        "value": 36.3004,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "equity": {
+        "value": 8.810799999999999,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "cash": {
+        "value": 7.2683,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "investments": {
+        "value": 0.1077,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "longDebt": {
+        "value": 3.5141999999999998,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2023-04-02": {
+      "assets": {
+        "value": 35.1476,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "equity": {
+        "value": 9.786299999999999,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "cash": {
+        "value": 6.6476999999999995,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "investments": {
+        "value": 0.0048,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      },
+      "longDebt": {
+        "value": 3.536,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/d1690c3d-d96c-402f-ae37-d4b3574a9669"
+      }
+    },
+    "2025-09-28": {
+      "assets": {
+        "value": 45.0971,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "equity": {
+        "value": 18.9935,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "cash": {
+        "value": 5.1265,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "investments": {
+        "value": 0.0017,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "longDebt": {
+        "value": 2.7047,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2025-12-31": {
+      "assets": {
+        "value": 50.5666,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "equity": {
+        "value": 19.6122,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "cash": {
+        "value": 12.916,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "investments": {
+        "value": 0.4059,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "longDebt": {
+        "value": 2.709,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2026-03-29": {
+      "assets": {
+        "value": 48.0605,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "equity": {
+        "value": 20.8295,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "cash": {
+        "value": 7.9704,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "investments": {
+        "value": 0.4059,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "longDebt": {
+        "value": 2.7056,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2026-06-28": {
+      "assets": {
+        "value": 50.214800000000004,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "equity": {
+        "value": 21.825400000000002,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "cash": {
+        "value": 6.6719,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "investments": {
+        "value": 0.9096000000000001,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      },
+      "longDebt": {
+        "value": 1.9844000000000002,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9"
+      }
+    },
+    "2026-09-27": {
+      "assets": {
+        "value": 58.981199999999994,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "equity": {
+        "value": 22.0639,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "cash": {
+        "value": 8.030899999999999,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "investments": {
+        "value": 4.7042,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      },
+      "longDebt": {
+        "value": 1.963,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff"
+      }
+    },
+    "2021-12-31": {
+      "assets": {
+        "value": 30.231,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "equity": {
+        "value": 10.140600000000001,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "cash": {
+        "value": 6.9518,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "investments": {
+        "value": 0.6385,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "longDebt": {
+        "value": 4.075,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      }
+    },
+    "2021-04-04": {
+      "assets": {
+        "value": 27.218700000000002,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "equity": {
+        "value": 13.6289,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "cash": {
+        "value": 3.2438000000000002,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "investments": {
+        "value": 1.4116,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "longDebt": {
+        "value": 4.6342,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      }
+    },
+    "2021-07-04": {
+      "assets": {
+        "value": 27.8155,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "equity": {
+        "value": 12.0933,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "cash": {
+        "value": 5.1866,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "investments": {
+        "value": 0.18669999999999998,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      },
+      "longDebt": {
+        "value": 4.6198999999999995,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/bc0a9923-af07-4d24-a2ba-85fa67a86917"
+      }
+    },
+    "2021-10-03": {
+      "assets": {
+        "value": 27.298,
+        "tag": "Total assets",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "equity": {
+        "value": 11.5024,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "cash": {
+        "value": 4.3187,
+        "tag": "Cash and cash equivalents",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "investments": {
+        "value": 0.137,
+        "tag": "Short-term investments",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      },
+      "longDebt": {
+        "value": 4.1058,
+        "tag": "Long-term debt",
+        "source": "https://www.investor.asml.com/static-files/cd616adb-c62d-4274-b503-2eed0b78fb20"
+      }
+    }
+  },
+  "ARM": {
+    "2022-03-31": {
+      "assets": {
+        "value": 6.51,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 3.548,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.004,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.631,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2022-06-30": {
+      "assets": {
+        "value": 6.213,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 3.748,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 0.788,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.566,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2022-09-30": {
+      "assets": {
+        "value": 6.114,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 3.851,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 0.69,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.686,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2022-12-31": {
+      "assets": {
+        "value": 6.463,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 4.039,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.101,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.671,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2023-03-31": {
+      "assets": {
+        "value": 6.866,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 4.051,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.554,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.661,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2023-06-30": {
+      "assets": {
+        "value": 6.7,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 4.221,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.248,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.801,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2023-09-30": {
+      "assets": {
+        "value": 6.81,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 4.773,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.406,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.8,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2023-12-31": {
+      "assets": {
+        "value": 7.115,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 5.004,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.551,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.85,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2024-03-31": {
+      "assets": {
+        "value": 7.927,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 5.295,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.923,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 1.0,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2024-06-30": {
+      "assets": {
+        "value": 7.88,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 5.663,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.465,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 1.0,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2024-09-30": {
+      "assets": {
+        "value": 8.086,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 6.012,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.498,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.86,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2024-12-31": {
+      "assets": {
+        "value": 8.496,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 6.419,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 2.036,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.635,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2025-03-31": {
+      "assets": {
+        "value": 8.932,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 6.839,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 2.085,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.74,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2025-06-30": {
+      "assets": {
+        "value": 9.395,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 7.007,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 1.956,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.95,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2025-09-30": {
+      "assets": {
+        "value": 9.71,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 7.407,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 2.518,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.74,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2025-12-31": {
+      "assets": {
+        "value": 10.176,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 7.798,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 2.807,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.735,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2026-03-31": {
+      "assets": {
+        "value": 10.703,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 8.286,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 2.751,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.85,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2026-06-30": {
+      "assets": {
+        "value": 11.196,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 8.63,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 3.058,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.83,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    },
+    "2026-09-30": {
+      "assets": {
+        "value": 11.414,
+        "tag": "Total assets",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "equity": {
+        "value": 9.088,
+        "tag": "Total shareholders\u2019 equity",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "cash": {
+        "value": 3.251,
+        "tag": "Cash and cash equivalents",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      },
+      "investments": {
+        "value": 0.37,
+        "tag": "Short-term investments",
+        "source": "https://investors.arm.com/static-files/a1b373b8-0998-4f30-ad39-c16e66352c0b"
+      }
+    }
+  }
+}

@@ -374,10 +374,10 @@
       "currency": "USD",
       "basis": "us-gaap",
       "evidence": {
-        "revenue": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
-        "cash": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
-        "capex": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
-        "eps": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm"
+        "revenue": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "cash": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "capex": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm"
       },
       "capexTag": "PaymentsToAcquirePropertyPlantAndEquipment",
       "epsSplitFactor": 1
@@ -393,10 +393,10 @@
       "currency": "USD",
       "basis": "us-gaap",
       "evidence": {
-        "revenue": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
-        "cash": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
-        "capex": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
-        "eps": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm"
+        "revenue": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "cash": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "capex": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm"
       },
       "capexTag": "PaymentsToAcquirePropertyPlantAndEquipment",
       "epsSplitFactor": 1
@@ -412,12 +412,12 @@
       "currency": "USD",
       "basis": "us-gaap",
       "evidence": {
-        "revenue": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
-        "cash": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
-        "capex": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
-        "eps": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+        "revenue": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "cash": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "capex": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm"
       },
-      "capexTag": "Capital expenditures",
+      "capexTag": "PaymentsToAcquirePropertyPlantAndEquipment",
       "epsSplitFactor": 1
     }
   ],
@@ -1315,10 +1315,10 @@
       "currency": "USD",
       "basis": "us-gaap",
       "evidence": {
-        "revenue": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
-        "cash": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
-        "capex": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
-        "eps": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm"
+        "revenue": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "cash": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "capex": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm"
       },
       "capexTag": "PaymentsToAcquirePropertyPlantAndEquipment",
       "epsSplitFactor": 1
@@ -1334,10 +1334,29 @@
       "currency": "USD",
       "basis": "us-gaap",
       "evidence": {
-        "revenue": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
-        "cash": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
-        "capex": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
-        "eps": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm"
+        "revenue": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "cash": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "capex": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm"
+      },
+      "capexTag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "epsSplitFactor": 1
+    },
+    {
+      "year": 2026,
+      "end": "2026-11-01",
+      "revenue": 106531000000,
+      "cash": 47239000000,
+      "capex": 1958000000,
+      "fcf": 45281000000,
+      "eps": 9.31,
+      "currency": "USD",
+      "basis": "us-gaap",
+      "evidence": {
+        "revenue": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "cash": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "capex": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+        "eps": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm"
       },
       "capexTag": "PaymentsToAcquirePropertyPlantAndEquipment",
       "epsSplitFactor": 1

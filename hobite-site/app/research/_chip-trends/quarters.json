@@ -1417,7 +1417,7 @@
         "value": 7045000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
           "https://www.sec.gov/Archives/edgar/data/6951/000000695125000037/0000006951-25-000037-index.htm"
         ],
         "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
@@ -1426,7 +1426,7 @@
         "value": 2575000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
           "https://www.sec.gov/Archives/edgar/data/6951/000000695125000037/0000006951-25-000037-index.htm"
         ],
         "tag": "NetCashProvidedByUsedInOperatingActivities"
@@ -1435,7 +1435,7 @@
         "value": 407000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
           "https://www.sec.gov/Archives/edgar/data/6951/000000695125000037/0000006951-25-000037-index.htm"
         ],
         "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
@@ -1572,7 +1572,7 @@
         "value": 6800000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
           "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/0001628280-26-058235-index.htm"
         ],
         "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
@@ -1581,7 +1581,7 @@
         "value": 2828000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
           "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/0001628280-26-058235-index.htm"
         ],
         "tag": "NetCashProvidedByUsedInOperatingActivities"
@@ -1590,7 +1590,7 @@
         "value": 785000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
           "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/0001628280-26-058235-index.htm"
         ],
         "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
@@ -1725,27 +1725,30 @@
       "quarter": 4,
       "revenue": {
         "value": 10409000000,
-        "basis": "reported",
+        "basis": "ytd-difference",
         "links": [
-          "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/0001628280-26-058235-index.htm"
         ],
-        "tag": "Revenue"
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
       },
       "cash": {
         "value": 3300000000,
-        "basis": "reported",
+        "basis": "ytd-difference",
         "links": [
-          "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/0001628280-26-058235-index.htm"
         ],
-        "tag": "Operating cash flow"
+        "tag": "NetCashProvidedByUsedInOperatingActivities"
       },
       "capex": {
         "value": 684000000,
-        "basis": "reported",
+        "basis": "ytd-difference",
         "links": [
-          "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/0001628280-26-058235-index.htm"
         ],
-        "tag": "Capital investment"
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
       },
       "eps": {
         "value": 3.4,
@@ -1753,7 +1756,7 @@
         "links": [
           "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
         ],
-        "tag": "Diluted EPS"
+        "tag": "GAAP diluted EPS"
       }
     }
   ],
@@ -4823,7 +4826,7 @@
         "value": 57006000000,
         "basis": "reported",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.htm"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
         ],
         "tag": "Revenues"
       },
@@ -4831,7 +4834,7 @@
         "value": 23751000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
           "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm"
         ],
         "tag": "NetCashProvidedByUsedInOperatingActivities"
@@ -4840,7 +4843,7 @@
         "value": 1636000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
           "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm"
         ],
         "tag": "PaymentsToAcquireProductiveAssets"
@@ -4849,7 +4852,7 @@
         "value": 1.3,
         "basis": "reported",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.htm"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
         ],
         "tag": "EarningsPerShareDiluted"
       }
@@ -4863,7 +4866,7 @@
         "basis": "ytd-difference",
         "links": [
           "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
-          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.htm"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
         ],
         "tag": "Revenues"
       },
@@ -4872,7 +4875,7 @@
         "basis": "ytd-difference",
         "links": [
           "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
-          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.htm"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
         ],
         "tag": "NetCashProvidedByUsedInOperatingActivities"
       },
@@ -4881,7 +4884,7 @@
         "basis": "ytd-difference",
         "links": [
           "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
-          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.htm"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
         ],
         "tag": "PaymentsToAcquireProductiveAssets"
       },
@@ -4978,33 +4981,35 @@
         "value": 115844000000,
         "basis": "reported",
         "links": [
-          "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
         ],
-        "tag": "Revenue"
+        "tag": "Revenues"
       },
       "cash": {
-        "value": 48253000000,
-        "basis": "reported",
+        "value": 48254000000,
+        "basis": "ytd-difference",
         "links": [
-          "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm"
         ],
-        "tag": "Operating cash flow"
+        "tag": "NetCashProvidedByUsedInOperatingActivities"
       },
       "capex": {
         "value": 4422000000,
-        "basis": "reported",
+        "basis": "ytd-difference",
         "links": [
-          "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm"
         ],
-        "tag": "Capital investment"
+        "tag": "PaymentsToAcquireProductiveAssets"
       },
       "eps": {
         "value": 2.7,
         "basis": "reported",
         "links": [
-          "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
         ],
-        "tag": "Diluted EPS"
+        "tag": "EarningsPerShareDiluted"
       }
     }
   ],
@@ -5594,7 +5599,7 @@
         "value": 14054000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
           "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000098/0001730168-25-000098-index.htm"
         ],
         "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
@@ -5603,7 +5608,7 @@
         "value": 5604000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
           "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000098/0001730168-25-000098-index.htm"
         ],
         "tag": "NetCashProvidedByUsedInOperatingActivities"
@@ -5612,7 +5617,7 @@
         "value": 122000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
           "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000098/0001730168-25-000098-index.htm"
         ],
         "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
@@ -5749,7 +5754,7 @@
         "value": 18015000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
           "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm"
         ],
         "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
@@ -5758,7 +5763,7 @@
         "value": 7703000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
           "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm"
         ],
         "tag": "NetCashProvidedByUsedInOperatingActivities"
@@ -5767,7 +5772,7 @@
         "value": 237000000,
         "basis": "ytd-difference",
         "links": [
-          "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
           "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm"
         ],
         "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
@@ -5894,6 +5899,46 @@
           "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm"
         ],
         "tag": "EarningsPerShareDiluted"
+      }
+    },
+    {
+      "end": "2026-11-01",
+      "fiscalYear": 2026,
+      "quarter": 4,
+      "revenue": {
+        "value": 35442000000,
+        "basis": "ytd-difference",
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm"
+        ],
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "cash": {
+        "value": 14289000000,
+        "basis": "ytd-difference",
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm"
+        ],
+        "tag": "NetCashProvidedByUsedInOperatingActivities"
+      },
+      "capex": {
+        "value": 945000000,
+        "basis": "ytd-difference",
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm"
+        ],
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+      },
+      "eps": {
+        "value": 3.22,
+        "basis": "reported",
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        ],
+        "tag": "GAAP diluted EPS"
       }
     }
   ],

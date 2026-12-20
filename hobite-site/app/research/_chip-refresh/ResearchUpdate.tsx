@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { chips, priceDate as defaultPriceDate, project, requiredGrowth, revenueAnchor, type Chip, type Ticker } from "./data";
 import { TsmcStory } from "../tsmc-complete-fundamental-analysis/TsmcStory";
 import { FinancialTrends } from "../_chip-trends/FinancialTrends";
+import { BalanceValuation } from "../_chip-trends/BalanceValuation";
 
 const usd = (x: number) => "$" + x.toFixed(2);
 const pct = (x: number) => (x * 100).toFixed(1) + "%";
@@ -54,12 +55,13 @@ export function ResearchUpdate({
       {ticker === "TSM" && <TsmcStory zh={zh} close={r.close} />}
       <section className="space-y-4">
         <FinancialTrends ticker={ticker} zh={zh} source={r.sources[0][1]}
-          anchor={["Quarterly report: nine-month actuals plus Q4 guidance midpoint","季度财报：前九个月实际值加第四季指引中点"]}
+          anchor={ticker==='AVGO'?["FY2026 annual report: actual revenue","2026 财年年报：实际营收"]:["Quarterly report: nine-month actuals plus Q4 guidance midpoint","季度财报：前九个月实际值加第四季指引中点"]}
           input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}} />
       </section>
+      <BalanceValuation ticker={ticker} zh={zh} price={r.close} fx={r.ads?r.ads.ratio/r.ads.twdPerUsd:1} input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}}/>
       <section className="space-y-4">
         <h2 className="text-xl font-semibold">{t("Five- and ten-year valuation scenarios","五年与十年估值情景")}</h2>
-        <p>{t("Revenue anchor: first nine months plus Q4 guidance midpoint, not reported full-year sales.","营收起点：前九个月实际营收加第四季度指引中点，不是已披露全年业绩。")} {local}{num(revenueAnchor(r))}B · FY{r.fiscal} · {t("Starting modeled shares","模型起始股数")} {num(r.shares)}B.</p>
+        <p>{ticker==='AVGO'?t("Revenue anchor: FY2026 reported full-year sales.","营收起点：2026 财年实际全年营收。"):t("Revenue anchor: first nine months plus Q4 guidance midpoint, not reported full-year sales.","营收起点：前九个月实际营收加第四季度指引中点，不是已披露全年业绩。")} {local}{num(revenueAnchor(r))}B · FY{r.fiscal} · {t("Starting modeled shares","模型起始股数")} {num(r.shares)}B.</p>
         <p className="text-sm">{ticker === "TSM" ? t("Revenue and net income remain in TWD. One ADS represents five ordinary shares; divide TWD per ADS by the modeled NT$31.80/USD. At NT$35/USD, USD values are about 9.1% lower, all else equal.","营收和净利润以新台币计。每 ADS 对应 5 股普通股，每 ADS 新台币价值以 31.80 汇率折为美元。若汇率为每美元 35 新台币，其他条件不变时美元价值约低 9.1%。") : t("Revenue, earnings and valuation are in USD.","营收、盈利和估值均以美元计。")}</p>
         <div className="overflow-x-auto" role="region" tabIndex={0} aria-label={t("Valuation scenarios table","估值情景表")}>
           <table className="w-full text-sm tabular-nums">
