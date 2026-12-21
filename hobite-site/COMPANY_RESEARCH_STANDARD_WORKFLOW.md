@@ -13,9 +13,18 @@ Create a publishable, institutional-grade company research page with:
 - Forecast and valuation model
 - Price-implied expectations, 5- and 10-year returns, and downside risk (Phase 6A)
 - Historical valuation context
+- Annual and quarterly share-count history, ownership dilution, and current market capitalization
 - Chart dashboard
 - Source audit
 - Publication QA record
+
+For batch research requests, each company must independently satisfy every
+completion criterion. Reuse rendering and data extraction infrastructure, not
+generic investment conclusions. A latest-quarter refresh alone is not a complete
+research update: the active edition must include the full historical statements,
+share history, operating comparisons, company-specific technical mechanism and
+competition, annual bear/base/bull models, and dated market valuations. Archive
+superseded assumptions instead of presenting inconsistent models as current.
 
 ## Recommended Route Structure
 
@@ -106,11 +115,12 @@ Core fields:
 - Cash, equivalents and reported marketable investments, with scope and net debt reconciliation
 - Long-term debt
 - Shareholder equity
-- Diluted shares
+- Period-end shares outstanding, public float (when disclosed), and weighted-average basic and diluted shares
 - Gross margin
 - Operating margin
 - Net margin
 - FCF margin
+- Period-end shares outstanding, public float (when disclosed), and quarterly weighted-average basic and diluted shares
 - ROE
 
 If early-year XBRL is incomplete, manually extract audited 10-K tables and flag those rows for second-pass audit.
@@ -147,7 +157,7 @@ Output:
 
 - `quarterlyFinancials.ts`
 
-## Phase 4: Company-Specific Operating Metrics
+## Phase 3A: Balance Sheet and Capital Structure
 
 Annual and quarterly balance-sheet tables must also show period-end parent
 book equity, total assets, current debt, noncurrent debt, total debt, cash and
@@ -155,6 +165,43 @@ equivalents, investments and their combined total. Separate restricted cash,
 strategic investments and lease liabilities; do not double-count overlapping
 investment or borrowing tags. Calculate net debt using the disclosed liquidity
 definition and leave missing components unavailable rather than assuming zero.
+
+## Phase 3B: Share Count and Ownership Dilution (Required)
+
+Apply this requirement to every new company hub and every financial update, in
+both English and Chinese. Use the same historical coverage as the annual and
+quarterly financial tables: at least 10 annual periods and 20 quarterly periods
+where comparable disclosures exist. Display all available periods for newer
+issuers, without inventing pre-listing or undisclosed data.
+
+| Metric | Definition |
+| --- | --- |
+| Shares outstanding / 期末在外股数 | Actual shares outstanding at the fiscal period end, excluding treasury shares. This is the primary ownership-dilution denominator. |
+| Public float / 公众流通股数 | Shares available to public investors under the disclosed float definition. Show separately when available; do not substitute shares outstanding or the SEC's dollar-valued public float disclosure. |
+| Weighted-average basic shares / 基本加权平均股数 | Average shares used in basic EPS for the reporting period. |
+| Weighted-average diluted shares / 稀释加权平均股数 | Average shares used in diluted EPS, including applicable incremental dilutive instruments. Not the period-end ownership denominator. |
+| Net share-count change / 净股数变化 | Current split-adjusted period-end shares minus comparable prior-period shares. |
+| Share-count growth / 股数增速 | Current shares / prior shares - 1. Report annual YoY, quarterly QoQ and YoY, and 5-/10-year CAGR when available. |
+| Ownership dilution / 持股比例稀释 | 1 - prior shares / current shares, assuming unchanged investor share count on a consistent split-adjusted basis. Negative values indicate increased proportional ownership, not a loss. |
+
+Use balance-sheet notes, statements of shareholders' equity, filing cover pages
+and issuer capital disclosures. Record the actual measurement date and source
+for every observation; a cover-page share count dated after period end must not
+be labeled as the period-end balance. Preserve original counts and normalize
+splits, reverse splits, stock dividends and ADS ratios for comparisons. Include
+all relevant equity classes; distinguish economic share ownership from voting
+power. Quarterly weighted-average shares must not be inferred by subtracting
+annual or year-to-date averages.
+
+Show issuance, buybacks, stock-based compensation, equity awards, convertibles,
+acquisition-related issuance and warrant exercises where reported. Reconcile
+observable share movements without assuming that cash spent on buybacks equals
+net shares retired. Keep potential dilution separate from realized dilution.
+Provide annual and quarterly share-count charts, a cumulative ownership change
+chart and the underlying dated financial tables/CSV. Missing float or other
+unavailable metrics remain null and visibly labeled as undisclosed.
+
+## Phase 4: Company-Specific Operating Metrics
 
 Add the operating metrics that actually explain the company.
 
@@ -294,6 +341,27 @@ The 15% hurdle and reporting conventions are Hobite assumptions.
 
 Join historical year-end market data with annual financials.
 
+### Current market capitalization (Required)
+
+Place current equity market capitalization prominently in the report's header
+alongside the latest regular-session closing price, ticker, currency and date.
+Use the most recent verifiable actual shares outstanding, not public float or
+weighted-average diluted shares. Display the share-count measurement date and
+source separately from the quote date; identify estimates when these differ.
+
+For a single equity class, market capitalization = closing price multiplied by
+actual outstanding shares on the same share basis. For multiple classes, sum
+the economic value of each class using its own price or a clearly disclosed
+valuation proxy for unlisted classes. Convert ADR/ADS prices and underlying
+ordinary shares consistently without counting both listings twice. Do not
+combine currencies without a dated FX conversion. Distinguish equity market
+cap from enterprise value and fully diluted equity value. Reconcile against
+a reputable market-data estimate when available and flag material discrepancies.
+
+Extend the market-cap series to quarterly period ends where dated share counts
+and closing prices are available, using the last trading close on or before the
+reporting date. Keep missing historical values unavailable.
+
 Common metrics:
 
 - Market cap
@@ -344,6 +412,7 @@ The page should render:
 
 - Header and research summary
 - Key metric cards
+- Current market capitalization, dated share price and actual outstanding share count
 - Finished investment report
 - Chart dashboard
 - Forecast and DCF
@@ -373,10 +442,16 @@ Recommended chart groups:
 - Annual financials
 - Margins and returns
 - Cash flow and capital allocation
+- Annual and quarterly outstanding shares, share-count changes and cumulative ownership dilution
 - Operating metrics
 - Company-specific economics
 - Valuation and forecast
 - Price-implied vs. base-case vs. hurdle growth, 5Y/10Y scenario returns and discount-rate sensitivity
+
+For technical industries, include at least one company-relevant, labeled
+architecture or process diagram, distinguishing schematic explanations from
+actual product photographs or data. Include operating segment comparisons using
+consistent periods and measures, and report coverage rather than inventing data.
 
 Charts should be scan-friendly and backed by typed data modules.
 
@@ -413,6 +488,7 @@ Checks:
 - Scenario weights are nonnegative and sum to 100% when used. Present values and terminal wealth are reconciled separately.
 - Match firm cash flows to WACC and equity cash flows to cost of equity. Exclude perpetual-growth cases with growth at or above the discount rate.
 - Confirm matching units, horizons, source dates and values across tables, charts and language versions.
+- Verify share-count dates and classes, split/ADS normalization, annual and quarterly dilution math, and current market-cap reconciliation; public float and weighted-average diluted shares must not be used as substitutes for outstanding shares.
 - Company IR endpoint
 - Build command status
 
@@ -476,6 +552,7 @@ Implementation is complete when:
 - Forecast and valuation are included.
 - Phase 6A is complete for both horizons, with data gaps and unsupported calculations explicitly marked.
 - Historical valuation is included.
+- Annual and quarterly share-count/dilution tables and charts, plus current market capitalization with source dates, are included; undisclosed values are explicitly marked.
 - Chart dashboard is included.
 - Source audit is included.
 - Publication QA is included.

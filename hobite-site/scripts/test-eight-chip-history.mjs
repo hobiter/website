@@ -43,7 +43,7 @@ for(const [ticker,rows] of Object.entries(chipHistory)){
     const path=`../.next/server/app/research/${slugs[ticker]}-complete-fundamental-analysis${suffix}.html`;
     const html=readFileSync(new URL(path,import.meta.url),"utf8");
     assert.ok(html.includes(`data-financial-trends="${ticker}"`),path);
-    assert.ok(html.includes(suffix?"逐年预测及模型假设":"Full annual forecast and assumptions"),path);
+    assert.ok(html.includes(suffix?"逐年预测：悲观、基准、乐观":"Full annual forecast: bear, base, bull"),path);
     assert.ok(html.includes('id="quarterly-history"')&&html.includes(q.at(-1).end),path);
   }
 }

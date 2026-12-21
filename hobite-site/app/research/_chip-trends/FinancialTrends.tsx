@@ -46,8 +46,8 @@ function ForecastLines({ sets, label, show }: { sets:Point[][]; label:string; sh
   </svg>;
 }
 
-export function FinancialTrends({ ticker, zh, input, anchor, source }: {
-  ticker:ChipTicker;zh:boolean;input:ForecastInput;anchor:Copy;source:string;
+export function FinancialTrends({ ticker, zh, input, anchor, source, historyOnly=false }: {
+  ticker:ChipTicker;zh:boolean;input:ForecastInput;anchor:Copy;source:string;historyOnly?:boolean;
 }) {
   const lang=zh?1:0;
   const t=(a:string,b:string)=>zh?b:a;
@@ -81,6 +81,7 @@ export function FinancialTrends({ ticker, zh, input, anchor, source }: {
     </details>
     <p className="text-sm">{t("Historical FCF is operating cash flow less the disclosed capital investment line (including intangibles where combined). It is not adjusted FCF or FCFF. EPS is split-adjusted where applicable. Growth is unavailable when either endpoint is missing or nonpositive.","历史自由现金流为经营现金流减披露的资本投资支出（若合并列报则包含无形资产），并非调整后 FCF 或 FCFF。EPS 在适用时按拆股调整。任一端点缺失或非正数时不计算增长率。")}</p>
     <QuarterlyHistory ticker={ticker} currency={last.currency} zh={zh} />
+    {!historyOnly&&<>
     <h3 className="pt-3 text-xl font-semibold">{t("Filing-based 5- and 10-year forecast","基于财报的五年与十年预测")}</h3>
     <p className="text-sm"><a className="underline" href={source}>{anchor[lang]}</a> · FY{input.fiscalYear} · {last.currency} {fmt(input.salesBillions)}B. {t("FCF margin starts at the latest annual observation and moves over five years to a base target of aggregate FCF divided by aggregate sales","自由现金流率从最近年报值出发，五年内逐步趋向基准目标（历史自由现金流总额／营收总额）")} (FY{fc.first}–{fc.last}: {percent(fc.margin)}). {t("Bear and bull targets shift by −6 and +6 percentage points. Net margins and share changes remain scenario assumptions.","悲观及乐观目标分别减、加 6 个百分点。净利率与股数变化仍为情景假设。")}</p>
     <div className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium">{labels.map((l,i)=><span key={l[0]}><span aria-hidden style={{color:colors[i]}}>{["– –","━━","···"][i]} </span>{l[lang]}</span>)}</div>
@@ -103,6 +104,6 @@ export function FinancialTrends({ ticker, zh, input, anchor, source }: {
         <thead><tr className={line}>{[t("Scenario","情景"),t("FY","财年"),...metrics.map(m=>`${names[m][lang]} (${unit(m)})`),t("Net margin","净利率"),t("FCF margin","自由现金流率"),t("Share CAGR","股数 CAGR")].map(v=><th key={v} scope="col" className={cell}>{v}</th>)}</tr></thead>
         <tbody>{forecasts.flatMap((f,i)=>f.rows.map((r,j)=><tr key={i+":"+r.year} className={line}><th scope="row" className={cell}>{labels[i][lang]}</th><td className={cell}>{r.year}{j===0?t(" (base)","（基期）"):""}</td>{metrics.map(m=><td key={m} className={cell}>{value(m,r[m])}</td>)}<td className={cell}>{percent(f.netMargin)}</td><td className={cell}>{percent(r.yearMargin)}</td><td className={cell}>{percent(f.shareGrowth)}</td></tr>))}</tbody>
       </table></div>
-    </details>
+    </details></>}
   </section>;
 }
