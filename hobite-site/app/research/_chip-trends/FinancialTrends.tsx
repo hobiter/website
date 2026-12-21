@@ -17,7 +17,7 @@ function HistoryBars({ points, label, show }: { points:Point[]; label:string; sh
   const lo=Math.min(0,...points.map(p=>p.value??0));
   const y=(v:number)=>28+(hi-v)*92/(hi-lo||1);
   const step=74, width=step*points.length+16;
-  return <svg className="w-full" style={{minWidth: Math.max(360, width - 40)}} viewBox={`0 0 ${width} 153`} role="img" aria-label={label}>
+  return <svg className="w-full"  viewBox={`0 0 ${width} 153`} role="img" aria-label={label}>
     <line x1="8" x2={width-8} y1={y(0)} y2={y(0)} stroke="currentColor" opacity=".22" />
     {points.map(({year,value},i)=>{
       const x=45+i*step;
@@ -36,7 +36,7 @@ function ForecastLines({ sets, label, show }: { sets:Point[][]; label:string; sh
   const first=sets[0][0].year-1;
   const x=(year:number)=>77+(year-first)*44;
   const y=(value:number)=>137-value/hi*105;
-  return <svg className="w-full min-w-[300px]" viewBox="0 0 532 170" role="img" aria-label={label}>
+  return <svg className="w-full" viewBox="0 0 532 170" role="img" aria-label={label}>
     {[0,.5,1].map(n=><g key={n}><line x1="77" x2="517" y1={y(hi*n)} y2={y(hi*n)} stroke="currentColor" opacity=".18"/><text x="3" y={y(hi*n)+4} fill="currentColor" fontSize="12">{show(hi*n)}</text></g>)}
     {[1,5,10].map(n=><g key={n}><line x1={x(first+n)} x2={x(first+n)} y1="24" y2="137" stroke="currentColor" opacity=".12" /><text x={x(first+n)} y="158" textAnchor={n===10?"end":"middle"} fill="currentColor" fontSize="12">{first+n}</text></g>)}
     {sets.map((points,k)=><g key={k}>

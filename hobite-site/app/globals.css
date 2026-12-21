@@ -156,3 +156,15 @@ body:has(.research-desk) .site-footer a { color: var(--desk-muted); }
 @media (max-width: 370px) {
   body:has(.research-desk) .site-monogram { display: none; }
 }
+
+/* Research figures and compact legacy tables stay inside the reading column. */
+.chip-research-layout figure { min-width: 0; }
+.chip-research-layout figure svg { max-width: 100%; min-width: 0; }
+.chip-research-layout table { width: 100%; table-layout: fixed; }
+.chip-research-layout table th,
+.chip-research-layout table td { white-space: normal; overflow-wrap: anywhere; padding-inline: 4px; }
+@media (max-width: 640px) {
+  .chip-research-layout table { font-size: 11px; line-height: 1.35; }
+  .chip-research-layout table th,
+  .chip-research-layout table td { padding-inline: 3px; }
+}

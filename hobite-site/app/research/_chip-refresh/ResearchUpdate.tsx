@@ -29,7 +29,7 @@ export function ResearchUpdate({
     [t("U.S. reference close","美国市场参考收盘价"),usd(r.close),priceDate],
   ];
   return <div lang={zh ? "zh-CN" : "en"}>
-    <section aria-labelledby="chip-update-title" className="mx-auto max-w-6xl space-y-8 px-4 py-10 sm:px-8">
+    <section aria-labelledby="chip-update-title" className="chip-research-layout mx-auto max-w-6xl space-y-8 px-4 py-10 sm:px-8">
       <header className="space-y-4">
         <nav className="flex flex-wrap gap-5 text-sm" aria-label={t("Research navigation","研究导航")}>
           <a href="/research" className={underline}>{t("Research library","研究目录")}</a>
@@ -49,8 +49,19 @@ export function ResearchUpdate({
         <dl className="grid gap-x-6 sm:grid-cols-2">
           {r.facts.map(([label,value])=><div key={label[0]} className="flex flex-wrap justify-between gap-2 border-b border-zinc-300 py-2 dark:border-zinc-700"><dt>{label[lang]}</dt><dd className="font-semibold tabular-nums">{value}</dd></div>)}
         </dl>
-        <p className="mt-4"><strong>{t("Management outlook: ","管理层指引：")}</strong>{r.guidance[lang]}</p>
       </section>
+      <DeepHistory ticker={ticker} zh={zh} part="quarterly"/>
+      <QuarterlyGrowth ticker={ticker} zh={zh}/>
+      <DeepHistory ticker={ticker} zh={zh} part="annual"/>
+      <section className="space-y-4">
+        <FinancialTrends ticker={ticker} zh={zh} source={r.sources[0][1]} historyOnly
+          anchor={ticker==='AVGO'?["FY2026 annual report: actual revenue","2026 财年年报：实际营收"]:["Quarterly report: nine-month actuals plus Q4 guidance midpoint","季度财报：前九个月实际值加第四季指引中点"]}
+          input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}} />
+      </section>
+      <section id="management-guidance" className="space-y-2"><h2 className="text-2xl font-semibold">{t("Management guidance","管理层指引")}</h2>
+        <p className="mt-4"><strong>{t("Management outlook: ","管理层指引：")}</strong>{r.guidance[lang]} <a href={r.sources[0][1]} className={underline}>{r.release}</a></p>
+      </section>
+      <BalanceValuation ticker={ticker} zh={zh} price={r.close} fx={r.ads?r.ads.ratio/r.ads.twdPerUsd:1} input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}} historyOnly/>
       <section className="max-w-4xl space-y-2">
         <h2 className="text-xl font-semibold">{t("What drives the next estimate","下一次业绩预判的关键")}</h2><p>{r.drivers[lang]}</p>
         <h3 className="pt-2 font-semibold">{t("What could break the case","可能使假设失效的因素")}</h3><p>{r.risk[lang]}</p>
@@ -58,14 +69,8 @@ export function ResearchUpdate({
       {ticker === "TSM" && <TsmcStory zh={zh} close={r.close} />}
       <DeepIndustry ticker={ticker} zh={zh}/>
       <TechnologyDiagram ticker={ticker} zh={zh}/>
-      <section className="space-y-4">
-        <FinancialTrends ticker={ticker} zh={zh} source={r.sources[0][1]} historyOnly
-          anchor={ticker==='AVGO'?["FY2026 annual report: actual revenue","2026 财年年报：实际营收"]:["Quarterly report: nine-month actuals plus Q4 guidance midpoint","季度财报：前九个月实际值加第四季指引中点"]}
-          input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}} />
-      </section>
-      <DeepHistory ticker={ticker} zh={zh}/>
-      <QuarterlyGrowth ticker={ticker} zh={zh}/>
-      <BalanceValuation ticker={ticker} zh={zh} price={r.close} fx={r.ads?r.ads.ratio/r.ads.twdPerUsd:1} input={{fiscalYear:r.fiscal,salesBillions:revenueAnchor(r),sharesBillions:r.shares,scenarios:r.cases}} historyOnly/>
+      <DeepHistory ticker={ticker} zh={zh} part="ownership"/>
+      <DeepHistory ticker={ticker} zh={zh} part="valuation"/>
       <DeepValuation ticker={ticker} zh={zh}/>
       <ForecastCashBridge ticker={ticker} zh={zh}/>
       {ticker==='TSM'&&<p className="text-sm">{t('TSMC exception: no separate stock-compensation adjustment is modeled; the cash-flow bridge uses conventional CFO less cash capital expenditure. The stock compensation column remains unavailable.','台积电例外：模型未单独调整股权激励，现金流调节使用常规经营现金流减现金资本支出。股权激励栏保留空值。')}</p>}
