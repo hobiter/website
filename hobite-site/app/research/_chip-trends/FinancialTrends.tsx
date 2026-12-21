@@ -1,5 +1,6 @@
 import { buildForecast, cagr, chipHistory, historicalFcfMargin, metrics, type ChipTicker, type ForecastInput, type Metric } from "./model";
 import { QuarterlyHistory } from "./QuarterlyHistory";
+import { axisTicks } from "./axisTicks";
 
 type Copy = readonly [string,string];
 const fmt = (v: number, digits = 2) => v.toLocaleString("en-US",{minimumFractionDigits:digits,maximumFractionDigits:digits});
@@ -25,7 +26,7 @@ function HistoryBars({ points, label, show }: { points:Point[]; label:string; sh
       return <g key={year} fontSize="11" textAnchor="middle">
         {value!==null && <rect x={x-15} y={barY} width="30" height={Math.max(1,Math.abs(y(value)-y(0)))} fill={value>=0?colors[1]:colors[0]}><title>{year}: {show(value)}</title></rect>}
         <text x={x} y={value!==null&&value<0 ? y(0)-5 : barY-5} fill="currentColor">{value===null?"—":show(value)}</text>
-        <text x={x} y="143" fill="currentColor">{year}</text>
+        {axisTicks(points.length,6).includes(i)&&<text x={x} y="143" fill="currentColor" fontSize="10" data-axis-label="true">{year}</text>}
       </g>;
     })}
   </svg>;

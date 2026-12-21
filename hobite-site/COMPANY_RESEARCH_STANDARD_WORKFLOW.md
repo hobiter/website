@@ -421,10 +421,13 @@ Keep the header snapshot brief. Present the complete report in this order:
 7. Future projections, DCF, return scenarios, sensitivities and source audit.
 
 Preserve the full data and analysis in both languages. Avoid horizontal scrolling
-on mobile and desktop: split wide tables into logical metric groups with repeated
-period identifiers, wrap headings, and use compact but readable text. Stack
-lengthy charts vertically, especially quarterly revenue, FCF and EPS; use scalable
-plots with sparse axis labels and keep exact values available in tables. Verify
+on mobile and desktop: prefer one complete table per dataset, compact readable
+type, wrapped headings and responsive per-period metric rows on narrow screens.
+Provide expandable/collapsible controls for long tables; avoid repeated 1/3,
+2/3, 3/3 tables unless a single table cannot reasonably fit. Stack lengthy
+charts vertically, especially quarterly revenue, FCF and EPS; use scalable
+plots with evenly spaced sparse axis labels (including endpoints), omit excess
+ticks rather than overlapping labels, and keep exact values available in tables. Verify
 at 390px and 1440px widths that primary tables and figures fit their containers.
 Do not drop columns, periods or technical content to make the layout fit.
 

@@ -168,3 +168,17 @@ body:has(.research-desk) .site-footer a { color: var(--desk-muted); }
   .chip-research-layout table th,
   .chip-research-layout table td { padding-inline: 3px; }
 }
+
+/* One row per reporting period on mobile; do not repeat entire date series. */
+@media (max-width: 1023px) {
+  .chip-research-layout .research-data-table-wide,
+  .chip-research-layout .research-data-table-wide tbody { display: block; }
+  .chip-research-layout .research-data-table-wide thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .chip-research-layout .research-data-table-wide tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; padding: 8px 10px; }
+  .chip-research-layout .research-data-table-wide tbody th { grid-column: 1 / -1; font-size: 12px; padding-bottom: 8px; }
+  .chip-research-layout .research-data-table-wide tbody td { display: flex; flex-direction: column; gap: 2px; text-align: left; font-size: 11px; min-width: 0; }
+  .chip-research-layout .research-data-table-wide tbody td::before { content: attr(data-label); font-size: 10px; color: inherit; opacity: .7; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .chip-research-layout .research-data-table-wide tbody tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
