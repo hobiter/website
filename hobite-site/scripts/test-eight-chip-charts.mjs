@@ -16,7 +16,7 @@ try {
     await setTimeout(250);
   }
   browser = await chromium.launch({executablePath:process.env.CHIP_CHROME,headless:true});
-  for(const width of [390,1440]){
+  for(const width of [390,768,1440]){
     const page=await browser.newPage({viewport:{width,height:900}});
     for(const slug of ["nvidia","tsmc","amd","broadcom","asml","applied-materials","lam-research","arm"])for(const lang of ["","/zh"]){
       await page.goto(url+"/research/"+slug+"-complete-fundamental-analysis"+lang);
@@ -36,6 +36,13 @@ try {
       assert.equal(await page.locator('#share-history svg').count(),4);
       assert.ok(await page.locator('#deep-valuation table').count()>=6);
       assert.ok(await page.locator('#deep-valuation tbody tr').count()>=48);
+      assert.equal(await page.locator('#share-history table').count(),2);
+      assert.equal(await balance.locator('table').count(),2);
+      const collapsed=page.locator('.chip-research-layout .research-table-details:not([open])');
+      assert.ok(await collapsed.count()>0);
+      await page.locator('.chip-research-layout .research-table-details').evaluateAll(nodes=>nodes.forEach(n=>n.open=true));
+      const overlappingTicks=await page.locator('.chip-research-layout svg').evaluateAll(svgs=>svgs.flatMap(svg=>{const labels=[...svg.querySelectorAll('[data-axis-label]')].map(el=>el.getBoundingClientRect()).sort((a,b)=>a.left-b.left);return labels.some((r,i)=>i>0&&r.left<labels[i-1].right-1)?[svg.getAttribute('aria-label')]:[];}));
+      assert.deepEqual(overlappingTicks,[],`${slug} horizontal axis labels overlap`);
       const order=await page.evaluate(()=>['quarterly-financials','income-history','management-guidance','balance-valuation','technology','share-history','deep-valuation'].map(id=>document.getElementById(id).getBoundingClientRect().top));
       assert.ok(order.every((v,i)=>i===0||v>order[i-1]),`${slug} report order`);
       const internalOverflow=await page.locator('.chip-research-layout').evaluate(el=>[...el.querySelectorAll('table,figure, [role=region]')].filter(n=>n.getClientRects().length&&n.scrollWidth>n.clientWidth+2).map(n=>[n.tagName,n.getAttribute('aria-label'),n.scrollWidth-n.clientWidth]));
