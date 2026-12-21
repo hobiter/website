@@ -427,7 +427,11 @@ Provide expandable/collapsible controls for long tables; avoid repeated 1/3,
 2/3, 3/3 tables unless a single table cannot reasonably fit. Stack lengthy
 charts vertically, especially quarterly revenue, FCF and EPS; use scalable
 plots with evenly spaced sparse axis labels (including endpoints), omit excess
-ticks rather than overlapping labels, and keep exact values available in tables. Verify
+ticks rather than overlapping labels, and keep exact values available in tables.
+Use vertical columns (histogram-style bar charts) for a single Y-value series
+across dates or categories. Keep a visible zero baseline, show negative bars
+below zero and do not turn missing values into zero. Use line charts for
+multiple series or scenario comparisons where trajectories are the focus. Verify
 at 390px and 1440px widths that primary tables and figures fit their containers.
 Do not drop columns, periods or technical content to make the layout fit.
 
