@@ -47,7 +47,7 @@ export async function Hub({ route, lang }: { route: Route; lang: Lang }) {
       <tbody>{rows.map(([p, rev, e, cash, capex]) => <tr className="border-b border-zinc-200 dark:border-zinc-700" key={p}><th scope="row" className="p-3 text-left">{p}</th>{[rev,e,...(hasCash ? [cash,capex,cash !== undefined && capex !== undefined ? cash-capex : undefined] : [])].map((v,k)=><td key={k} className={cell}>{v === undefined ? "—" : num(v)}</td>)}</tr>)}</tbody>
     </table></div>;
   }
-  return <main className="mx-auto w-full min-w-0 max-w-6xl space-y-9 px-4 py-10 sm:px-8" lang={lang}>
+  return <main className="chip-research-layout mx-auto w-full min-w-0 max-w-6xl space-y-9 px-4 py-10 sm:px-8" lang={lang}>
     <header className="space-y-4">
       <nav aria-label={t("Research and language","研究与语言")} className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         <a className={link} href="/research">{t("Research library","研究目录")}</a>
@@ -66,18 +66,23 @@ export async function Hub({ route, lang }: { route: Route; lang: Lang }) {
     <section aria-labelledby="results" className="space-y-3">
       <h2 id="results" className={heading}>{t("Latest results and segment signals","最新业绩和经营信号")} · {period}</h2>
       <dl className="grid gap-2 sm:grid-cols-2">{r.metrics.map(([label,value])=><div key={label[0]} className="flex justify-between gap-3 border-b py-2"><dt>{label[i]}</dt><dd className="whitespace-nowrap font-medium tabular-nums">{value}</dd></div>)}</dl>
-      <p><strong>{t("Management outlook:","管理层指引：")}</strong> {r.guidance[i]} <a className={link} href={r.latestSource}>{r.release}</a></p>
     </section>
-    {r.sections.map(([label,body])=><section key={label[0]}><h2 className={heading}>{label[i]}</h2><p className="max-w-4xl leading-relaxed">{body[i]}</p></section>)}
-    <DeepIndustry ticker={r.ticker} zh={Boolean(i)}/>
-    <TechnologyDiagram ticker={r.ticker} zh={Boolean(i)}/>
+    <DeepHistory ticker={r.ticker} zh={Boolean(i)} part="quarterly"/>
+    <QuarterlyGrowth ticker={r.ticker} zh={Boolean(i)}/>
+    <DeepHistory ticker={r.ticker} zh={Boolean(i)} part="annual"/>
     <FinancialTrends ticker={r.ticker} zh={Boolean(i)} historyOnly
       input={{fiscalYear:r.modelStart,salesBillions:r.modelRevenue,sharesBillions:r.shares,scenarios:r.scenarios}}
       source={r.ticker==="ASML"||r.ticker==="AMAT"?r.latestSource:r.annualSource}
       anchor={r.ticker==="ASML"?["Quarterly release: FY2026 guidance midpoint","季度财报：2026 财年指引中点"]:["Latest completed fiscal-year results","最近完整财年报告"]} />
-    <DeepHistory ticker={r.ticker} zh={Boolean(i)}/>
-    <QuarterlyGrowth ticker={r.ticker} zh={Boolean(i)}/>
+    <section id="management-guidance" className="space-y-2"><h2 className="text-2xl font-semibold">{t("Management guidance","管理层指引")}</h2>
+      <p><strong>{t("Management outlook:","管理层指引：")}</strong> {r.guidance[i]} <a className={link} href={r.latestSource}>{r.release}</a></p>
+    </section>
     <BalanceValuation ticker={r.ticker} zh={Boolean(i)} price={r.price} input={{fiscalYear:r.modelStart,salesBillions:r.modelRevenue,sharesBillions:r.shares,scenarios:r.scenarios}} historyOnly/>
+    {r.sections.map(([label,body])=><section key={label[0]}><h2 className={heading}>{label[i]}</h2><p className="max-w-4xl leading-relaxed">{body[i]}</p></section>)}
+    <DeepIndustry ticker={r.ticker} zh={Boolean(i)}/>
+    <TechnologyDiagram ticker={r.ticker} zh={Boolean(i)}/>
+    <DeepHistory ticker={r.ticker} zh={Boolean(i)} part="ownership"/>
+    <DeepHistory ticker={r.ticker} zh={Boolean(i)} part="valuation"/>
     <DeepValuation ticker={r.ticker} zh={Boolean(i)}/>
     <ForecastCashBridge ticker={r.ticker} zh={Boolean(i)}/>
     <FilingInventory ticker={r.ticker} zh={Boolean(i)}/>

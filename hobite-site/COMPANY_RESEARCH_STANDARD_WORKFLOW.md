@@ -408,6 +408,26 @@ Output:
 
 ## Phase 9: Page Implementation
 
+### Reading order and responsive layout (required)
+
+Keep the header snapshot brief. Present the complete report in this order:
+
+1. Latest quarterly financial report, quarterly financial history and growth charts.
+2. Annual financial report, annual history and capital allocation.
+3. Management guidance, with source and release date; separate it from forecasts.
+4. Quarterly balance sheet, then annual balance sheet.
+5. Business, technology, competition, operating indicators and risk analysis.
+6. Share ownership, dilution, buybacks and historical market valuation.
+7. Future projections, DCF, return scenarios, sensitivities and source audit.
+
+Preserve the full data and analysis in both languages. Avoid horizontal scrolling
+on mobile and desktop: split wide tables into logical metric groups with repeated
+period identifiers, wrap headings, and use compact but readable text. Stack
+lengthy charts vertically, especially quarterly revenue, FCF and EPS; use scalable
+plots with sparse axis labels and keep exact values available in tables. Verify
+at 390px and 1440px widths that primary tables and figures fit their containers.
+Do not drop columns, periods or technical content to make the layout fit.
+
 The page should render:
 
 - Header and research summary

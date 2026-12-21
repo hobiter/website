@@ -1,5 +1,6 @@
 import {chipBalance,cashBasis,valueChip,reverseChip} from './valuation';
 import type {ChipTicker,ForecastInput} from './model';
+import {ResearchTable} from './ResearchTable';
 
 const num=(v:number|null)=>v==null?'—':v.toLocaleString('en-US',{maximumFractionDigits:2});
 const pct=(v:number|null)=>v==null?'—':`${(v*100).toFixed(1)}%`;
@@ -8,15 +9,16 @@ export function BalanceValuation({ticker,zh,input,price,fx=1,historyOnly=false}:
  const t=(en:string,cn:string)=>zh?cn:en;
  const b=chipBalance[ticker], latest=b.quarterly.at(-1)!,basis=cashBasis(ticker);
  const fields=[['assets',t('Assets','总资产')],['equity',t('Book equity','账面权益')],['cash',t('Cash & equivalents','现金及等价物')],['investments',t('Current investments','流动投资')],['longInvestments',t('Long investments','长期投资')],['liquid',t('Cash + current investments','现金＋流动投资')],['cashAndInvestments',t('Cash + disclosed investments','现金＋已披露投资')],['debt',t('Total debt','总债务')],['netDebt',t('Net debt (current liquidity)','净债务（流动资金口径）')],['leases',t('Operating leases','经营租赁')]] as const;
- const table=(rows:typeof b.annual,caption:string)=><div className="overflow-x-auto" tabIndex={0} role="region" aria-label={caption}><table className="w-full text-sm tabular-nums"><caption className="mb-2 text-left font-semibold">{caption} ({b.currency} B)</caption><thead><tr className="border-b"><th className="text-left p-2">{t('Period','期间')}</th>{fields.map(([k,label])=><th key={k} className={cell}>{label}</th>)}<th className={cell}>{t('Filing','财报')}</th></tr></thead><tbody>{rows.map(r=><tr key={r.end} className="border-b border-zinc-200 dark:border-zinc-700"><th className="whitespace-nowrap text-left p-2">FY{r.fy}{r.q?` Q${r.q}`:''} · {r.end}</th>{fields.map(([k])=><td key={k} className={cell}>{num(r[k])}</td>)}<td className={cell}>{r.evidence.assets&&<a className="underline" href={r.evidence.assets.source}>SEC / IR</a>}</td></tr>)}</tbody></table></div>;
+ const table=(rows:typeof b.annual,caption:string)=><ResearchTable title={caption+' ('+b.currency+' B)'} heads={[t('Period','期间'),...fields.map(([,label])=>label),t('Filing','财报')]} rows={rows.map(r=>[<>FY{r.fy}{r.q?` Q${r.q}`:''}<br/>{r.end}</>,...fields.map(([k])=>num(r[k])),r.evidence.assets&&<a className="underline" href={r.evidence.assets.source}>SEC / IR</a>])}/>;
  const max=Math.max(...b.annual.map(r=>r.assets??0),1);
  const vals=[['assets','#64748b'],['equity','#16a34a'],['liquid','#2563eb'],['debt','#dc2626']] as const;
  return <section id="balance-valuation" className="space-y-6">
   <h2 className="text-2xl font-semibold">{t('Balance sheet and capital structure','资产负债表与资本结构')}</h2>
   <p className="text-sm">{latest.end} · {b.currency} {t('billions. Book equity is total reported equity (parent where separately available). Liquidity includes cash and disclosed current investments; long-term investments are shown separately. Net debt excludes operating leases; finance leases may be embedded in reported debt. Missing items are not zero.','十亿。账面权益采用披露的股东权益（单列母公司权益时优先采用）。流动资金为现金及已披露流动投资；长期投资单列。净债务不含经营租赁，报告债务可能含融资租赁。缺失值不等于零。')}</p>
   <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">{fields.filter(([k])=>['assets','equity','liquid','debt'].includes(k)).map(([k,label])=><div key={k} className="border rounded-md p-3"><dt className="text-sm">{label}</dt><dd className="text-xl font-semibold tabular-nums">{num(latest[k])}</dd></div>)}</dl>
+  <section id="quarterly-balance-sheet">{table(b.quarterly,t('Quarterly balance sheet','季度资产负债数据'))}</section>
   <figure className="space-y-2"><figcaption className="font-medium">{t('Annual capital structure','年度资本结构')}</figcaption><div className="flex flex-wrap gap-4 text-xs">{vals.map(([k,color])=><span key={k}><span className="inline-block w-3 h-3 mr-1" style={{background:color}}/>{fields.find(f=>f[0]===k)?.[1]}</span>)}</div><svg viewBox="0 0 800 250" role="img" aria-label={t('Balance sheet annual chart','年度资产负债图')} className="w-full max-h-72">{b.annual.map((r,i)=><g key={r.end}>{vals.map(([k,color],j)=>r[k]!=null&&<rect key={k} x={i* (760/b.annual.length)+20+j*15} y={210-Math.max(0,r[k]!)/max*190} width={12} height={Math.max(0,r[k]!)/max*190} fill={color}><title>{r.fy} {k}: {num(r[k])}</title></rect>)}<text x={i*(760/b.annual.length)+22} y="232" fontSize="12" fill="currentColor">{r.fy}</text></g>)}</svg></figure>
-  {table(b.annual,t('Annual balance sheet','年度资产负债数据'))}{table(b.quarterly,t('Quarterly balance sheet','季度资产负债数据'))}
+  <section id="annual-balance-sheet">{table(b.annual,t('Annual balance sheet','年度资产负债数据'))}</section>
   <p className="text-sm"><a className="underline" href={`/research/chip-data/${ticker}?format=csv`}>CSV</a> · <a className="underline" href={`/research/chip-data/${ticker}`}>JSON</a> · <a className="underline" href={`https://finance.yahoo.com/quote/${ticker==='ASML'?'ASML.AS':ticker}/history/`}>{t('Market close history','股价历史')}</a></p>
   {!historyOnly&&<>
   <h2 className="text-2xl font-semibold">{t('Cash-flow valuation and market expectations','现金流估值与市场隐含预期')}</h2>

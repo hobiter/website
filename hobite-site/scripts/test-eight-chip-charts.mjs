@@ -30,12 +30,16 @@ try {
       assert.ok(await quarterly.locator("tbody a").first().isVisible());
       const balance=page.locator('#balance-valuation');
       assert.equal(await balance.locator('svg:visible').count(),1);
-      assert.equal(await balance.locator('table').count(),2);
+      assert.ok(await balance.locator('table').count()>=2);
       for(const anchor of ['current-valuation','technology','share-history','income-history','historical-valuation','deep-valuation','deep-audit','filing-inventory'])assert.ok(await page.locator(`#${anchor}`).isVisible(),`${slug} ${anchor}`);
-      assert.equal(await page.locator('#share-history table').count(),2);
+      assert.ok(await page.locator('#share-history table').count()>=2);
       assert.equal(await page.locator('#share-history svg').count(),4);
       assert.ok(await page.locator('#deep-valuation table').count()>=6);
       assert.ok(await page.locator('#deep-valuation tbody tr').count()>=48);
+      const order=await page.evaluate(()=>['quarterly-financials','income-history','management-guidance','balance-valuation','technology','share-history','deep-valuation'].map(id=>document.getElementById(id).getBoundingClientRect().top));
+      assert.ok(order.every((v,i)=>i===0||v>order[i-1]),`${slug} report order`);
+      const internalOverflow=await page.locator('.chip-research-layout').evaluate(el=>[...el.querySelectorAll('table,figure, [role=region]')].filter(n=>n.getClientRects().length&&n.scrollWidth>n.clientWidth+2).map(n=>[n.tagName,n.getAttribute('aria-label'),n.scrollWidth-n.clientWidth]));
+      assert.deepEqual(internalOverflow,[],`${slug} horizontal overflow`);
       const download=await balance.getByText('CSV',{exact:true}).getAttribute('href');
       const response=await page.request.get(url+download);
       assert.ok(response.ok());
