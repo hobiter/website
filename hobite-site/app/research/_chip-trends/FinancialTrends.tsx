@@ -62,7 +62,7 @@ export function FinancialTrends({ ticker, zh, input, anchor, source, historyOnly
   return <section className="space-y-5" aria-labelledby="financial-trends" data-financial-trends={ticker}>
     <div>
       <h2 id="financial-trends" className="text-2xl font-semibold">{t("Financial history and outlook","财务历史与预测")}</h2>
-      <p className="mt-2 text-sm">{t("Reported fiscal years","已报告财年")} {first.year}–{last.year} · {rows.length} {t("periods","个期间")}. {ticker==="ARM"?t("The comparable U.S. GAAP filing series starts in FY2022; earlier periods are not estimated.","可比美国 GAAP 申报数据从 2022 财年开始；本文未估算更早期间。"):t("Actuals and modeled results are shown separately.","实际值与模型预测分开列示。")}</p>
+      <p className="mt-2 text-sm">{t("Reported fiscal years","已报告财年")} {first.year}–{last.year} · {rows.length} {t("periods","个期间")}. {ticker==="ARM"?t("The comparable U.S. GAAP filing series starts in FY2022. The series covers reported years.","可比美国 GAAP 申报数据从 2022 财年开始，覆盖已有披露的年度。"):t("Actuals and modeled results are shown separately.","实际值与模型预测分开列示。")}</p>
     </div>
     {metrics.map(m=><figure key={m} className={outer+" p-3 sm:p-4"}>
       <figcaption className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-semibold">{names[m][lang]} <small className="font-normal">· {unit(m)}</small></span><span className="text-sm font-medium">{first.year}–{last.year} CAGR: {percent(cagr(first[m],last[m],last.year-first.year))}</span></figcaption>
@@ -80,7 +80,7 @@ export function FinancialTrends({ ticker, zh, input, anchor, source, historyOnly
         </table>
       </div>
     </details>
-    <p className="text-sm">{t("Historical FCF is operating cash flow less the disclosed capital investment line (including intangibles where combined). It is not adjusted FCF or FCFF. EPS is split-adjusted where applicable. Growth is unavailable when either endpoint is missing or nonpositive.","历史自由现金流为经营现金流减披露的资本投资支出（若合并列报则包含无形资产），并非调整后 FCF 或 FCFF。EPS 在适用时按拆股调整。任一端点缺失或非正数时不计算增长率。")}</p>
+    <p className="text-sm">{t("Historical FCF equals operating cash flow less reported capital investment, including intangible assets when combined. Adjusted FCF and FCFF have separate definitions. EPS reflects stock splits. Growth rates require positive figures at both ends of the period.","历史自由现金流等于经营现金流减去披露的资本投资，合并列报时包含无形资产。调整后 FCF 和企业自由现金流（FCFF）另有口径。每股收益按拆股调整，增速仅在期初和期末均为正数时计算。")}</p>
     <QuarterlyHistory ticker={ticker} currency={last.currency} zh={zh} />
     {!historyOnly&&<>
     <h3 className="pt-3 text-xl font-semibold">{t("Filing-based 5- and 10-year forecast","基于财报的五年与十年预测")}</h3>
@@ -108,3 +108,4 @@ export function FinancialTrends({ ticker, zh, input, anchor, source, historyOnly
     </details></>}
   </section>;
 }
+
