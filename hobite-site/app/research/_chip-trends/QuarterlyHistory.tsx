@@ -42,6 +42,7 @@ export function QuarterlyHistory({ticker, currency, zh}:{ticker:ChipTicker;curre
         </table>
       </div>
     </details>
-    <p className="text-sm">{t("* At least one flow is calculated from consecutive cumulative filing totals. FCF equals operating cash flow less disclosed capital investment. A dash means the point could not be supported by a comparable source; EPS is not derived by subtracting cumulative EPS.","* 至少一项流量由相邻累计申报数值相减得到。自由现金流为经营现金流减披露的资本投资。破折号表示没有可比数据来源；不以累计每股收益相减推算季度值。")}</p>
+    <p className="text-sm">{t("* At least one flow is calculated from consecutive cumulative filing totals. FCF equals operating cash flow less disclosed capital investment. Dashes mark gaps in the comparable data. Quarterly EPS comes directly from reported figures.","* 至少一项流量由相邻累计申报数值相减得到。自由现金流为经营现金流减披露的资本投资。破折号表示可比数据缺失。季度每股收益直接取自财报。")}</p>
   </section>;
 }
+
