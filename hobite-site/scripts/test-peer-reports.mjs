@@ -18,18 +18,20 @@ try {
   browser = await chromium.launch({executablePath:process.env.CHIP_CHROME,headless:true});
   for(const width of [390,768,1440]){
     const page=await browser.newPage({viewport:{width,height:900}});
-    for(const [t,slug] of Object.entries({HOOD:'robinhood',VRT:'vertiv',SNDK:'sandisk',MRVL:'marvell',MU:'micron'})){
+    for(const [t,slug] of Object.entries({CRDO:'credo',RDDT:'rddt',HOOD:'robinhood',VRT:'vertiv',SNDK:'sandisk',MRVL:'marvell',MU:'micron'})){
       const d=require('../app/research/_peers/data.json')[t]
+      if(t==='RDDT')assert.equal(d.shares,193.093731)
+      if(t==='CRDO')assert.equal(d.quarters.at(-1).liquid,872.576)
       for(const annual of d.years){
         const qs=d.quarters.filter(r=>r.fy===annual.fy)
         if(qs.length===4) for(const key of ['rev','net','fcf'])
           assert(Math.abs(qs.reduce((s,r)=>s+r[key],0)-annual[key])<0.1,t+annual.label+key)
       }
       for(const lang of ["","/zh"]){
-        const path="/research/"+slug+"-complete-fundamental-analysis"
-        assert.equal((await page.goto(url+path+lang)).status(),200)
+        const path=suffix=>t==='RDDT'?suffix+'/research/rddt-deep-fundamental-analysis':"/research/"+slug+"-complete-fundamental-analysis"+suffix
+        assert.equal((await page.goto(url+path(lang))).status(),200)
         const root=page.locator('article.chip-research-layout')
-        assert.equal(await root.locator('nav a').last().getAttribute('href'),path+(lang?'':'/zh'))
+        assert.equal(await root.locator('nav a').last().getAttribute('href'),path(lang?'':'/zh'))
         assert.equal(await root.locator('[data-chart-type=bar]').count(),10)
         assert.equal(await root.locator('[data-chart-type=line]').count(),1)
         await root.locator('details').evaluateAll(ds=>ds.forEach(d=>d.open=true))

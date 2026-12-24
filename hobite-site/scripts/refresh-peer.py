@@ -7,6 +7,7 @@ def load(key,url):
         subprocess.run(['curl.exe','-fsSL','--retry','2','-A','Hobite Research research@hobite.capital' if 'sec.gov' in url else 'Mozilla/5.0',url,'-o',str(file)],check=True)
     return json.loads(file.read_bytes())
 ids={'HOOD':1783879,'MU':723125,'SNDK':2023554,'VRT':1674101,'MRVL':1835632,'NVDA':1045810}
+ids.update(CRDO=1807794,RDDT=1713445)
 for t,c in ids.items():
     f=load(t,f'https://data.sec.gov/api/xbrl/companyfacts/CIK{c:010}.json')['facts']['us-gaap']
     p=load(t+'price',f'https://query1.finance.yahoo.com/v8/finance/chart/{t}?interval=1d&range=10y')['chart']['result'][0]
@@ -33,7 +34,8 @@ for t,c in ids.items():
     years=[]
     quarters=[]
     from peer_cover import cover
-    hood=cover(c,load) if t=='HOOD' else {}
+    covers=cover(c,load) if t in ('HOOD','RDDT') else {}
+    if t=='RDDT': flows['cost']='CostOfGoodsAndServicesSold'
     dei=load(t,'')['facts']['dei'].get('EntityCommonStockSharesOutstanding',{}).get('units',{}).get('shares',[])
     prior={}
     for end,x in sorted(ends.items()):
@@ -41,13 +43,15 @@ for t,c in ids.items():
         n={'Q1':1,'Q2':2,'Q3':3,'FY':4}[x['fp']]
         split=8 if t=='SNDK' else 1
         shares=get('CommonStockSharesOutstanding')
-        if t=='HOOD': shares=hood.get(end)
+        if covers: shares=covers.get(end)
         if t=='MRVL': shares=next((z['val']/1e6 for z in dei if z['accn']==x['accn']),shares)
         cash=get('CashAndCashEquivalentsAtCarryingValue')
         debt=get('DebtAndCapitalLeaseObligations LongTermDebt')
         if debt is None and get('LongTermDebtNoncurrent')!=None: debt=get('LongTermDebtNoncurrent')+(get('LongTermDebtCurrent DebtCurrent') or 0)
         inv=sum(get(k) or 0 for k in ['AvailableForSaleSecuritiesDebtSecuritiesCurrent','AvailableForSaleSecuritiesDebtSecuritiesNoncurrent','DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent','DebtSecuritiesCurrent']+(['EquitySecuritiesFVNINoncurrent'] if t=='SNDK' else []))
         row=dict(end=end,fy=x['fy'],source=f"https://www.sec.gov/Archives/edgar/data/{c}/{x['accn'].replace('-','')}/{x['accn']}-index.html",assets=get('Assets'),book=get('StockholdersEquity StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest'),debt=debt,cash=cash,liquid=cash+inv if cash!=None else None,shares=shares*split if shares else None,price=next((round(prices[d],3) for d in sorted(prices,reverse=True) if d<=end),None))
+        if t=='CRDO':
+            row['liquid']=cash+(get('ShortTermInvestments') or 0)
         ytd={k:get(tag,n*91) for k,tag in flows.items()}
         q={}
         for k,tag in flows.items():
@@ -64,12 +68,15 @@ for t,c in ids.items():
                 if r[k] and k!='shares': r[k]*=split
             if r['eps']!=None: r['eps']/=split
             elif r['dil'] and r['net']!=None: r['eps']=round(r['net']/r['dil'],4)
+            if t=='RDDT': r['gross']=diff(r['rev'],r.pop('cost'))
             r['fcf']=diff(r['cfo'],r['cap'])
             dest.append(r)
-    s=load(t,'')['facts']['dei'].get('EntityCommonStockSharesOutstanding',{'units':{'shares':[dict(end='2026-09-30',val=901000000)]}})['units']['shares'][-1]
-    if t=='HOOD':
-        output={}
-        s=dict(end='2026-10-21',val=hood['2026-09-30']*1e6)
+    if t=='HOOD': output={}
+    if covers:
+        s=dict(end='2026-10-21' if t=='HOOD' else '2026-10-28',val=covers['2026-09-30']*1e6)
+    else:
+        s=dei[-1]
+    assert s['val']>0
     if t=='NVDA':
         years=[]
         quarters=quarters[-4:]

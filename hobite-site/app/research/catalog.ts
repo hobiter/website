@@ -1,6 +1,9 @@
 import { reports as semiconductorReports } from "./_semiconductor-fundamentals/data";
 
 const REPORTS = [
+  {title:"Credo Technology (CRDO) Fundamental Analysis", description:"Active cables, working capital, dilution and the return hurdle versus NVIDIA.",href:"/research/credo-complete-fundamental-analysis"},
+  {title:"Credo（CRDO）基本面研究",description:"有源铜缆、营运资金、股权稀释与跑赢英伟达所需的现金利润率。",href:"/research/credo-complete-fundamental-analysis/zh"},
+  {title:"Reddit (RDDT) Fundamental Analysis",description:"Audience growth, US and international ARPU, advertising economics and dilution.",href:"/research/rddt-deep-fundamental-analysis"},
   {"title":"Robinhood (HOOD) Complete Fundamental Analysis","description":"Of $1,424m in net revenue, transactions brought in $867m.","href":"/research/robinhood-complete-fundamental-analysis"},
   {"title":"Robinhood (HOOD) 完整基本面研究","description":"14.24 亿美元净收入中，交易贡献 8.67 亿。","href":"/research/robinhood-complete-fundamental-analysis/zh"},
   {"title":"Sandisk (SNDK) Complete Fundamental Analysis","description":"Datacenter sales rose from $2,977m to $4,802m sequentially.","href":"/research/sandisk-complete-fundamental-analysis"},

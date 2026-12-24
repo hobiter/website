@@ -11,11 +11,12 @@ const num = (v?: number | null) =>
 const pct = (v?: number | null) =>
   v == null || !Number.isFinite(v) ? "—" : (100 * v).toFixed(1) + "%";
 const url = (t: Name, zh: boolean) =>
+  t === "RDDT" ? (zh ? "/zh" : "") + "/research/rddt-deep-fundamental-analysis" :
   "/research/" +
   profiles[t][0] +
   "-complete-fundamental-analysis" +
   (zh ? "/zh" : "");
-const peers: Name[] = ["NVDA", "MU", "SNDK", "VRT", "MRVL"];
+const candidates: Name[] = ["NVDA", "MU", "SNDK", "VRT", "MRVL"];
 export default function Report({
   ticker: t,
   zh,
@@ -24,6 +25,8 @@ export default function Report({
   zh: boolean;
 }) {
   const l = (en: string, cn: string) => (zh ? cn : en);
+  const compare = t !== "HOOD" && t !== "RDDT";
+  const peers: Name[] = t === "CRDO" ? ["NVDA", "MRVL", "CRDO"] : candidates;
   const d = data[t],
     p = profiles[t],
     m = model(t),
@@ -261,14 +264,21 @@ export default function Report({
       {balance(q, l("Quarterly balance sheet", "季度资产负债表"))}
       {balance(a, l("Annual balance sheet", "年度资产负债表"))}
       {title(l("Operating economics", "经营与现金流"))}
+      {t==="RDDT" && <Table title={l("Q3 2025 → Q3 2026 · audience and pricing","2025 至 2026 年第三季度 · 用户和变现")}
+        heads={[l("Market","市场"),"DAUq 25 (M)","DAUq 26 (M)","ARPU 25 ($)","ARPU 26 ($)",l("Sales 26 ($M)","本季收入（百万美元）")]}
+        rows={[[l("US","美国"),51.6,50.7,9.04,13.82,718.9],[l("International","海外"),64.4,79.6,1.84,2.43,176.1],[l("Global","全球"),116,130.3,5.04,6.87,895]]}/>}
+      {t==="CRDO" && <Table title={l("Working capital · USD M","营运资金 · 百万美元")}
+        heads={[l("Item","项目"),"FY26 Q4","FY27 Q2",l("Change","变动")]}
+        rows={[[l("Receivables","应收款"),233.377,385.877,152.5],[l("Inventory","存货"),250.831,397.249,146.418]]}/>}
       <p>{p[zh ? 10 : 9]}</p>
+      {(t==="CRDO"||t==="RDDT") && <p>{l("The base case assumes slower growth than the latest year and 2% annual net dilution. Every 1% of additional annual dilution reduces year-five cash per share by roughly 5% at unchanged cash flow. No funded debt is shown on the latest balance sheet; untagged historical debt is left blank.","基准情景假设增速低于最近一年，每年净增发 2%。现金流不变时，年稀释率每增加 1 个百分点，第五年每股现金流就会少约 5%。最新资产负债表未单列有息借款，历史数据缺项留空。")}</p>}
       {title(l("Ownership and capital returns", "股权与资本回报"))}
       {ownership(q, l("Quarterly shares", "季度股数"))}
       {ownership(a, l("Annual shares", "年度股数"))}
       <p className="text-sm">
         {l(
-          "¹ Outstanding, not free float. HOOD (A+B) and MRVL use filing cover counts near each period end. Other issuers use balance dates. EPS uses diluted averages. Historical prices are period-end closes, not prices on filing dates.",
-          "¹ 在外股数不等于自由流通股。HOOD（A+B）和 MRVL 取各期申报封面股数，其余取资产负债表日。EPS 用摊薄均股。历史价格为财期末收盘价，并非公告日价格。",
+          "¹ Outstanding, not free float. HOOD and RDDT (A+B), and MRVL use filing cover counts near each period end. Other issuers use balance dates. EPS uses diluted averages. Historical prices are period-end closes, not prices on filing dates.",
+          "¹ 在外股数不等于自由流通股。HOOD、RDDT（A+B）和 MRVL 取各期申报封面股数，其余取资产负债表日。EPS 用摊薄均股。历史价格为财期末收盘价，并非公告日价格。",
         )}
       </p>
       {title(
@@ -378,12 +388,12 @@ export default function Report({
           ...[-1, 0, 1].map((s) => num(model(t, s, r).pv)),
         ])}
       />
-      {t !== "HOOD" && (
+      {compare && (
         <section className="space-y-4">
           {title(l("Return hurdle versus NVIDIA", "跑赢英伟达的条件"))}
           <p>{l(
-            "All four trail NVIDIA in the base case. Vertiv comes closest. The memory comparison turns on margins: the model assumes a reversal of recent pricing gains. Holding today's trailing cash margin through year five instead gives the alternative below, with no change to sales growth or the exit multiple.",
-            "基准情景下，四家公司都落后于英伟达，维谛最接近。美光和闪迪的差距主要来自模型假设存储涨价效应回落。下表把近四季现金利润率维持到第五年，收入增速和退出倍数保持不变。"
+            t === "CRDO" ? "The alternative holds trailing cash margins constant. Credo and Marvell sell interconnect products; NVIDIA also captures accelerator and system revenue. Compare per-share returns, not revenue growth alone." : "All four trail NVIDIA in the base case. Vertiv comes closest. The memory comparison turns on margins: the model assumes a reversal of recent pricing gains. Holding today's trailing cash margin through year five instead gives the alternative below, with no change to sales growth or the exit multiple.",
+            t === "CRDO" ? "下表假设近四季现金利润率维持五年。Credo 和迈威尔都卖互连产品，英伟达还销售加速卡和整机。这里比较每股回报。" : "基准情景下，四家公司都落后于英伟达，维谛最接近。美光和闪迪的差距主要来自模型假设存储涨价效应回落。下表把近四季现金利润率维持到第五年，收入增速和退出倍数保持不变。"
           )}</p>
           <Table title={l("Margin sensitivity · year five","第五年利润率敏感性")}
             heads={["Ticker",l("TTM margin","近四季现金率"),l("Base CAGR","基准年化"),l("Flat margin CAGR","现金率不变时年化")]}
@@ -448,7 +458,7 @@ export default function Report({
         )}
       </p>
       <div className="flex flex-wrap gap-4 text-sm underline">
-        {(t === "HOOD" ? [t] : peers).map((k) => (
+        {(compare ? peers : [t]).map((k) => (
           <a
             key={k}
             href={"https://finance.yahoo.com/quote/" + k + "/history/"}
