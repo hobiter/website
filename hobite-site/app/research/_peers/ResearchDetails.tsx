@@ -206,6 +206,20 @@ export function Complete({
               .reverse()}
           />
         )}
+        {annual && (
+          <Table
+            title={l("Year-over-year change by fiscal year", "逐财年同比")}
+            heads={["FY", "Revenue YoY", "FCF YoY", "EPS YoY"]}
+            rows={r
+              .map((x) => [
+                x.label,
+                pct(x.revYoY),
+                pct(x.fcfYoY),
+                pct(x.epsYoY),
+              ])
+              .reverse()}
+          />
+        )}
         <div className={grid}>
           {chart(
             r,
@@ -232,18 +246,19 @@ export function Complete({
             l("Earnings and R&D", "利润与研发"),
             fields.slice(2, 4).concat([fields[8]]),
           )}
-          {!annual &&
-            (["rev", "fcf", "eps"] as const).map((k) =>
-              chart(
-                r,
-                k.toUpperCase() + " · YoY / QoQ",
-                [
-                  [`${k}YoY`, "YoY"],
-                  [`${k}QoQ`, "QoQ"],
-                ],
-                true,
-              ),
-            )}
+          {(["rev", "fcf", "eps"] as const).map((k) =>
+            chart(
+              r,
+              k.toUpperCase() + (annual ? " · YoY" : " · YoY / QoQ"),
+              annual
+                ? [[`${k}YoY`, "YoY"]]
+                : [
+                    [`${k}YoY`, "YoY"],
+                    [`${k}QoQ`, "QoQ"],
+                  ],
+              true,
+            ),
+          )}
         </div>
       </section>
     );

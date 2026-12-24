@@ -19,6 +19,13 @@ A layout pass, a successful build, or a count of sections is not a content audit
 - Order: quarterly then annual results; issuer guidance and midpoint bridge; quarterly then
   annual balance sheet; products, competitive position, unit economics and risks; ownership;
   historical valuation; forecasts; return hurdles; filing inventory and downloads.
+- **Mandatory annual parity:** Every quarterly data field, including company-specific
+  operating KPIs, must also appear in annual tables, corresponding charts and exports
+  in both languages. Add the annual counterpart whenever adding a quarterly metric.
+  Use fiscal-year flows, year-end balances and annual weighted averages or recomputed
+  ratios as appropriate. Use year-over-year changes for the annual counterpart of QoQ.
+  If an annual value is unavailable or not meaningful, retain the field, show N/A
+  and explain why. Never silently omit it or invent a value.
 - Both frequencies: revenue, gross/operating/net income and margins, R&D, CFO, capex,
   FCF and margin, EPS, SBC, issuance, repurchases and dividends. Show quarterly QoQ/YoY
   for revenue/FCF/EPS and annual start/end, 1/3/5/10-year growth and full-span CAGR.
@@ -566,6 +573,10 @@ Output:
 - `sourceAudit.ts`
 
 ## Phase 12: Publication QA
+
+- Compare the quarterly field inventory against the annual inventory for tables,
+  charts and CSV/JSON in both languages. Block publication if any quarterly metric
+  lacks an annual counterpart or an unavailable annual value lacks an explanation.
 
 Create a publication QA table.
 
