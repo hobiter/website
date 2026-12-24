@@ -1,0 +1,54 @@
+{
+  "CRDO2020":{"assets":108.039,"book":-9.408,"cash":73.908,"liquid":73.908,"shares":72.545452,"release":"https://www.sec.gov/Archives/edgar/data/1807794/000162827921000596/filename1.htm"},
+  "RDDT2022":{"assets":1599.711,"book":-379.064,"cash":435.81,"current":830.734,"liquid":1266.544,"shares":57.792047,"release":"https://www.sec.gov/Archives/edgar/data/1713445/000162828024012380/reddit-final424b4.htm"},
+  "RDDT2023":{"shares":61.003904,"release":"https://www.sec.gov/Archives/edgar/data/1713445/000162828024012380/reddit-final424b4.htm"},
+  "RDDT2023Q4":{"shares":61.003904,"release":"https://www.sec.gov/Archives/edgar/data/1713445/000162828024012380/reddit-final424b4.htm"},
+  "CRDO2021Q4": {
+    "eps": -0.05,
+    "basic": 67.719,
+    "dil": 67.719,
+    "release": "https://investors.credosemi.com/news-events/news/news-details/2022/Credo-Technology-Group-Holding-Ltd-Reports-Fourth-Quarter-and-Fiscal-Year-2022-Financial-Results-06-01-2022/default.aspx"
+  },
+  "CRDO2022Q4": {
+    "eps": -0.04,
+    "basic": 144.501,
+    "dil": 144.501,
+    "release": "https://investors.credosemi.com/news-events/news/news-details/2022/Credo-Technology-Group-Holding-Ltd-Reports-Fourth-Quarter-and-Fiscal-Year-2022-Financial-Results-06-01-2022/default.aspx"
+  },
+  "CRDO2023Q4": {
+    "eps": -0.11,
+    "basic": 148.212,
+    "dil": 148.212,
+    "release": "https://investors.credosemi.com/news-events/news/news-details/2023/Credo-Technology-Group-Holding-Ltd-Reports-Fourth-Quarter-and-Fiscal-Year-2023-Financial-Results-05-31-2023/default.aspx"
+  },
+  "CRDO2024Q4": {
+    "eps": -0.06,
+    "basic": 163.677,
+    "dil": 163.677,
+    "release": "https://investors.credosemi.com/news-events/news/news-details/2024/Credo-Technology-Group-Holding-Ltd-Reports-Fourth-Quarter-and-Fiscal-Year-2024-Financial-Results-05-29-2024/default.aspx"
+  },
+  "CRDO2025Q4": {
+    "eps": 0.2,
+    "basic": 170.405,
+    "dil": 182.119,
+    "release": "https://investors.credosemi.com/news-events/news/news-details/2025/Credo-Technology-Group-Holding-Ltd-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results/default.aspx"
+  },
+  "CRDO2026Q4": {
+    "eps": 0.88,
+    "basic": 184.683,
+    "dil": 192.681,
+    "release": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results/default.aspx"
+  },
+  "RDDT2024Q4": {
+    "eps": 0.36,
+    "basic": 177.484215,
+    "dil": 199.057762,
+    "release": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000020/earningspressreleaseq425.htm"
+  },
+  "RDDT2025Q4": {
+    "eps": 1.24,
+    "basic": 189.971813,
+    "dil": 202.932334,
+    "release": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000020/earningspressreleaseq425.htm"
+  }
+}
