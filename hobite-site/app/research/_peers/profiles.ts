@@ -1,4 +1,26 @@
 export const profiles = {
+  CRDO: [
+    "credo","Credo Technology","Credo",
+    "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+    [24,9,25,24,2],
+    "FY27 Q3 sales $645–655m, GAAP gross margin 62–64%. The midpoint implies 20.3% sequential growth and $409.5m gross profit.",
+    "2027 财年第三季度收入指引 6.45 亿至 6.55 亿美元，GAAP 毛利率 62% 至 64%。按中点测算，收入环比增长 20.3%，毛利约 4.10 亿美元。",
+    "Quarterly revenue doubled to $540.2m, but gross margin fell from 67.5% to 63.9%. An active electrical cable uses chips at its ends to recover a signal degraded by copper losses. Longer runs favor optics. Rack layout therefore affects how much revenue Credo can earn from each cluster.",
+    "季度收入翻倍至 5.40 亿美元，毛利率却从 67.5% 降到 63.9%。有源铜缆靠两端芯片恢复传输中衰减的信号。距离越长，光连接越有优势。同样数量的 GPU，机柜排布不同，能用多少根有源铜缆也不同。",
+    "Since April, receivables and inventory rose by a combined $299m. Quarterly free cash flow was $121.8m against $102m of stock compensation. Watch collections as deployments scale. A five-point miss on the guided midpoint margin cuts gross profit by $32.5m at unchanged sales.",
+    "从 4 月底到 10 月底，应收款和库存合计增加约 2.99 亿美元。单季自由现金流 1.22 亿美元，股权薪酬约 1.02 亿。交付加快后要看回款。按收入指引中点计算，毛利率若比预期低 5 个百分点，毛利就少 3250 万美元。"
+  ],
+  RDDT: [
+    "rddt","Reddit","Reddit",
+    "https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Third-Quarter-2026-Results/",
+    [18,8,30,22,2],
+    "Q4 2026 revenue $1,000–1,030m and adjusted EBITDA $480–510m. The midpoints imply 48.8% adjusted EBITDA margin, not GAAP operating margin.",
+    "2026 年第四季度收入指引 10 亿至 10.3 亿美元，调整后 EBITDA 为 4.8 亿至 5.1 亿美元。按中点计算，调整后 EBITDA 利润率为 48.8%，与 GAAP 营业利润率口径不同。",
+    "US daily users fell 2%, yet US revenue grew 50%. Revenue per US user climbed from $9.04 to $13.82. International markets supplied all the net user growth but only 20% of sales. Advertising generated $847m of $895m; the remaining revenue cannot all be attributed to AI licensing.",
+    "美国日活同比下降 2%，美国收入却增长 50%，靠的是每位用户季度收入从 9.04 美元升到 13.82 美元。用户净增长全部来自海外，但海外只贡献两成收入。8.95 亿美元收入里，广告占 8.47 亿，剩下的不能全算成 AI 授权费。",
+    "Quarterly stock compensation reached $131.3m versus $100.4m of repurchases. Compare actual share counts, not the dollar difference. Fully diluted shares of 206.3m include potential issuance and exceed the filing cover count. A decline in search referrals would matter most if it also reduced logged-in engagement.",
+    "本季股权薪酬 1.31 亿美元，回购约 1 亿。两者相减算不出稀释率，要看股数变化。公司披露的完全摊薄股数为 2.063 亿，包含潜在发行量，高于申报封面股数。跟踪搜索引擎分流时，要分清流失的是临时访客还是登录用户。"
+  ],
   HOOD: [
     "robinhood",
     "Robinhood",

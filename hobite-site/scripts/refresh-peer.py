@@ -1,53 +1,82 @@
-import json, subprocess, tempfile, datetime as dt
+import json, datetime as dt
+from peer_increment import extend
 from pathlib import Path
-cache=Path(tempfile.gettempdir())
-def load(key,url):
-    file=cache/('peer-'+key+'.json')
-    if not file.exists():
-        subprocess.run(['curl.exe','-fsSL','--retry','2','-A','Hobite Research research@hobite.capital' if 'sec.gov' in url else 'Mozilla/5.0',url,'-o',str(file)],check=True)
-    return json.loads(file.read_bytes())
+import gzip, sys
+cache=Path(__file__).resolve().parent/'data'/'peer-filings'
+cache.mkdir(exist_ok=True)
+outpath=Path(__file__).resolve().parents[1]/'app/research/_peers/data.json'
+output=json.loads(outpath.read_bytes())
+reported=json.loads((cache/'reported.json').read_bytes())
+def load(key):
+    return json.loads(gzip.decompress((cache/(key+'.json.gz')).read_bytes()))
 ids={'HOOD':1783879,'MU':723125,'SNDK':2023554,'VRT':1674101,'MRVL':1835632,'NVDA':1045810}
+ids.update(CRDO=1807794,RDDT=1713445)
 for t,c in ids.items():
-    f=load(t,f'https://data.sec.gov/api/xbrl/companyfacts/CIK{c:010}.json')['facts']['us-gaap']
-    p=load(t+'price',f'https://query1.finance.yahoo.com/v8/finance/chart/{t}?interval=1d&range=10y')['chart']['result'][0]
+    if sys.argv[1:] and t not in sys.argv[1:]: continue
+    f=load(t)['facts']['us-gaap']
+    p=load(t+'price')['chart']['result'][0]
     date=dt.date.fromisoformat
     prices={dt.datetime.fromtimestamp(ts,dt.timezone.utc).date().isoformat():v for ts,v in zip(p['timestamp'],p['indicators']['quote'][0]['close']) if v}
+    covers={}
+    if t in ('HOOD','RDDT'):
+        covers=json.loads(gzip.decompress((cache/(t+'-covers.json.gz')).read_bytes()))
+    dei=load(t)['facts']['dei'].get('EntityCommonStockSharesOutstanding',{}).get('units',{}).get('shares',[])
     def facts(tags):
         for k in tags.split():
             for rows in f.get(k,{}).get('units',{}).values():
                 yield from rows
-    ends={x['end']:x for x in facts('Assets') if x['form'] in ('10-Q','10-K') and x['end']<=x['filed'] and (date(x['filed'])-date(x['end'])).days<130}
+    extend(cache,t,f,prices,covers,dei)
+    ends={x['end']:x for x in facts('Assets') if x['form'] in ('10-Q','10-K') and x['end']<=x['filed'] and (date(x['filed'])-date(x['end'])).days<(120 if x['form']=='10-K' else 80)}
     def get(tags,days=0):
         for k in tags.split():
             for x in reversed(list(facts(k))):
                 if x['end']==end and abs(((date(end)-date(x['start'])).days+1 if 'start' in x else 0)-days)<16:
+                    evidence.setdefault(end,{})[tags.split()[0]+':'+str(days)]=[k,x['accn'],x.get('start'),x['filed'],x['val']]
                     return round(x['val']/(1 if k.startswith('Earnings') else 1e6),6)
     def diff(a,b):
         return None if None in (a,b) else round(a-b,6)
-    flows=dict(rev='RevenueFromContractWithCustomerExcludingAssessedTax Revenues SalesRevenueNet',gross='GrossProfit',op='OperatingIncomeLoss',net='NetIncomeLoss',eps='EarningsPerShareDiluted',basic='WeightedAverageNumberOfSharesOutstandingBasic',dil='WeightedAverageNumberOfDilutedSharesOutstanding',rd='ResearchAndDevelopmentExpense',cfo='NetCashProvidedByUsedInOperatingActivities',cap='PaymentsToAcquirePropertyPlantAndEquipment PaymentsToAcquireProductiveAssets PaymentsToAcquireOtherProductiveAssets',sbc='ShareBasedCompensation',buy='PaymentsForRepurchaseOfCommonStock',div='PaymentsOfDividends PaymentsOfDividendsCommonStock')
+    flows=dict(rev='RevenueFromContractWithCustomerExcludingAssessedTax Revenues SalesRevenueNet',gross='GrossProfit',op='OperatingIncomeLoss',net='NetIncomeLoss',eps='EarningsPerShareDiluted',basic='WeightedAverageNumberOfSharesOutstandingBasic',dil='WeightedAverageNumberOfDilutedSharesOutstanding',rd='ResearchAndDevelopmentExpense',cfo='NetCashProvidedByUsedInOperatingActivities NetCashProvidedByUsedInOperatingActivitiesContinuingOperations',cap='PaymentsToAcquirePropertyPlantAndEquipment PaymentsToAcquireProductiveAssets PaymentsToAcquireOtherProductiveAssets',sbc='ShareBasedCompensation',buy='PaymentsForRepurchaseOfCommonStock',div='PaymentsOfDividends PaymentsOfDividendsCommonStock')
     for x in reversed(list(facts('Assets'))):
         if x['end'] in ends and x['form'] in ('10-K','10-Q') and x['filed']<=ends[x['end']]['filed']:
             ends[x['end']]=x
-    prices['2026-12-23']=p['meta']['regularMarketPrice']
-    assert dt.datetime.fromtimestamp(p['meta']['regularMarketTime'],dt.timezone.utc).date().isoformat()=='2026-12-23'
+    quote_date=dt.datetime.fromtimestamp(p['meta']['regularMarketTime'],dt.timezone.utc).date().isoformat()
+    prices[quote_date]=p['meta']['regularMarketPrice']
+    quote_date=max(prices)
+    if t!='NVDA':
+        first=min(k for k,v in ends.items() if v['fp'] in ('Q1','Q2','Q3','FY'))
+        for x in facts('Revenues' if t=='HOOD' else flows['rev']):
+            if x['end']>=first or x['form'] not in ('10-Q','10-K'): continue
+            days=(date(x['end'])-date(x['start'])).days+1
+            if x['fp']=='FY' and abs(days-365)>15: continue
+            offset=round((date(x['filed'])-date(x['end'])).days/365)
+            ends.setdefault(x['end'],dict(x,fy=x['fy']-offset))
     years=[]
     quarters=[]
-    from peer_cover import cover
-    hood=cover(c,load) if t=='HOOD' else {}
-    dei=load(t,'')['facts']['dei'].get('EntityCommonStockSharesOutstanding',{}).get('units',{}).get('shares',[])
+    flows.update(cost='CostOfGoodsAndServicesSold',issuance='ProceedsFromIssuanceOfCommonStock ProceedsFromStockOptionsExercised ProceedsFromStockPlans')
+    if t=='HOOD': flows['rev']='Revenues'
+    evidence={}
     prior={}
     for end,x in sorted(ends.items()):
         if end<'2015' or x['fp'] not in ('Q1','Q2','Q3','FY'): continue
         n={'Q1':1,'Q2':2,'Q3':3,'FY':4}[x['fp']]
         split=8 if t=='SNDK' else 1
         shares=get('CommonStockSharesOutstanding')
-        if t=='HOOD': shares=hood.get(end)
+        if t in ('HOOD','RDDT'): shares=covers.get(end)
         if t=='MRVL': shares=next((z['val']/1e6 for z in dei if z['accn']==x['accn']),shares)
         cash=get('CashAndCashEquivalentsAtCarryingValue')
         debt=get('DebtAndCapitalLeaseObligations LongTermDebt')
         if debt is None and get('LongTermDebtNoncurrent')!=None: debt=get('LongTermDebtNoncurrent')+(get('LongTermDebtCurrent DebtCurrent') or 0)
         inv=sum(get(k) or 0 for k in ['AvailableForSaleSecuritiesDebtSecuritiesCurrent','AvailableForSaleSecuritiesDebtSecuritiesNoncurrent','DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent','DebtSecuritiesCurrent']+(['EquitySecuritiesFVNINoncurrent'] if t=='SNDK' else []))
         row=dict(end=end,fy=x['fy'],source=f"https://www.sec.gov/Archives/edgar/data/{c}/{x['accn'].replace('-','')}/{x['accn']}-index.html",assets=get('Assets'),book=get('StockholdersEquity StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest'),debt=debt,cash=cash,liquid=cash+inv if cash!=None else None,shares=shares*split if shares else None,price=next((round(prices[d],3) for d in sorted(prices,reverse=True) if d<=end),None))
+        if t=='CRDO' and cash!=None:
+            row['liquid']=cash+(get('ShortTermInvestments') or 0)
+        current=get('ShortTermInvestments') if t=='CRDO' else get('AvailableForSaleSecuritiesDebtSecuritiesCurrent DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent DebtSecuritiesCurrent')
+        long=get('EquitySecuritiesFVNINoncurrent') if t=='SNDK' else get('AvailableForSaleSecuritiesDebtSecuritiesNoncurrent')
+        lease=get('OperatingLeaseLiability')
+        if lease is None and get('OperatingLeaseLiabilityCurrent')!=None and get('OperatingLeaseLiabilityNoncurrent')!=None:
+            lease=get('OperatingLeaseLiabilityCurrent')+get('OperatingLeaseLiabilityNoncurrent')
+        row.update(current=current,long=long,lease=lease,form=x['form'],filed=x['filed'],float=None,
+                   priceDate=max((d for d in prices if d<=end),default=None))
         ytd={k:get(tag,n*91) for k,tag in flows.items()}
         q={}
         for k,tag in flows.items():
@@ -59,21 +88,54 @@ for t,c in ids.items():
         prior=dict(ytd,n=n,fy=x['fy'])
         for values,dest,label in [(q,quarters,'Q'+str(n))]+([(ytd,years,'')] if n==4 else []):
             if not values['rev']: continue
+            if dest is quarters and t=='VRT' and end<'2019': continue
             r=dict(row,**values,label=str(x['fy'])+label)
             for k in ('basic','dil','shares'):
                 if r[k] and k!='shares': r[k]*=split
             if r['eps']!=None: r['eps']/=split
             elif r['dil'] and r['net']!=None: r['eps']=round(r['net']/r['dil'],4)
+            if r['gross']==None: r['gross']=diff(r['rev'],r['cost'])
+            r['epsEstimated']=values['eps']==None and r['eps']!=None
+            r['weightedEstimated']=dest is quarters and n==4 and get(flows['dil'],91)==None
+            if t in ('CRDO','RDDT') and end in ('2026-09-30','2026-10-31') and debt==None: r['debt']=0
             r['fcf']=diff(r['cfo'],r['cap'])
+            r['release']=None
+            override=reported.get(t+r['label'])
+            if override:
+                r.update(override)
+                if "dil" in override: r['weightedEstimated']=False
+                if 'eps' in override: r['epsEstimated']=False
             dest.append(r)
-    s=load(t,'')['facts']['dei'].get('EntityCommonStockSharesOutstanding',{'units':{'shares':[dict(end='2026-09-30',val=901000000)]}})['units']['shares'][-1]
-    if t=='HOOD':
-        output={}
-        s=dict(end='2026-10-21',val=hood['2026-09-30']*1e6)
+    if covers and not dei:
+        s=dict(end='2026-10-21' if t=='HOOD' else '2026-10-28',val=covers['2026-09-30']*1e6)
+    else:
+        s=dei[-1]
+    assert s['val']>0
     if t=='NVDA':
         years=[]
         quarters=quarters[-4:]
-    output[t]=dict(price=prices[max(prices)],date=max(prices),shares=s['val']*split/1e6,asof=s['end'],years=years,quarters=quarters[-24:])
+    peak=max(v for k,v in prices.items() if k[:4]==quote_date[:4])
+    assert max(prices)>=output[t]['date']
+    if t!='NVDA':
+        folder=outpath.parent/'evidence'
+        folder.mkdir(exist_ok=True)
+        (folder/(t+'.json')).write_text(json.dumps(evidence,indent=1))
+    output[t]=dict(peak=peak,price=prices[max(prices)],date=max(prices),shares=s['val']*split/1e6,asof=s['end'],years=years,quarters=quarters)
     print(t,len(years),len(quarters),[(r['label'],r['rev'],r['fcf'],r['eps'],r['shares']) for r in quarters[-4:]],max(prices))
-Path(__file__).resolve().parents[1].joinpath('app/research/_peers').mkdir(exist_ok=True)
-Path(__file__).resolve().parents[1].joinpath('app/research/_peers/data.json').write_text(json.dumps(output,indent=1))
+# Fail closed before overwriting a report: old periods and observed fields must survive.
+previous=json.loads(outpath.read_bytes())
+for symbol,old in previous.items():
+    for key in ('quarters','years'):
+        updated={r['label']:r for r in output[symbol][key]}
+        for before in old[key]:
+            after=updated[before['label']]
+            for field,value in before.items():
+                if value is not None and after.get(field) is None:
+                    raise ValueError((symbol,key,before['label'],field,'lost observation'))
+        for annual in output[symbol]['years'] if key=='quarters' else []:
+            qs=[r for r in updated.values() if r['fy']==annual['fy']]
+            if len(qs)==4:
+                for field in ('rev','net','fcf'):
+                    if all(x[field]!=None for x in qs+[annual]) and abs(sum(x[field] for x in qs)-annual[field])>.100001:
+                        raise ValueError((symbol,annual['fy'],field,'reconciliation failed'))
+outpath.write_text(json.dumps(output,indent=1))

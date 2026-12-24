@@ -1,3 +1,4 @@
+import { Complete } from "./ResearchDetails";
 import data from "./data.json";
 import { profiles } from "./profiles";
 import { model, implied, type Name, type Period } from "./model";
@@ -11,11 +12,13 @@ const num = (v?: number | null) =>
 const pct = (v?: number | null) =>
   v == null || !Number.isFinite(v) ? "—" : (100 * v).toFixed(1) + "%";
 const url = (t: Name, zh: boolean) =>
-  "/research/" +
-  profiles[t][0] +
-  "-complete-fundamental-analysis" +
-  (zh ? "/zh" : "");
-const peers: Name[] = ["NVDA", "MU", "SNDK", "VRT", "MRVL"];
+  t === "RDDT"
+    ? (zh ? "/zh" : "") + "/research/rddt-deep-fundamental-analysis"
+    : "/research/" +
+      profiles[t][0] +
+      "-complete-fundamental-analysis" +
+      (zh ? "/zh" : "");
+const candidates: Name[] = ["NVDA", "MU", "SNDK", "VRT", "MRVL"];
 export default function Report({
   ticker: t,
   zh,
@@ -24,6 +27,8 @@ export default function Report({
   zh: boolean;
 }) {
   const l = (en: string, cn: string) => (zh ? cn : en);
+  const compare = t !== "HOOD" && t !== "RDDT";
+  const peers: Name[] = t === "CRDO" ? ["NVDA", "MRVL", "CRDO"] : candidates;
   const d = data[t],
     p = profiles[t],
     m = model(t),
@@ -242,6 +247,7 @@ export default function Report({
           </div>
         ))}
       </dl>
+      <Complete t={t} zh={zh} part="snapshot" />
       <p className="text-sm">
         {l(
           "USD millions except per share; shares in millions. Market cap uses",
@@ -253,22 +259,122 @@ export default function Report({
         {num(m.sales)} / {num(m.net)} / {num(m.fcf)}.
       </p>
       {history(q, false)}
+      <Complete t={t} zh={zh} part="quarter" />
       {history(a, true)}
+      <Complete t={t} zh={zh} part="annual" />
       {title(l("Company guidance", "公司指引"))}
       <a className="block underline" href={p[3]}>
         {p[zh ? 6 : 5]}
       </a>
       {balance(q, l("Quarterly balance sheet", "季度资产负债表"))}
       {balance(a, l("Annual balance sheet", "年度资产负债表"))}
+      <Complete t={t} zh={zh} part="balance" />
       {title(l("Operating economics", "经营与现金流"))}
+      {t === "RDDT" && (
+        <Table
+          title={l(
+            "Q3 2025 → Q3 2026 · audience and pricing",
+            "2025 至 2026 年第三季度 · 用户和变现",
+          )}
+          heads={[
+            l("Market", "市场"),
+            "DAUq 25 (M)",
+            "DAUq 26 (M)",
+            "ARPU 25 ($)",
+            "ARPU 26 ($)",
+            l("Sales 26 ($M)", "本季收入（百万美元）"),
+          ]}
+          rows={[
+            [l("US", "美国"), 51.6, 50.7, 9.04, 13.82, 718.9],
+            [l("International", "海外"), 64.4, 79.6, 1.84, 2.43, 176.1],
+            [l("Global", "全球"), 116, 130.3, 5.04, 6.87, 895],
+          ]}
+        />
+      )}
+      {t === "CRDO" && (
+        <Table
+          title={l("Working capital · USD M", "营运资金 · 百万美元")}
+          heads={[l("Item", "项目"), "FY26 Q4", "FY27 Q2", l("Change", "变动")]}
+          rows={[
+            [l("Receivables", "应收款"), 233.377, 385.877, 152.5],
+            [l("Inventory", "存货"), 250.831, 397.249, 146.418],
+          ]}
+        />
+      )}
       <p>{p[zh ? 10 : 9]}</p>
+      {t === "CRDO" && (
+        <>
+          <Table
+            title={l("Revenue by contracting party", "签约客户收入占比")}
+            heads={[
+              l("Customer", "客户"),
+              "FY26 Q2",
+              "FY27 Q2",
+              "Δ pp",
+              "FY26 H1",
+              "FY27 H1",
+            ]}
+            rows={[
+              ["A", "16%", "51%", "+35", "25%", "40%"],
+              ["D", "42%", "12%", "−30", "38%", "22%"],
+              ["E", "24%", "12%", "−12", "22%", "13%"],
+            ]}
+          />
+          <p>
+            {l(
+              "A contract manufacturer can place orders for several end customers. A’s 51% is not a single cloud operator’s share. Unconditional purchases total $332.5m. If sales miss $645m while inventory rises above $397m, reassess the working-capital assumption. These are review thresholds, not forecasts.",
+              "代工厂可能替多家终端客户下单，A 的 51% 不能直接算到某一家云厂商名下。无条件采购承诺为 3.33 亿美元。若下季收入低于指引下限 6.45 亿、库存同时超过 3.97 亿，需要重新估算备货占用的现金。这是模型复核条件。",
+            )}
+          </p>
+          <a
+            className="underline"
+            href="https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm"
+          >
+            Credo · 10-Q
+          </a>
+        </>
+      )}
+      {t === "RDDT" && (
+        <>
+          <Table
+            title={l("Geographic revenue · USD M", "分地区收入 · 百万美元")}
+            heads={[
+              l("Market", "市场"),
+              "2025 Q3",
+              "2026 Q3",
+              "YoY",
+              "2025 9M",
+              "2026 9M",
+            ]}
+            rows={[
+              [l("US", "美国"), 479.6, 718.9, "50%", 1202.3, 1882.6],
+              [l("International", "海外"), 105.3, 176.1, "67%", 274.6, 480.7],
+            ]}
+          />
+          <p>
+            {l(
+              "At 79.6m international daily users, another $0.25 of quarterly ARPU adds $19.9m before costs. At 50.7m US users, a $0.40 US ARPU decline would offset that gain. Watch ad prices and conversions alongside logged-in traffic. A quarter below $1bn sales or $480m adjusted EBITDA would miss guidance. Class A and B counts measure economic ownership, not voting power.",
+              "按 7960 万海外日活算，每用户季度收入提高 0.25 美元，季度收入增加 1990 万美元。美国区只要每用户少收 0.40 美元，这部分增量就会被抵消。跟踪登录用户时，还要看广告单价和转化率。下季收入低于 10 亿美元或调整后 EBITDA 低于 4.8 亿，就低于公司指引。A、B 股合计反映经济权益，不能据此推算投票权。",
+            )}
+          </p>
+        </>
+      )}
+      {(t === "CRDO" || t === "RDDT") && (
+        <p>
+          {l(
+            "The base case assumes slower growth than the latest year and 2% annual net dilution. Every 1% of additional annual dilution reduces year-five cash per share by roughly 5% at unchanged cash flow. No funded debt is shown on the latest balance sheet; untagged historical debt is left blank.",
+            "基准情景假设增速低于最近一年，每年净增发 2%。现金流不变时，年稀释率每增加 1 个百分点，第五年每股现金流就会少约 5%。最新资产负债表未单列有息借款，历史数据缺项留空。",
+          )}
+        </p>
+      )}
       {title(l("Ownership and capital returns", "股权与资本回报"))}
       {ownership(q, l("Quarterly shares", "季度股数"))}
       {ownership(a, l("Annual shares", "年度股数"))}
+      <Complete t={t} zh={zh} part="ownership" />
       <p className="text-sm">
         {l(
-          "¹ Outstanding, not free float. HOOD (A+B) and MRVL use filing cover counts near each period end. Other issuers use balance dates. EPS uses diluted averages. Historical prices are period-end closes, not prices on filing dates.",
-          "¹ 在外股数不等于自由流通股。HOOD（A+B）和 MRVL 取各期申报封面股数，其余取资产负债表日。EPS 用摊薄均股。历史价格为财期末收盘价，并非公告日价格。",
+          "¹ Outstanding, not free float. HOOD and RDDT (A+B), and MRVL use filing cover counts near each period end. Other issuers use balance dates. EPS uses diluted averages. Historical prices are period-end closes, not prices on filing dates.",
+          "¹ 在外股数不等于自由流通股。HOOD、RDDT（A+B）和 MRVL 取各期申报封面股数，其余取资产负债表日。EPS 用摊薄均股。历史价格为财期末收盘价，并非公告日价格。",
         )}
       </p>
       {title(
@@ -378,19 +484,41 @@ export default function Report({
           ...[-1, 0, 1].map((s) => num(model(t, s, r).pv)),
         ])}
       />
-      {t !== "HOOD" && (
+      <Complete t={t} zh={zh} part="forecast" />
+      {compare && (
         <section className="space-y-4">
           {title(l("Return hurdle versus NVIDIA", "跑赢英伟达的条件"))}
-          <p>{l(
-            "All four trail NVIDIA in the base case. Vertiv comes closest. The memory comparison turns on margins: the model assumes a reversal of recent pricing gains. Holding today's trailing cash margin through year five instead gives the alternative below, with no change to sales growth or the exit multiple.",
-            "基准情景下，四家公司都落后于英伟达，维谛最接近。美光和闪迪的差距主要来自模型假设存储涨价效应回落。下表把近四季现金利润率维持到第五年，收入增速和退出倍数保持不变。"
-          )}</p>
-          <Table title={l("Margin sensitivity · year five","第五年利润率敏感性")}
-            heads={["Ticker",l("TTM margin","近四季现金率"),l("Base CAGR","基准年化"),l("Flat margin CAGR","现金率不变时年化")]}
-            rows={peers.map(k=>{
-              const b=model(k),r=b.path[4]
-              return [k,pct(b.start),pct(r.cagr),pct((r.price*b.start/b.normal/data[k].price)**.2-1)]
-            })}/>
+          <p>
+            {l(
+              t === "CRDO"
+                ? "The alternative holds trailing cash margins constant. Credo and Marvell sell interconnect products; NVIDIA also captures accelerator and system revenue. Compare per-share returns, not revenue growth alone."
+                : "All four trail NVIDIA in the base case. Vertiv comes closest. The memory comparison turns on margins: the model assumes a reversal of recent pricing gains. Holding today's trailing cash margin through year five instead gives the alternative below, with no change to sales growth or the exit multiple.",
+              t === "CRDO"
+                ? "下表假设近四季现金利润率维持五年。Credo 和迈威尔都卖互连产品，英伟达还销售加速卡和整机。这里比较每股回报。"
+                : "基准情景下，四家公司都落后于英伟达，维谛最接近。美光和闪迪的差距主要来自模型假设存储涨价效应回落。下表把近四季现金利润率维持到第五年，收入增速和退出倍数保持不变。",
+            )}
+          </p>
+          <Table
+            title={l("Margin sensitivity · year five", "第五年利润率敏感性")}
+            heads={[
+              "Ticker",
+              l("TTM margin", "近四季现金率"),
+              l("Base CAGR", "基准年化"),
+              l("Flat margin CAGR", "现金率不变时年化"),
+            ]}
+            rows={peers.map((k) => {
+              const b = model(k),
+                r = b.path[4];
+              return [
+                k,
+                pct(b.start),
+                pct(r.cagr),
+                pct(
+                  ((r.price * b.start) / b.normal / data[k].price) ** 0.2 - 1,
+                ),
+              ];
+            })}
+          />
           <p>
             {l(
               "Same closing date. Last column: year-five cash margin needed to match NVIDIA’s base price return at each company’s own exit multiple. Growth, dilution and multiples are assumptions, not consensus.",
@@ -441,6 +569,7 @@ export default function Report({
         </section>
       )}
       {title(l("Sources and limits", "来源和口径"))}
+      <Complete t={t} zh={zh} part="audit" />
       <p className="text-sm">
         {l(
           "Fiscal labels link to SEC filings. History begins with available filings under this issuer. Missing values are not zeros. Q4 flows use annual less nine months where needed; Q4 EPS may use net income over estimated diluted shares. Securities include identified marketable holdings only. Debt excludes operating leases. No growth rate on nonpositive bases.",
@@ -448,7 +577,7 @@ export default function Report({
         )}
       </p>
       <div className="flex flex-wrap gap-4 text-sm underline">
-        {(t === "HOOD" ? [t] : peers).map((k) => (
+        {(compare ? peers : [t]).map((k) => (
           <a
             key={k}
             href={"https://finance.yahoo.com/quote/" + k + "/history/"}

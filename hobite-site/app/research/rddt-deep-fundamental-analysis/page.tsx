@@ -26,7 +26,11 @@ function Section({ title, children }: { title: string; children: React.ReactNode
   );
 }
 
-export default function Page() {
+import Report from "../_peers/Report";
+export default function Page(){
+ return <><Report ticker="RDDT" zh={false}/><details className="mx-auto max-w-6xl p-4"><summary className="cursor-pointer">Archive · Community economics and prior valuation</summary><Archive/></details></>
+}
+function Archive() {
   return (
     <main className="min-h-screen bg-zinc-50 px-6 py-10 text-zinc-900">
       <div className="mx-auto max-w-6xl space-y-8">

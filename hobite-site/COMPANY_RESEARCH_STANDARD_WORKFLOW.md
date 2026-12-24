@@ -1,5 +1,71 @@
 # Company Research Standard Workflow
 
+## Release gate: NVDA parity and append-only updates
+
+Applies to every new report and refresh, both languages, including non-chip issuers.
+The live NVDA page, the last published issuer page and this specification are **additive**.
+A layout pass, a successful build, or a count of sections is not a content audit.
+
+- Inventory the previous routes, downloads, source files, charts, periods, field coverage and
+  company-specific models before editing. Keep the old edition accessible, including its dated
+  assumptions. Never remove observed cells, replace actuals with estimates or roll off old rows.
+  Record corrections with original and replacement evidence. A missing series blocks release
+  until recovered or documented as unavailable with the filing checked and reason.
+- Include every available fiscal year and quarter, at least 10 years and 20 quarters where
+  reported. Read comparative columns in initial filings, predecessor/carve-out statements
+  and IPO disclosures. Mark changes in perimeter. Never fabricate pre-IPO prices or float.
+- Snapshot: quote, source/date, split basis, YTD closing peak and drawdown, dated shares and
+  source, cap, TTM revenue/net/FCF/EPS, P/E, model FPE, P/S, P/B, YoY shares and five-year IRR.
+- Order: quarterly then annual results; issuer guidance and midpoint bridge; quarterly then
+  annual balance sheet; products, competitive position, unit economics and risks; ownership;
+  historical valuation; forecasts; return hurdles; filing inventory and downloads.
+- Both frequencies: revenue, gross/operating/net income and margins, R&D, CFO, capex,
+  FCF and margin, EPS, SBC, issuance, repurchases and dividends. Show quarterly QoQ/YoY
+  for revenue/FCF/EPS and annual start/end, 1/3/5/10-year growth and full-span CAGR.
+  Reconcile four quarters to FY at filing precision. Reconstruct cumulative flows only.
+  Use issuer Q4 EPS and basic/diluted denominators, never subtract EPS. Flag all estimates.
+- Balance: assets, book equity, book/share, cash equivalents, current and long investments,
+  both liquidity totals, funded and net debt, lease exposure. Distinguish unavailable vs zero.
+- Ownership: period-end or clearly dated cover shares by class, reported float shares only,
+  weighted basic/diluted shares, absolute and relative QoQ/YoY changes, cumulative dilution
+  (1 - first/current). Price date, close, market cap, EV, P/E, P/S, P/B and FCF yield for
+  annual and trailing quarterly periods; historical splits, currency and ADS conversions.
+- Operations: product/segment amounts, mix, YoY and percentage-point changes, technology,
+  costs, competition, financing commitments, governance, monitoring thresholds and impact
+  of misses. Use relevant KPIs (e.g. customer concentration, regional DAUq and ARPU).
+- Three distinct scenarios x ten individual years. Disclose anchor, two-stage growth,
+  margins, diluted shares, EPS, net income, capex, CFO, FCF, SBC, economic cash, dividends
+  and funding. Separate cash and earnings exits. Do not charge dilution twice. Include
+  5/10-year growth checkpoints, DCF, PV split, terminal weight, upside, exit multiples,
+  price CAGR, total returns, shareholder IRR, reverse DCF, growth gap, EPS and EPS CAGR
+  required at cost of equity and 15%, bear/bull reward-risk, 5x3 sensitivity. No invented
+  probabilities. Document sector substitutions, e.g. distributable bank profits.
+- Provide filing dates, source URLs, XBRL field provenance, per-field coverage and
+  bilingual CSV/JSON links. Single-series bars, multi-series lines, sparse axis labels,
+  collapsible long tables with mobile reflow. Test 390, 768 and 1440 px, both languages.
+
+### Incremental workflow (peer reports)
+
+1. Keep the committed compressed SEC, share and quote baselines under
+   `scripts/data/peer-filings/`, normalized histories and evidence. Git preserves each
+   previous edition. Do not use temporary directories as the only copy. Never send the
+   full raw archive to the model; review changed fields and exceptions only.
+2. Check accession, form, filing date, split and primary document against EDGAR.
+   Run `python -B scripts/peer_increment.py TICKER ACCESSION PRIMARY.htm YYYY-MM-DD`
+   once per new report, oldest first. Uses the filing's extracted XML and only missing
+   market dates. A cached accession should require no download. Review amendments,
+   multi-class shares, restatements, foreign forms and split changes separately; never
+   silently fold them into ordinary updates. Archive the earnings release overrides in
+   `scripts/data/peer-filings/reported.json` with source URL.
+3. Run `python -B scripts/refresh-peer.py TICKER` offline. It must not change other issuers.
+   Compare period/field coverage to the previous version, inspect the small diff, update
+   the dated guidance, industry KPIs and scenario inputs separately. Preserve all raw files.
+4. Run `npm run build` then `node scripts/test-peer-reports.mjs`. Add each new ticker to the
+   route matrix and period floors before publication. Verify archive replay, quarter sums,
+   market caps, every forecast identity, IRR/hurdle math, CSV/JSON and the visible bilingual
+   tables. Increase floors when periods are added. Record unresolved exceptions in the PR.
+   Use the corresponding issuer adapters and equivalent checks for other page families.
+
 This is the standard Hobite workflow for building a complete fundamental research hub for a public company.
 
 ## Objective
