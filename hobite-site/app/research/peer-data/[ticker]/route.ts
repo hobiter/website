@@ -1,6 +1,7 @@
 import { history, forecast, type Company } from "../../_peers/complete";
 import data from "../../_peers/data.json";
 import { profiles } from "../../_peers/profiles";
+import { annualOperatingRows } from "../../_peers/annualOperations";
 export async function GET(
   req: Request,
   { params }: { params: Promise<{ ticker: string }> },
@@ -11,7 +12,26 @@ export async function GET(
   const t = ticker as Company,
     annual = history(t, true),
     quarterly = history(t, false);
-  const csv = new URL(req.url).searchParams.get("format") === "csv";
+  const format = new URL(req.url).searchParams.get("format");
+  if (format === "annual-operations-csv") {
+    const rows = annualOperatingRows(t);
+    const escape = (v: unknown) =>
+      '"' + String(v ?? "").replaceAll('"', '""') + '"';
+    return new Response(
+      [
+        Object.keys(rows[0]).join(","),
+        ...rows.map((r) => Object.values(r).map(escape).join(",")),
+      ].join("\r\n"),
+      {
+        headers: {
+          "Content-Type": "text/csv; charset=utf-8",
+          "Content-Disposition":
+            'attachment; filename="' + t + '-annual-operations.csv"',
+        },
+      },
+    );
+  }
+  const csv = format === "csv";
   const headers = {
     "Content-Disposition":
       'attachment; filename="' + t + (csv ? ".csv" : ".json") + '"',
@@ -21,9 +41,11 @@ export async function GET(
       {
         ...data[t],
         years: annual,
+        annualOperatingMetrics: annualOperatingRows(t),
         quarters: quarterly,
         profile: profiles[t],
-        evidenceSchema: "Period end → tag family:duration bucket (days, 0 = instant) → [actual tag, accession, start, filed, raw value]. Q4 overrides use row.release.",
+        evidenceSchema:
+          "Period end → tag family:duration bucket (days, 0 = instant) → [actual tag, accession, start, filed, raw value]. Q4 overrides use row.release.",
         evidence: (await import(`../../_peers/evidence/${t}.json`)).default,
         scenarios: [-1, 0, 1].map((s) => forecast(t, s, 10)),
       },

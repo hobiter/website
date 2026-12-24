@@ -30,6 +30,15 @@ try {
         const csv=await (await fetch(endpoint+'?format=csv')).text()
         assert.equal(csv.trim().split(/\r?\n/).length,d.years.length+d.quarters.length+1)
         assert.equal(bundle.scenarios.length,3)
+        assert(bundle.annualOperatingMetrics.some(r=>r.value!==null),t+" annual operating metrics")
+        for(const row of bundle.annualOperatingMetrics)assert(row.source&&row.basis&&row.basisZh)
+        const ops=await (await fetch(endpoint+'?format=annual-operations-csv')).text()
+        assert.equal(ops.trim().split(/\r?\n/).length,bundle.annualOperatingMetrics.length+1)
+        if(t==='RDDT'){
+          const get=id=>bundle.annualOperatingMetrics.find(r=>r.period==='2025'&&r.id===id).value
+          assert(Math.abs(get('global_dau')-114)<.1)
+          assert(Math.abs(get('global_dau')*get('global_arpu')-get('global_sales'))<.001)
+        }
         for(const series of [bundle.years,bundle.quarters]){
           for(const row of series){
             for(const key of 'rev gross op net netMargin cfo cap fcf eps basic dil shares float buy div issuance sbc assets book debt current long liquid lease netDebt price market pe pb ps ev yield dilution source filed'.split(' '))assert(Object.hasOwn(row,key),t+' '+key)
@@ -64,6 +73,8 @@ try {
         assert.equal(await root.locator('#deep-valuation table').first().locator('tbody tr').count(),30)
         assert.equal(await root.locator('#filing-inventory a[href*="peer-data"]').count(),2)
         assert.equal(await root.locator('[data-history]').count(),2)
+        assert.equal(await root.locator('#annual-operating-metrics table').count(),1)
+        assert(await root.locator('#annual-operating-metrics [data-chart-type=bar]').count()>0)
         await root.locator('details').evaluateAll(ds=>ds.forEach(d=>d.open=true))
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),t+width+lang)
       }

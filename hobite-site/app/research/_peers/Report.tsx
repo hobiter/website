@@ -1,4 +1,5 @@
 import { Complete } from "./ResearchDetails";
+import { AnnualOperatingView } from "./AnnualOperatingView";
 import data from "./data.json";
 import { profiles } from "./profiles";
 import { model, implied, type Name, type Period } from "./model";
@@ -262,6 +263,7 @@ export default function Report({
       <Complete t={t} zh={zh} part="quarter" />
       {history(a, true)}
       <Complete t={t} zh={zh} part="annual" />
+      <AnnualOperatingView ticker={t} zh={zh} />
       {title(l("Company guidance", "公司指引"))}
       <a className="block underline" href={p[3]}>
         {p[zh ? 6 : 5]}
