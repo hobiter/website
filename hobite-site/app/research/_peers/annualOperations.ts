@@ -93,13 +93,128 @@ const redditAnnual = [
 });
 
 export const annualOperations: Record<Company, Series> = {
+  ADBE: {
+    periods: ["FY2026"],
+    sources: [
+      "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+    ],
+    metrics: [
+      m("arr", "Ending recurring revenue", "期末 ARR", "USD B", [28.1], end),
+      m(
+        "ai_first",
+        "AI-first revenue (disclosed lower bound)",
+        "AI-first 收入（披露下限）",
+        "USD M",
+        [450],
+      ),
+      m("shares_repur", "Shares repurchased", "回购股数", "M", [34.2]),
+    ],
+  },
+  AAOI: {
+    periods: ["2024", "2025", "2026 target", "2027 target"],
+    sources: [
+      "https://www.sec.gov/Archives/edgar/data/1158114/000168316826008351/aaoi_ex9901.htm",
+      "https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm",
+    ],
+    metrics: [
+      m("datacenter", "Data center sales", "数据中心收入", "USD M", [
+        148.525,
+        195.651,
+        null,
+        null,
+      ]),
+      m("catv", "CATV sales", "有线电视业务收入", "USD M", [
+        87.713,
+        245.124,
+        null,
+        null,
+      ]),
+      m("concentration", "Digicomm share of sales", "Digicomm 收入占比", "%", [
+        34.1,
+        53.1,
+        null,
+        null,
+      ]),
+      m(
+        "capacity",
+        "Year-end installed capacity target (lower bound)",
+        "年末装机产能目标（下限）",
+        "M units/month",
+        [null, null, 0.5, 1],
+        ["Company target; not actual shipments", "公司目标，非实际出货"],
+      ),
+    ],
+  },
+  AGNC: {
+    periods: ["2023", "2024", "2025"],
+    sources: [
+      "https://investors.agnc.com/news-releases/news-release-details/agnc-investment-corp-announces-fourth-quarter-2023-financial",
+      "https://agnc.com/2025-letter-to-stockholders/",
+      "https://investors.agnc.com/news-releases/news-release-details/agnc-investment-corp-announces-fourth-quarter-2025-financial",
+    ],
+    metrics: [
+      m(
+        "dividend",
+        "Common dividends per share",
+        "每股普通股股息",
+        "USD",
+        [1.44, 1.44, 1.44],
+      ),
+      m(
+        "return",
+        "Economic return on tangible common equity",
+        "有形普通股权益经济回报率",
+        "%",
+        [3, null, 22.7],
+      ),
+      m(
+        "tbv",
+        "Tangible book per common share",
+        "每股普通股有形账面价值",
+        "USD",
+        [null, 8.41, 8.88],
+        end,
+      ),
+    ],
+  },
+  ARE: {
+    periods: ["2026 guidance", "2027 guidance"],
+    sources: [
+      "https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/ex991-2026investordaydec.htm",
+    ],
+    metrics: [
+      m(
+        "affo_guide",
+        "Adjusted FFO per diluted share guidance midpoint",
+        "每股摊薄调整后 FFO 指引中点",
+        "USD",
+        [6.4, 4.75],
+        ["Company target", "公司指引"],
+      ),
+      m(
+        "occupancy",
+        "Year-end operating occupancy guidance midpoint",
+        "年末经营入住率指引中点",
+        "%",
+        [null, 85],
+        ["Company target", "公司指引"],
+      ),
+    ],
+  },
   CRDO: {
     periods: ["FY2024", "FY2025", "FY2026"],
     sources: [
       "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm",
     ],
     metrics: [
-      m("purchase_commitments", "Unconditional purchase commitments", "无条件采购承诺", "USD M", [null,null,359.954], end),
+      m(
+        "purchase_commitments",
+        "Unconditional purchase commitments",
+        "无条件采购承诺",
+        "USD M",
+        [null, null, 359.954],
+        end,
+      ),
       m(
         "receivables",
         "Accounts receivable",
@@ -210,7 +325,13 @@ export const annualOperations: Record<Company, Series> = {
         ),
       ]),
       ...redditAnnual,
-      m("ad_sales", "Advertising revenue (rounded)", "广告收入（约数）", "USD B", [null, 2.1]),
+      m(
+        "ad_sales",
+        "Advertising revenue (rounded)",
+        "广告收入（约数）",
+        "USD B",
+        [null, 2.1],
+      ),
       m("adj_ebitda", "Adjusted EBITDA", "调整后 EBITDA", "USD M", [298, 845]),
       m(
         "fully_diluted",

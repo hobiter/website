@@ -11,10 +11,10 @@ const num=(n:number|null|undefined,d=2)=>n==null||!Number.isFinite(n)?'—':n.to
 const pct=(n:number|null|undefined)=>n==null||!Number.isFinite(n)?'—':`${(n*100).toFixed(1)}%`;
 const colors=['#d45c60','#168b78','#6475c5'];
 type Copy=readonly [string,string];
-export function Plot({title,labels,series,format=num}:{title:string;labels:string[];series:{label:string;color:string;values:(number|null)[]}[];format?:(n:number|null)=>string}){
+export function Plot({title,labels,series,format=num,mode}:{title:string;labels:string[];series:{label:string;color:string;values:(number|null)[]}[];format?:(n:number|null)=>string;mode?:"line"}){
  const all=series.flatMap(s=>s.values.filter((x):x is number=>x!=null&&Number.isFinite(x)));
  const min=Math.min(0,...all),max=Math.max(0,...all),lo=min===max?min-1:min,hi=min===max?max+1:max;
- const bars=series.length===1,w=560,h=225,left=66,right=w-20;
+ const bars=mode!=="line"&&series.length===1,w=560,h=225,left=66,right=w-20;
  const slot=(right-left)/Math.max(1,labels.length),barWidth=Math.min(42,slot*.72);
  const x=(i:number)=>bars?left+(i+.5)*slot:left+i*(right-left)/Math.max(1,labels.length-1);
  const y=(v:number)=>175-(v-lo)/(hi-lo)*145;

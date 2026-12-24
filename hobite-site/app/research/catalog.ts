@@ -1,6 +1,14 @@
 import { reports as semiconductorReports } from "./_semiconductor-fundamentals/data";
 
 const REPORTS = [
+  {"title":"Adobe (ADBE) Fundamental Analysis","href":"/research/adobe-complete-fundamental-analysis","description":"Financial history, company guidance, five-year share price and 5- and 10-year valuation scenarios."},
+  {"title":"Adobe (ADBE) 基本面研究","href":"/research/adobe-complete-fundamental-analysis/zh","description":"历史财报、公司指引、五年股价与五年及十年估值情景。"},
+  {"title":"Applied Optoelectronics (AAOI) Fundamental Analysis","href":"/research/applied-optoelectronics-complete-fundamental-analysis","description":"Financial history, company guidance, five-year share price and 5- and 10-year valuation scenarios."},
+  {"title":"Applied Optoelectronics (AAOI) 基本面研究","href":"/research/applied-optoelectronics-complete-fundamental-analysis/zh","description":"历史财报、公司指引、五年股价与五年及十年估值情景。"},
+  {"title":"AGNC Investment (AGNC) Fundamental Analysis","href":"/research/agnc-investment-complete-fundamental-analysis","description":"Financial history, company guidance, five-year share price and 5- and 10-year valuation scenarios."},
+  {"title":"AGNC Investment (AGNC) 基本面研究","href":"/research/agnc-investment-complete-fundamental-analysis/zh","description":"历史财报、公司指引、五年股价与五年及十年估值情景。"},
+  {"title":"Alexandria Real Estate Equities (ARE) Fundamental Analysis","href":"/research/alexandria-real-estate-complete-fundamental-analysis","description":"Financial history, company guidance, five-year share price and 5- and 10-year valuation scenarios."},
+  {"title":"Alexandria Real Estate Equities (ARE) 基本面研究","href":"/research/alexandria-real-estate-complete-fundamental-analysis/zh","description":"历史财报、公司指引、五年股价与五年及十年估值情景。"},
   {title:"Credo Technology (CRDO) Fundamental Analysis", description:"Active cables, working capital, dilution and the return hurdle versus NVIDIA.",href:"/research/credo-complete-fundamental-analysis"},
   {title:"Credo（CRDO）基本面研究",description:"有源铜缆、营运资金、股权稀释与跑赢英伟达所需的现金利润率。",href:"/research/credo-complete-fundamental-analysis/zh"},
   {title:"Reddit (RDDT) Fundamental Analysis",description:"Audience growth, US and international ARPU, advertising economics and dilution.",href:"/research/rddt-deep-fundamental-analysis"},

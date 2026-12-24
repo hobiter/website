@@ -1,4 +1,8 @@
 export const profiles = {
+  ADBE:["adobe","Adobe","Adobe","https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",[8,6,31,15,-2],"","","","","",""],
+  AAOI:["applied-optoelectronics","Applied Optoelectronics","Applied Optoelectronics","https://www.sec.gov/Archives/edgar/data/1158114/000168316826008351/aaoi_ex9901.htm",[22,8,8,16,4],"","","","","",""],
+  AGNC:["agnc-investment","AGNC Investment","AGNC Investment","https://investors.agnc.com/news-releases/news-release-details/agnc-investment-corp-announces-third-quarter-2026-financial",[0,1,0,1,0],"","","","","",""],
+  ARE:["alexandria-real-estate","Alexandria Real Estate Equities","Alexandria Real Estate Equities","https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/ex991-2026investordaydec.htm",[2,4,0,10,0],"","","","","",""],
   CRDO: [
     "credo","Credo Technology","Credo",
     "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",

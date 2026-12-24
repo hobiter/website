@@ -53,6 +53,7 @@ export function history(t: Company, annual: boolean) {
 }
 // Independent earnings exits; retain the original cash-multiple model for comparison.
 const assumptions = {
+  ADBE: [.28,.07,15], AAOI:[.1,.035,16], AGNC:[0,0,1], ARE:[0,0,10],
   CRDO: [0.24, 0.06, 26],
   RDDT: [0.28, 0.08, 24],
   MU: [0.24, 0.01, 13],

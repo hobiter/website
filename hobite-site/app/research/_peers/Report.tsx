@@ -1,5 +1,6 @@
 import { Complete } from "./ResearchDetails";
 import { AnnualOperatingView } from "./AnnualOperatingView";
+import { PriceHistory } from "./PriceHistory";
 import data from "./data.json";
 import { profiles } from "./profiles";
 import { model, implied, type Name, type Period } from "./model";
@@ -249,6 +250,7 @@ export default function Report({
         ))}
       </dl>
       <Complete t={t} zh={zh} part="snapshot" />
+      <PriceHistory ticker={t} zh={zh} />
       <p className="text-sm">
         {l(
           "USD millions except per share; shares in millions. Market cap uses",
