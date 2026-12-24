@@ -1,6 +1,14 @@
 import { reports as semiconductorReports } from "./_semiconductor-fundamentals/data";
 
 const REPORTS = [
+  {"title":"Robinhood (HOOD) Complete Fundamental Analysis","description":"Of $1,424m in net revenue, transactions brought in $867m.","href":"/research/robinhood-complete-fundamental-analysis"},
+  {"title":"Robinhood (HOOD) 完整基本面研究","description":"14.24 亿美元净收入中，交易贡献 8.67 亿。","href":"/research/robinhood-complete-fundamental-analysis/zh"},
+  {"title":"Sandisk (SNDK) Complete Fundamental Analysis","description":"Datacenter sales rose from $2,977m to $4,802m sequentially.","href":"/research/sandisk-complete-fundamental-analysis"},
+  {"title":"闪迪 (SNDK) 完整基本面研究","description":"数据中心收入从上季 29.77 亿升到 48.02 亿美元，贡献全公司收入增量的 88%。","href":"/research/sandisk-complete-fundamental-analysis/zh"},
+  {"title":"Vertiv (VRT) Complete Fundamental Analysis","description":"Organic orders more than doubled while sales rose 61%.","href":"/research/vertiv-complete-fundamental-analysis"},
+  {"title":"维谛技术 (VRT) 完整基本面研究","description":"有机订单同比翻倍以上，收入增长 61%。","href":"/research/vertiv-complete-fundamental-analysis/zh"},
+  {"title":"Marvell (MRVL) Complete Fundamental Analysis","description":"Datacenter revenue grew 75% against 52% overall.","href":"/research/marvell-complete-fundamental-analysis"},
+  {"title":"迈威尔 (MRVL) 完整基本面研究","description":"数据中心收入同比增长 75%，全公司增长 52%。","href":"/research/marvell-complete-fundamental-analysis/zh"},
   {title:"Uber (UBER) Complete Fundamental Analysis",description:"Latest earnings, annual and quarterly balance sheets, reverse DCF, investment returns and risk.",href:"/research/uber-complete-fundamental-analysis"},
   {title:"优步（UBER）完整基本面研究",description:"最新财报、年度及季度资产负债表、反向DCF、投资回报与风险。",href:"/research/uber-complete-fundamental-analysis/zh"},
   {title:"CoreWeave (CRWV) Complete Fundamental Analysis",description:"Latest earnings, annual and quarterly balance sheets, reverse DCF, investment returns and risk.",href:"/research/coreweave-complete-fundamental-analysis"},

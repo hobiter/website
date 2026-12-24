@@ -1,0 +1,462 @@
+import data from "./data.json";
+import { profiles } from "./profiles";
+import { model, implied, type Name, type Period } from "./model";
+import { ResearchTable as Table } from "../_chip-trends/ResearchTable";
+import { Plot } from "../_chip-trends/DeepResearch";
+
+const num = (v?: number | null) =>
+  v == null || !Number.isFinite(v)
+    ? "—"
+    : v.toLocaleString("en-US", { maximumFractionDigits: 3 });
+const pct = (v?: number | null) =>
+  v == null || !Number.isFinite(v) ? "—" : (100 * v).toFixed(1) + "%";
+const url = (t: Name, zh: boolean) =>
+  "/research/" +
+  profiles[t][0] +
+  "-complete-fundamental-analysis" +
+  (zh ? "/zh" : "");
+const peers: Name[] = ["NVDA", "MU", "SNDK", "VRT", "MRVL"];
+export default function Report({
+  ticker: t,
+  zh,
+}: {
+  ticker: Exclude<Name, "NVDA">;
+  zh: boolean;
+}) {
+  const l = (en: string, cn: string) => (zh ? cn : en);
+  const d = data[t],
+    p = profiles[t],
+    m = model(t),
+    cap = d.price * d.shares;
+  const q: Period[] = d.quarters,
+    a: Period[] = d.years;
+  const last = q[q.length - 1];
+  const title = (s: string) => <h2 className="pt-5 text-xl font-bold">{s}</h2>;
+  const bar = (
+    title: string,
+    rows: Period[],
+    key: "rev" | "eps" | "fcf" | "dil" | "book",
+  ) => (
+    <Plot
+      key={key}
+      title={title}
+      labels={rows.map((r) => r.label)}
+      series={[
+        {
+          label:
+            key === "eps"
+              ? "USD"
+              : key === "dil"
+                ? l("Million shares", "百万股")
+                : "USD M",
+          values: rows.map((r) => r[key]),
+          color: "#178877",
+        },
+      ]}
+      format={(v) => num(v == null ? null : +v.toFixed(2))}
+    />
+  );
+  const period = (r: Period) => (
+    <a className="underline" href={r.source}>
+      {r.label}
+    </a>
+  );
+  const history = (rows: Period[], annual: boolean) => {
+    const name = annual ? l("Annual", "年度") : l("Quarterly", "季度");
+    const first = rows[0],
+      end = rows[rows.length - 1],
+      n = (rows.length - 1) / (annual ? 1 : 4);
+    const metrics = ["rev", "fcf", "eps"] as const;
+    const labels = {
+      rev: l("Revenue", "收入"),
+      fcf: l("Free cash flow", "自由现金流"),
+      eps: "EPS",
+    };
+    return (
+      <section className="space-y-4">
+        {title(name + l(" results", "财报"))}
+        <div className="grid gap-4 lg:grid-cols-3">
+          {metrics.map((k) => bar(labels[k], rows, k))}
+        </div>
+        <Table
+          title={first.label + " → " + end.label}
+          heads={[name, l("Start", "起点"), l("End", "终点"), "CAGR"]}
+          rows={metrics.map((k) => {
+            const x = first[k],
+              y = end[k];
+            return [
+              labels[k],
+              num(x),
+              num(y),
+              pct(x && x > 0 && y && y > 0 ? (y / x) ** (1 / n) - 1 : null),
+            ];
+          })}
+        />
+        <Table
+          title={name + l(" results and growth", "财务与增速")}
+          heads={[
+            "FY",
+            labels.rev,
+            "YoY",
+            l("Gross %", "毛利率"),
+            l("Op %", "营业利润率"),
+            l("Net", "净利润"),
+            "EPS",
+            "YoY EPS",
+            "R&D",
+            "CFO",
+            "Capex",
+            "FCF",
+            "YoY FCF",
+            "FCF %",
+          ]}
+          rows={rows
+            .map((r, i) => {
+              const prev = rows[i - (annual ? 1 : 4)];
+              const change = (k: (typeof metrics)[number]) => {
+                const x = prev?.[k],
+                  y = r[k];
+                return pct(x && x > 0 && y != null ? y / x - 1 : null);
+              };
+              return [
+                period(r),
+                num(r.rev),
+                change("rev"),
+                pct(r.gross == null ? null : r.gross / r.rev),
+                pct(r.op == null ? null : r.op / r.rev),
+                num(r.net),
+                num(r.eps),
+                change("eps"),
+                num(r.rd),
+                num(r.cfo),
+                num(r.cap),
+                num(r.fcf),
+                change("fcf"),
+                pct(r.fcf == null ? null : r.fcf / r.rev),
+              ];
+            })
+            .reverse()}
+        />
+      </section>
+    );
+  };
+  const balance = (rows: Period[], name: string) => (
+    <section className="space-y-3">
+      {title(name)}
+      <div className="grid gap-5 md:grid-cols-2">
+        {bar(l("Book value", "账面权益"), rows, "book")}
+        {bar(l("Diluted average", "摊薄加权平均股数"), rows, "dil")}
+      </div>
+      <Table
+        title={name}
+        heads={[
+          "FY",
+          l("Assets", "资产"),
+          l("Book", "权益"),
+          l("Debt", "债务"),
+          l("Cash", "现金及等价物"),
+          l("Cash + securities", "现金及证券"),
+          l("Book/share¹", "每股权益¹"),
+          l("Close", "收盘价"),
+          "P/B¹",
+        ]}
+        rows={rows
+          .map((r) => {
+            const bv = r.book && r.shares ? r.book / r.shares : null;
+            return [
+              period(r),
+              num(r.assets),
+              num(r.book),
+              num(r.debt),
+              num(r.cash),
+              num(r.liquid),
+              num(bv),
+              num(r.price),
+              num(r.price && bv && bv > 0 ? r.price / bv : null),
+            ];
+          })
+          .reverse()}
+      />
+    </section>
+  );
+  const ownership = (rows: Period[], name: string) => (
+    <Table
+      title={name}
+      heads={[
+        "FY",
+        l("Outstanding¹", "在外股数¹"),
+        "YoY",
+        l("Basic avg", "基本均股"),
+        l("Diluted avg", "摊薄均股"),
+        "SBC",
+        l("Buybacks", "回购"),
+        l("Dividends", "股息"),
+      ]}
+      rows={rows
+        .map((r, i) => {
+          const prev = rows[i - (rows === a ? 1 : 4)]?.shares;
+          return [
+            period(r),
+            num(r.shares),
+            pct(prev && r.shares ? r.shares / prev - 1 : null),
+            num(r.basic),
+            num(r.dil),
+            num(r.sbc),
+            num(r.buy),
+            num(r.div),
+          ];
+        })
+        .reverse()}
+    />
+  );
+  const scenarios = [-1, 0, 1].map((s) => model(t, s));
+  const cases = zh ? ["低", "中", "高"] : ["Low", "Base", "High"];
+  return (
+    <article
+      lang={zh ? "zh-CN" : "en"}
+      className="chip-research-layout mx-auto max-w-6xl space-y-5 px-4 py-10 leading-7 text-zinc-900 dark:text-zinc-100"
+    >
+      <nav className="flex justify-between text-sm underline">
+        <a href="/research">{l("Research", "研究库")}</a>
+        <a href={url(t, !zh)}>{zh ? "English" : "中文"}</a>
+      </nav>
+      <header className="space-y-3 border-b pb-6">
+        <div className="text-sm font-semibold text-teal-700 dark:text-teal-300">
+          HOBITE / {t} · FY{last.label} · {d.date}
+        </div>
+        <h1 className="text-3xl font-bold">
+          {p[zh ? 2 : 1]} ({t}) {l("Fundamental Analysis", "基本面研究")}
+        </h1>
+        <p>{p[zh ? 8 : 7]}</p>
+      </header>
+      <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+        {[
+          [l("Close", "收盘价"), "$" + num(d.price)],
+          [l("Market cap ($bn)", "市值（十亿美元）"), num(cap / 1000)],
+          ["P/S TTM", num(cap / m.sales)],
+          ["P/E TTM", num(cap / m.net)],
+        ].map(([k, v]) => (
+          <div key={k}>
+            <dt className="text-xs">{k}</dt>
+            <dd className="text-xl font-bold">{v}</dd>
+          </div>
+        ))}
+      </dl>
+      <p className="text-sm">
+        {l(
+          "USD millions except per share; shares in millions. Market cap uses",
+          "金额为百万美元，每股数据除外；股数为百万股。市值采用",
+        )}{" "}
+        {num(d.shares)} × ${num(d.price)} ({l("share reference", "股数参考日")}{" "}
+        {d.asof}).{" "}
+        {l("TTM sales / earnings / FCF", "近四季收入 / 净利润 / 自由现金流")}{" "}
+        {num(m.sales)} / {num(m.net)} / {num(m.fcf)}.
+      </p>
+      {history(q, false)}
+      {history(a, true)}
+      {title(l("Company guidance", "公司指引"))}
+      <a className="block underline" href={p[3]}>
+        {p[zh ? 6 : 5]}
+      </a>
+      {balance(q, l("Quarterly balance sheet", "季度资产负债表"))}
+      {balance(a, l("Annual balance sheet", "年度资产负债表"))}
+      {title(l("Operating economics", "经营与现金流"))}
+      <p>{p[zh ? 10 : 9]}</p>
+      {title(l("Ownership and capital returns", "股权与资本回报"))}
+      {ownership(q, l("Quarterly shares", "季度股数"))}
+      {ownership(a, l("Annual shares", "年度股数"))}
+      <p className="text-sm">
+        {l(
+          "¹ Outstanding, not free float. HOOD (A+B) and MRVL use filing cover counts near each period end. Other issuers use balance dates. EPS uses diluted averages. Historical prices are period-end closes, not prices on filing dates.",
+          "¹ 在外股数不等于自由流通股。HOOD（A+B）和 MRVL 取各期申报封面股数，其余取资产负债表日。EPS 用摊薄均股。历史价格为财期末收盘价，并非公告日价格。",
+        )}
+      </p>
+      {title(
+        l(
+          "Five and ten years · model assumptions",
+          "五年和十年预测 · 模型假设",
+        ),
+      )}
+      <p>
+        {l(
+          "Start with trailing sales. Cash margin moves from",
+          "从近四季收入起算。现金利润率从",
+        )}{" "}
+        {pct(m.start)}{" "}
+        {l(
+          "to the scenario margin over three years. Annual share change:",
+          "用三年线性过渡到情景值。股数每年变化",
+        )}{" "}
+        {pct(p[4][4] / 100)}.{" "}
+        {t === "HOOD"
+          ? l(
+              "Starting distributable profit = 75% of net income.",
+              "起点取净利润的 75% 作为可分配利润。",
+            )
+          : l(
+              "Starting cash = CFO less gross cash capex.",
+              "起点为经营现金流扣除现金资本支出。",
+            )}
+      </p>
+      <Plot
+        title={l("Cash per share · USD", "每股现金流 · 美元")}
+        labels={m.path.map((r) => "Y" + r.year)}
+        series={scenarios.map((s, i) => ({
+          label: cases[i],
+          values: s.path.map((r) => r.per),
+          color: ["#d45c60", "#168b78", "#6475c5"][i],
+        }))}
+      />
+      <Table
+        title={l(
+          "Price return scenarios · no dividends",
+          "股价回报情景 · 不含股息",
+        )}
+        heads={[
+          l("Case", "情景"),
+          "CAGR 1–5",
+          "CAGR 6–10",
+          l("Margin", "现金率"),
+          l("Exit ×", "退出倍数"),
+          "Y5 $",
+          "CAGR 5Y",
+          "Y10 $",
+          "CAGR 10Y",
+          "DCF $",
+        ]}
+        rows={scenarios.map((s, i) => [
+          cases[i],
+          pct(s.growth),
+          pct((p[4][1] + (i - 1) * 2) / 100),
+          pct(s.normal),
+          s.exit,
+          num(s.path[4].price),
+          pct(s.path[4].cagr),
+          num(s.path[9].price),
+          pct(s.path[9].cagr),
+          num(s.pv),
+        ])}
+      />
+      <Table
+        title={l("Base case · annual bridge", "基准逐年预测")}
+        heads={[
+          "Y",
+          l("Revenue", "收入"),
+          l("Margin", "现金率"),
+          l("Cash flow", "现金流"),
+          l("Shares", "股数"),
+          "$/" + l("share", "股"),
+          l("Exit price", "退出价"),
+        ]}
+        rows={m.path.map((r) => [
+          r.year,
+          num(r.revenue),
+          pct(r.m),
+          num(r.cash),
+          num(r.shares),
+          num(r.per),
+          num(r.price),
+        ])}
+      />
+      <p>
+        {l(
+          "Equity DCF discounts ten annual per-share cash proxies plus a 2.5% perpetuity. No separate cash or debt adjustment. At 10%, terminal value contributes",
+          "股权 DCF 折现十年每股现金流，永续增速 2.5%，不另加现金或扣债务。折现率 10% 时终值占",
+        )}{" "}
+        {pct(m.terminal / m.pv)}.{" "}
+        {l(
+          "First five years’ sales CAGR required at the close, holding other base inputs fixed:",
+          "其余假设不变，收盘价隐含前五年收入复合增速为",
+        )}{" "}
+        {pct(implied(t))}.
+      </p>
+      <Table
+        title={l("DCF per share · discount rate", "每股 DCF · 折现率敏感性")}
+        heads={["%", ...cases]}
+        rows={[0.09, 0.1, 0.11].map((r) => [
+          pct(r),
+          ...[-1, 0, 1].map((s) => num(model(t, s, r).pv)),
+        ])}
+      />
+      {t !== "HOOD" && (
+        <section className="space-y-4">
+          {title(l("Return hurdle versus NVIDIA", "跑赢英伟达的条件"))}
+          <p>{l(
+            "All four trail NVIDIA in the base case. Vertiv comes closest. The memory comparison turns on margins: the model assumes a reversal of recent pricing gains. Holding today's trailing cash margin through year five instead gives the alternative below, with no change to sales growth or the exit multiple.",
+            "基准情景下，四家公司都落后于英伟达，维谛最接近。美光和闪迪的差距主要来自模型假设存储涨价效应回落。下表把近四季现金利润率维持到第五年，收入增速和退出倍数保持不变。"
+          )}</p>
+          <Table title={l("Margin sensitivity · year five","第五年利润率敏感性")}
+            heads={["Ticker",l("TTM margin","近四季现金率"),l("Base CAGR","基准年化"),l("Flat margin CAGR","现金率不变时年化")]}
+            rows={peers.map(k=>{
+              const b=model(k),r=b.path[4]
+              return [k,pct(b.start),pct(r.cagr),pct((r.price*b.start/b.normal/data[k].price)**.2-1)]
+            })}/>
+          <p>
+            {l(
+              "Same closing date. Last column: year-five cash margin needed to match NVIDIA’s base price return at each company’s own exit multiple. Growth, dilution and multiples are assumptions, not consensus.",
+              "采用同一天收盘价。末列为按各自退出倍数追平英伟达基准回报所需的第五年现金利润率。增速、稀释率与倍数均为模型假设，不代表市场共识。",
+            )}
+          </p>
+          <Table
+            title={l("Base comparison", "基准对照")}
+            heads={[
+              "Ticker",
+              "USD",
+              "CAGR 1–5",
+              "CAGR 6–10",
+              l("Shares Δ", "股数年变动"),
+              l("Margin", "现金率"),
+              "×",
+              "5Y CAGR",
+              "10Y CAGR",
+              l("Required", "所需现金率"),
+            ]}
+            rows={peers.map((k) => {
+              const b = model(k),
+                r = b.path[4];
+              return [
+                <a key={k} href={url(k, zh)} className="underline">
+                  {k}
+                </a>,
+                num(data[k].price),
+                pct(b.growth),
+                pct(profiles[k][4][1] / 100),
+                pct(profiles[k][4][4] / 100),
+                pct(b.normal),
+                b.exit,
+                pct(r.cagr),
+                pct(b.path[9].cagr),
+                pct(
+                  (b.normal *
+                    data[k].price *
+                    (1 + model("NVDA").path[4].cagr) ** 5) /
+                    r.price,
+                ),
+              ];
+            })}
+          />
+          <a className="underline" href={profiles.NVDA[3]}>
+            NVIDIA FY27 Q3
+          </a>
+        </section>
+      )}
+      {title(l("Sources and limits", "来源和口径"))}
+      <p className="text-sm">
+        {l(
+          "Fiscal labels link to SEC filings. History begins with available filings under this issuer. Missing values are not zeros. Q4 flows use annual less nine months where needed; Q4 EPS may use net income over estimated diluted shares. Securities include identified marketable holdings only. Debt excludes operating leases. No growth rate on nonpositive bases.",
+          "点击财期查看 SEC 文件。历史从当前申报主体可取期间开始，缺项不等于零。第四季度流量缺失时用全年减前三季，EPS 缺失时按净利润和估算摊薄均股计算。证券只计已识别的可交易投资。债务不含经营租赁。基数非正不计算增速。",
+        )}
+      </p>
+      <div className="flex flex-wrap gap-4 text-sm underline">
+        {(t === "HOOD" ? [t] : peers).map((k) => (
+          <a
+            key={k}
+            href={"https://finance.yahoo.com/quote/" + k + "/history/"}
+          >
+            {k} · Yahoo Finance
+          </a>
+        ))}
+      </div>
+    </article>
+  );
+}
