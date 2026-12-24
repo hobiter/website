@@ -79,8 +79,8 @@ export function Complete({
         {fn(rows, i ? l("Annual · ", "年度 · ") : l("Quarterly · ", "季度 · "))}
       </section>
     ));
-  const base = forecast(t, 0, 5);
-  if (part === "snapshot")
+  if (part === "snapshot") {
+    const base = forecast(t, 0, 5);
     return (
       <Table
         title={l("Price and ownership", "市价和股权")}
@@ -112,6 +112,7 @@ export function Complete({
         ]}
       />
     );
+  }
   if (part === "annual" || part === "quarter") {
     const annual = part === "annual",
       r = annual ? a : q;
@@ -270,6 +271,9 @@ export function Complete({
           title={name + l("Debt and liquidity", "负债与流动性")}
           heads={[
             "FY",
+            l("Assets", "总资产"),
+            l("Book equity", "账面权益"),
+            l("Book/share", "每股账面权益"),
             l("Cash", "现金"),
             l("Short investments", "短期投资"),
             l("Long investments", "长期投资"),
@@ -283,6 +287,9 @@ export function Complete({
             .map((x) => [
               x.label,
               ...[
+                x.assets,
+                x.book,
+                ratio(x.book, x.shares),
                 x.cash,
                 x.current,
                 x.long,
@@ -319,6 +326,8 @@ export function Complete({
                 "FY",
                 l("Shares", "股数"),
                 l("Public float", "公众流通股"),
+                l("Basic average", "基本加权股数"),
+                l("Diluted average", "摊薄加权股数"),
                 "Δ YoY",
                 "YoY",
                 "Δ QoQ",
@@ -330,6 +339,8 @@ export function Complete({
                   x.label,
                   num(x.shares),
                   num(x.float),
+                  num(x.basic),
+                  num(x.dil),
                   num(x.deltaY),
                   pct(x.yoy),
                   num(x.deltaQ),
@@ -388,7 +399,7 @@ export function Complete({
                 ])
                 .reverse()}
             />
-            {chart(r, name + l("Market cap", "市值"), [["market", "USD M"]])}
+            {/* Market cap remains a table field; price history is shown separately. */}
           </>
         ))}
       </>
@@ -442,6 +453,7 @@ export function Complete({
       </section>
     );
   }
+  const base = forecast(t, 0, 5);
   const cases = [-1, 0, 1].map((s) => forecast(t, s, 10)),
     all = [...[-1, 0, 1].map((s) => forecast(t, s, 5)), ...cases];
   const label = (s: number) =>

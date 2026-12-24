@@ -2,6 +2,20 @@
 
 ## Release gate: NVDA parity and append-only updates
 
+- Retain historical market capitalization in valuation tables and exports. Do not chart
+  annual or quarterly market cap as a histogram. Replace it with a five-year split-adjusted
+  closing-price **line** chart, sampled at month-end, with an as-of date and source.
+  Clearly distinguish price history from dividend-inclusive total return.
+- Show next-quarter guidance and multi-year outlook separately, including ranges, dates,
+  metrics, basis and sources. Use the company's latest numerical midpoint for matching
+  metrics in the base case. Distinguish fiscal-year guidance, run-rate/capacity plans, and
+  management commentary. Where guidance is absent, state that explicitly, use a reported
+  operating anchor, and label all extrapolations as analyst assumptions.
+- Keep company-specific bear/base/bull drivers and measurable downside risks and upside
+  opportunities. For mortgage REITs use tangible book, spread and funding; for equity REITs
+  use FFO/AFFO, lease economics and capital requirements. Do not force industrial FCF
+  onto investment portfolios or equate FFO with distributable cash.
+
 Applies to every new report and refresh, both languages, including non-chip issuers.
 The live NVDA page, the last published issuer page and this specification are **additive**.
 A layout pass, a successful build, or a count of sections is not a content audit.

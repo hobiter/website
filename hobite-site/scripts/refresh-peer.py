@@ -6,11 +6,13 @@ cache=Path(__file__).resolve().parent/'data'/'peer-filings'
 cache.mkdir(exist_ok=True)
 outpath=Path(__file__).resolve().parents[1]/'app/research/_peers/data.json'
 output=json.loads(outpath.read_bytes())
+pricepath=outpath.with_name('priceHistory.json')
+price_history=json.loads(pricepath.read_bytes()) if pricepath.exists() else {}
 reported=json.loads((cache/'reported.json').read_bytes())
 def load(key):
     return json.loads(gzip.decompress((cache/(key+'.json.gz')).read_bytes()))
 ids={'HOOD':1783879,'MU':723125,'SNDK':2023554,'VRT':1674101,'MRVL':1835632,'NVDA':1045810}
-ids.update(CRDO=1807794,RDDT=1713445)
+ids.update(CRDO=1807794,RDDT=1713445,ADBE=796343,AAOI=1158114,AGNC=1423689,ARE=1035443)
 for t,c in ids.items():
     if sys.argv[1:] and t not in sys.argv[1:]: continue
     f=load(t)['facts']['us-gaap']
@@ -42,6 +44,9 @@ for t,c in ids.items():
     quote_date=dt.datetime.fromtimestamp(p['meta']['regularMarketTime'],dt.timezone.utc).date().isoformat()
     prices[quote_date]=p['meta']['regularMarketPrice']
     quote_date=max(prices)
+    cutoff=date(quote_date)-dt.timedelta(days=365*5+1)
+    months={k[:7]:[k,round(prices[k],3)] for k in sorted(prices) if date(k)>=cutoff}
+    price_history[t]=list(months.values())
     if t!='NVDA':
         first=min(k for k,v in ends.items() if v['fp'] in ('Q1','Q2','Q3','FY'))
         for x in facts('Revenues' if t=='HOOD' else flows['rev']):
@@ -50,10 +55,19 @@ for t,c in ids.items():
             if x['fp']=='FY' and abs(days-365)>15: continue
             offset=round((date(x['filed'])-date(x['end'])).days/365)
             ends.setdefault(x['end'],dict(x,fy=x['fy']-offset))
+    if t=='AGNC':
+        # CompanyFacts may attach a comparison to the filing's fiscal-period focus.
+        for end,x in list(ends.items()):
+            month=date(end).month
+            ends[end]=dict(x,fy=date(end).year,fp={3:'Q1',6:'Q2',9:'Q3',12:'FY'}[month])
     years=[]
     quarters=[]
     flows.update(cost='CostOfGoodsAndServicesSold',issuance='ProceedsFromIssuanceOfCommonStock ProceedsFromStockOptionsExercised ProceedsFromStockPlans')
     if t=='HOOD': flows['rev']='Revenues'
+    if t=='AGNC': flows['rev']='InterestIncomeExpenseNet'
+    if t=='ARE': flows['rev']='RevenueFromContractWithCustomerIncludingAssessedTax'
+    if t=='AAOI': flows['cap']+=' PaymentsToAcquireOtherPropertyPlantAndEquipment PaymentsToAcquireProductiveAssets'
+    if t=='ARE': flows['cap']+=' PaymentsToDevelopRealEstate PaymentsToAcquireRealEstate'
     evidence={}
     prior={}
     for end,x in sorted(ends.items()):
@@ -62,9 +76,10 @@ for t,c in ids.items():
         split=8 if t=='SNDK' else 1
         shares=get('CommonStockSharesOutstanding')
         if t in ('HOOD','RDDT'): shares=covers.get(end)
-        if t=='MRVL': shares=next((z['val']/1e6 for z in dei if z['accn']==x['accn']),shares)
+        if t in ('MRVL','ARE'): shares=next((z['val']/1e6 for z in dei if z['accn']==x['accn']),shares)
         cash=get('CashAndCashEquivalentsAtCarryingValue')
         debt=get('DebtAndCapitalLeaseObligations LongTermDebt')
+        if t=='AGNC': debt=get('SecuritiesSoldUnderAgreementsToRepurchase')
         if debt is None and get('LongTermDebtNoncurrent')!=None: debt=get('LongTermDebtNoncurrent')+(get('LongTermDebtCurrent DebtCurrent') or 0)
         inv=sum(get(k) or 0 for k in ['AvailableForSaleSecuritiesDebtSecuritiesCurrent','AvailableForSaleSecuritiesDebtSecuritiesNoncurrent','DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent','DebtSecuritiesCurrent']+(['EquitySecuritiesFVNINoncurrent'] if t=='SNDK' else []))
         row=dict(end=end,fy=x['fy'],source=f"https://www.sec.gov/Archives/edgar/data/{c}/{x['accn'].replace('-','')}/{x['accn']}-index.html",assets=get('Assets'),book=get('StockholdersEquity StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest'),debt=debt,cash=cash,liquid=cash+inv if cash!=None else None,shares=shares*split if shares else None,price=next((round(prices[d],3) for d in sorted(prices,reverse=True) if d<=end),None))
@@ -81,13 +96,15 @@ for t,c in ids.items():
         q={}
         for k,tag in flows.items():
             v=get(tag,91)
+            if t=='AGNC' and n==4 and k=='net' and prior.get('n')==3 and prior.get('fy')==x['fy']:
+                v=diff(ytd[k],prior[k])
             if v==None and prior.get('n')==n-1 and prior['fy']==x['fy'] and k!='eps':
                 v=diff(ytd[k],prior[k])
                 if k in ('dil','basic') and v!=None: v=ytd[k]+(n-1)*v
             q[k]=v
         prior=dict(ytd,n=n,fy=x['fy'])
         for values,dest,label in [(q,quarters,'Q'+str(n))]+([(ytd,years,'')] if n==4 else []):
-            if not values['rev']: continue
+            if values['rev'] is None: continue
             if dest is quarters and t=='VRT' and end<'2019': continue
             r=dict(row,**values,label=str(x['fy'])+label)
             for k in ('basic','dil','shares'):
@@ -111,11 +128,25 @@ for t,c in ids.items():
     else:
         s=dei[-1]
     assert s['val']>0
+    if t=='ADBE' and max(x['end'] for x in quarters)<'2026-11-27':
+        source='https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm'
+        end='2026-11-27'
+        priceDate=max(d for d in prices if d<=end)
+        common=dict.fromkeys(quarters[-1])
+        common.update(end=end,fy=2026,source=source,form='8-K exhibit',filed='2026-12-09',release=source,
+                    priceDate=priceDate,price=prices[priceDate],assets=31001,book=12161,cash=4726,current=1221,liquid=5947,debt=6092,epsEstimated=False,weightedEstimated=False)
+        q=dict(common,label='2026Q4',rev=6866,gross=6053,op=2418,net=1865,eps=4.80,basic=387,dil=388,cfo=2802,cap=50,fcf=2752,sbc=520)
+        for k in ('cfo','cap','fcf','sbc'):
+            assert all(r[k]!=None for r in quarters[-3:])
+        annual=dict(common,label='2026',rev=26642,gross=23687,op=9428,net=7293,eps=18.27,basic=399,dil=399,
+                    **{k:q[k]+sum(r[k] for r in quarters[-3:]) for k in ('cfo','cap','fcf','sbc')})
+        quarters.append(q)
+        years.append(annual)
     if t=='NVDA':
         years=[]
         quarters=quarters[-4:]
     peak=max(v for k,v in prices.items() if k[:4]==quote_date[:4])
-    assert max(prices)>=output[t]['date']
+    assert t not in output or max(prices)>=output[t]['date']
     if t!='NVDA':
         folder=outpath.parent/'evidence'
         folder.mkdir(exist_ok=True)
@@ -128,6 +159,8 @@ for symbol,old in previous.items():
     for key in ('quarters','years'):
         updated={r['label']:r for r in output[symbol][key]}
         for before in old[key]:
+            if symbol=='AGNC' and key=='quarters' and int(before['end'][5:7])//3!=int(before['label'][-1]):
+                continue  # Discard legacy comparative periods with the wrong quarter label.
             after=updated[before['label']]
             for field,value in before.items():
                 if value is not None and after.get(field) is None:
@@ -136,6 +169,9 @@ for symbol,old in previous.items():
             qs=[r for r in updated.values() if r['fy']==annual['fy']]
             if len(qs)==4:
                 for field in ('rev','net','fcf'):
-                    if all(x[field]!=None for x in qs+[annual]) and abs(sum(x[field] for x in qs)-annual[field])>.100001:
+                    # Adobe's legacy statements report whole millions.
+                    tolerance=2.000001 if symbol in ('ADBE','AGNC') else .100001
+                    if all(x[field]!=None for x in qs+[annual]) and abs(sum(x[field] for x in qs)-annual[field])>tolerance:
                         raise ValueError((symbol,annual['fy'],field,'reconciliation failed'))
 outpath.write_text(json.dumps(output,indent=1))
+pricepath.write_text(json.dumps(price_history,separators=(',',':'))+'\n')

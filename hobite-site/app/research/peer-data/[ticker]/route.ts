@@ -1,6 +1,8 @@
 import { history, forecast, type Company } from "../../_peers/complete";
 import data from "../../_peers/data.json";
 import { profiles } from "../../_peers/profiles";
+import { guided, guidedForecast, isGuided } from "../../_peers/guided";
+import priceHistory from "../../_peers/priceHistory.json";
 import { annualOperatingRows } from "../../_peers/annualOperations";
 export async function GET(
   req: Request,
@@ -47,7 +49,11 @@ export async function GET(
         evidenceSchema:
           "Period end → tag family:duration bucket (days, 0 = instant) → [actual tag, accession, start, filed, raw value]. Q4 overrides use row.release.",
         evidence: (await import(`../../_peers/evidence/${t}.json`)).default,
-        scenarios: [-1, 0, 1].map((s) => forecast(t, s, 10)),
+        priceHistory: priceHistory[t],
+        guidance: isGuided(t) ? guided[t] : undefined,
+        scenarios: isGuided(t)
+          ? [0, 1, 2].map((s) => guidedForecast(t, data[t].price, s))
+          : [-1, 0, 1].map((s) => forecast(t, s, 10)),
       },
       { headers },
     );

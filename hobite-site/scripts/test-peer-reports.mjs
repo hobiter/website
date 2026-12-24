@@ -79,6 +79,26 @@ try {
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),t+width+lang)
       }
     }
+    for(const [ticker,slug,anchor,annual,quarterly] of [
+      ["ADBE","adobe",21.35,12,48],["AAOI","applied-optoelectronics",1.44,11,47],
+      ["AGNC","agnc-investment",7.13,11,47],["ARE","alexandria-real-estate",4.75,10,39],
+    ]){
+      const endpoint=url+'/research/peer-data/'+ticker
+      const bundle=await (await fetch(endpoint)).json()
+      assert(bundle.years.length>=annual && bundle.quarters.length>=quarterly)
+      assert.equal(bundle.scenarios[1].rows[0].value,anchor)
+      assert(bundle.priceHistory.length>=60)
+      assert.equal(new Set(bundle.quarters.map(r=>r.label)).size,bundle.quarters.length)
+      for(const lang of ["","/zh"]){
+        const path="/research/"+slug+"-complete-fundamental-analysis"+lang
+        assert.equal((await page.goto(url+path)).status(),200)
+        assert.equal(await page.locator('#five-year-price [data-chart-type=line]').count(),1)
+        assert.equal(await page.locator('#company-guidance table').count(),1)
+        assert.equal(await page.locator('#guided-forecast details').first().locator('table tbody tr').count(),30)
+        await page.locator('article details').evaluateAll(ds=>ds.forEach(d=>d.open=true))
+        assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),ticker+lang+width)
+      }
+    }
     await page.close()
     console.log(width,'passed')
   }
