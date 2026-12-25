@@ -27,6 +27,7 @@ type Field = Exclude<
   | "priceDate"
   | "source"
   | "weightedEstimated"
+  | "comparisonDifference"
   | "epsEstimated"
 >;
 const colors = ["#b54857", "#168b78", "#6475c5"];

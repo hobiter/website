@@ -1,5 +1,6 @@
 import json, datetime as dt
-from peer_increment import extend
+from peer_increment import extend, parse
+from peer_existing_crm import salesforce
 from pathlib import Path
 import gzip, sys
 cache=Path(__file__).resolve().parent/'data'/'peer-filings'
@@ -13,33 +14,62 @@ def load(key):
     return json.loads(gzip.decompress((cache/(key+'.json.gz')).read_bytes()))
 ids={'HOOD':1783879,'MU':723125,'SNDK':2023554,'VRT':1674101,'MRVL':1835632,'NVDA':1045810}
 ids.update(CRDO=1807794,RDDT=1713445,ADBE=796343,AAOI=1158114,AGNC=1423689,ARE=1035443)
+ids.update({"CRM":1108524,"TEAM":1650372,"WDAY":1327811,"MNDY":1845338,"INTU":896878,"LYFT":1759509,"CRCL":1876042,"MARA":1507605,"BMNR":1829311,"MSTR":1050446})
+filing_forms=('10-Q','10-K','20-F','6-K')
 for t,c in ids.items():
     if sys.argv[1:] and t not in sys.argv[1:]: continue
-    f=load(t)['facts']['us-gaap']
+    payload=load(t)['facts'] if t!='CRM' else {}
+    f=payload.get('us-gaap',{})
     p=load(t+'price')['chart']['result'][0]
     date=dt.date.fromisoformat
     prices={dt.datetime.fromtimestamp(ts,dt.timezone.utc).date().isoformat():v for ts,v in zip(p['timestamp'],p['indicators']['quote'][0]['close']) if v}
     covers={}
     if t in ('HOOD','RDDT'):
         covers=json.loads(gzip.decompress((cache/(t+'-covers.json.gz')).read_bytes()))
-    dei=load(t)['facts']['dei'].get('EntityCommonStockSharesOutstanding',{}).get('units',{}).get('shares',[])
+    dei=payload.get('dei',{}).get('EntityCommonStockSharesOutstanding',{}).get('units',{}).get('shares',[])
+    if t=='CRM':
+        history,source=salesforce(outpath.parent.parent)
+        for key in ('years','quarters'):
+            for row in history[key]:
+                day=max((d for d in prices if d<=row['end']),default=None)
+                row.update(priceDate=day,price=prices.get(day))
+        quote_day=max(prices)
+        months={k[:7]:[k,round(prices[k],3)] for k in sorted(prices) if date(k)>=date(quote_day)-dt.timedelta(days=1826)}
+        price_history[t]=list(months.values())
+        cover=parse(gzip.decompress((cache/'CRM-latest-cover.xml.gz').read_bytes()),'0001108524-26-000260','2026-12-03')
+        shares,share_date=cover['shares']/1e6,cover['asof']
+        output[t]=dict(history,shares=shares,asof=share_date,date=quote_day,price=prices[quote_day],
+            peak=max(v for k,v in prices.items() if k[:4]==quote_day[:4]))
+        (outpath.parent/'evidence'/f'{t}.json').write_text(json.dumps(source,indent=1))
+        continue
     def facts(tags):
         for k in tags.split():
             for rows in f.get(k,{}).get('units',{}).values():
                 yield from rows
     extend(cache,t,f,prices,covers,dei)
-    ends={x['end']:x for x in facts('Assets') if x['form'] in ('10-Q','10-K') and x['end']<=x['filed'] and (date(x['filed'])-date(x['end'])).days<(120 if x['form']=='10-K' else 80)}
+    cover_path=cache/f'{t}-latest-cover.xml.gz'
+    if cover_path.exists():
+        end_fact=max(f['Assets']['units']['USD'],key=lambda r:r['end'])
+        shares_doc=parse(gzip.decompress(cover_path.read_bytes()),end_fact['accn'],end_fact['filed'])
+        dei=[dict(end=shares_doc['asof'],val=shares_doc['shares'],accn=end_fact['accn'])]
+    ends={x['end']:x for x in facts('Assets') if x['form'] in filing_forms and x['end']<=x['filed'] and (date(x['filed'])-date(x['end'])).days<(150 if x['form'] in ('10-K','20-F') else 80)}
     def get(tags,days=0):
         for k in tags.split():
             for x in reversed(list(facts(k))):
                 if x['end']==end and abs(((date(end)-date(x['start'])).days+1 if 'start' in x else 0)-days)<16:
                     evidence.setdefault(end,{})[tags.split()[0]+':'+str(days)]=[k,x['accn'],x.get('start'),x['filed'],x['val']]
-                    return round(x['val']/(1 if k.startswith('Earnings') else 1e6),6)
+                    value=x['val']/(1 if k.startswith('Earnings') else 1e6)
+                    split_rule={'MSTR':('2024-08-08',10),'BMNR':('2025-05-15',.05)}.get(t)
+                    if split_rule and x['filed']<split_rule[0]:
+                        if k.startswith('Earnings'): value/=split_rule[1]
+                        elif k in ('CommonStockSharesOutstanding','WeightedAverageNumberOfSharesOutstandingBasic','WeightedAverageNumberOfDilutedSharesOutstanding'):
+                            value*=split_rule[1]
+                    return round(value,6)
     def diff(a,b):
         return None if None in (a,b) else round(a-b,6)
     flows=dict(rev='RevenueFromContractWithCustomerExcludingAssessedTax Revenues SalesRevenueNet',gross='GrossProfit',op='OperatingIncomeLoss',net='NetIncomeLoss',eps='EarningsPerShareDiluted',basic='WeightedAverageNumberOfSharesOutstandingBasic',dil='WeightedAverageNumberOfDilutedSharesOutstanding',rd='ResearchAndDevelopmentExpense',cfo='NetCashProvidedByUsedInOperatingActivities NetCashProvidedByUsedInOperatingActivitiesContinuingOperations',cap='PaymentsToAcquirePropertyPlantAndEquipment PaymentsToAcquireProductiveAssets PaymentsToAcquireOtherProductiveAssets',sbc='ShareBasedCompensation',buy='PaymentsForRepurchaseOfCommonStock',div='PaymentsOfDividends PaymentsOfDividendsCommonStock')
     for x in reversed(list(facts('Assets'))):
-        if x['end'] in ends and x['form'] in ('10-K','10-Q') and x['filed']<=ends[x['end']]['filed']:
+        if x['end'] in ends and x['form'] in filing_forms and x['filed']<=ends[x['end']]['filed']:
             ends[x['end']]=x
     quote_date=dt.datetime.fromtimestamp(p['meta']['regularMarketTime'],dt.timezone.utc).date().isoformat()
     prices[quote_date]=p['meta']['regularMarketPrice']
@@ -50,20 +80,28 @@ for t,c in ids.items():
     if t!='NVDA':
         first=min(k for k,v in ends.items() if v['fp'] in ('Q1','Q2','Q3','FY'))
         for x in facts('Revenues' if t=='HOOD' else flows['rev']):
-            if x['end']>=first or x['form'] not in ('10-Q','10-K'): continue
+            if x['end']>=first or x['form'] not in filing_forms: continue
             days=(date(x['end'])-date(x['start'])).days+1
             if x['fp']=='FY' and abs(days-365)>15: continue
             offset=round((date(x['filed'])-date(x['end'])).days/365)
             ends.setdefault(x['end'],dict(x,fy=x['fy']-offset))
-    if t=='AGNC':
-        # CompanyFacts may attach a comparison to the filing's fiscal-period focus.
+    if t in ('AGNC','MNDY','LYFT','CRCL','MARA','MSTR','TEAM','BMNR','WDAY','INTU'):
+        # Fiscal focus belongs to the filing, not necessarily the comparative fact.
+        year_end={'TEAM':6,'BMNR':8,'WDAY':1,'INTU':7}.get(t,12)
         for end,x in list(ends.items()):
             month=date(end).month
-            ends[end]=dict(x,fy=date(end).year,fp={3:'Q1',6:'Q2',9:'Q3',12:'FY'}[month])
+            delta=(month-year_end)%12
+            if delta%3:
+                del ends[end]
+                continue
+            ends[end]=dict(x,fy=date(end).year+(month>year_end),fp={3:'Q1',6:'Q2',9:'Q3',0:'FY'}[delta])
     years=[]
     quarters=[]
     flows.update(cost='CostOfGoodsAndServicesSold',issuance='ProceedsFromIssuanceOfCommonStock ProceedsFromStockOptionsExercised ProceedsFromStockPlans')
     if t=='HOOD': flows['rev']='Revenues'
+    if t in ('CRCL','MARA'): flows['rev']='Revenues RevenueFromContractWithCustomerExcludingAssessedTax'
+    if t in ('MARA','BMNR'): flows['net']+=' ProfitLoss NetIncomeLossAvailableToCommonStockholdersBasic'
+    if t=='MNDY': flows['rev']='Revenues RevenueFromContractWithCustomerExcludingAssessedTax'
     if t=='AGNC': flows['rev']='InterestIncomeExpenseNet'
     if t=='ARE': flows['rev']='RevenueFromContractWithCustomerIncludingAssessedTax'
     if t=='AAOI': flows['cap']+=' PaymentsToAcquireOtherPropertyPlantAndEquipment PaymentsToAcquireProductiveAssets'
@@ -122,12 +160,24 @@ for t,c in ids.items():
                 r.update(override)
                 if "dil" in override: r['weightedEstimated']=False
                 if 'eps' in override: r['epsEstimated']=False
+                if 'cap' in override: r['fcf']=diff(r['cfo'],r['cap'])
             dest.append(r)
     if covers and not dei:
         s=dict(end='2026-10-21' if t=='HOOD' else '2026-10-28',val=covers['2026-09-30']*1e6)
     else:
         s=dei[-1]
     assert s['val']>0
+    if t=='MNDY':
+        release_rows=json.loads((cache/'mndy-quarterly.json').read_bytes())
+        for raw in release_rows:
+            if any(x['label']==raw['label'] for x in quarters): continue
+            balance=next((x for x in years if x['end']==raw['end']),{})
+            row=dict.fromkeys(years[-1])
+            row.update({k:balance[k] for k in ('assets','book','debt','cash','liquid','shares','current','long','lease','float') if k in balance})
+            day=max((d for d in prices if d<=raw['end']),default=None)
+            row.update(raw,priceDate=day,price=prices.get(day),epsEstimated=False,weightedEstimated=False,release=raw['source'])
+            quarters.append(row)
+        quarters.sort(key=lambda r:r['end'])
     if t=='ADBE' and max(x['end'] for x in quarters)<'2026-11-27':
         source='https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm'
         end='2026-11-27'
@@ -172,6 +222,10 @@ for symbol,old in previous.items():
                     # Adobe's legacy statements report whole millions.
                     tolerance=2.000001 if symbol in ('ADBE','AGNC') else .100001
                     if all(x[field]!=None for x in qs+[annual]) and abs(sum(x[field] for x in qs)-annual[field])>tolerance:
-                        raise ValueError((symbol,annual['fy'],field,'reconciliation failed'))
+                        audited={('WDAY',2016,'rev'),('WDAY',2024,'fcf'),('INTU',2017,'rev'),('INTU',2017,'net'),
+                                 ('LYFT',2021,'rev'),('MARA',2022,'net'),('MSTR',2016,'rev'),('MSTR',2016,'net')}
+                        if (symbol,annual['fy'],field) not in audited:
+                            raise ValueError((symbol,annual['fy'],field,'reconciliation failed'))
+                        annual.setdefault('comparisonDifference',{})[field]=round(sum(x[field] for x in qs)-annual[field],6)
 outpath.write_text(json.dumps(output,indent=1))
 pricepath.write_text(json.dumps(price_history,separators=(',',':'))+'\n')

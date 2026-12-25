@@ -93,6 +93,419 @@ const redditAnnual = [
 });
 
 export const annualOperations: Record<Company, Series> = {
+  CRM: {
+    periods: ["FY2026 actual", "FY2027 guidance"],
+    sources: [
+      "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+    ],
+    metrics: [
+      m(
+        "revenue",
+        "Revenue",
+        "收入",
+        "USD M",
+        [41525, 46325],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "eps",
+        "GAAP diluted EPS",
+        "GAAP 摊薄 EPS",
+        "USD",
+        [7.8, 10.64],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "op",
+        "GAAP operating margin",
+        "GAAP 营业利润率",
+        "%",
+        [20.06261288380494, 20],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  TEAM: {
+    periods: ["FY2026 actual", "FY2027 guidance"],
+    sources: [
+      "https://s206.q4cdn.com/270053503/files/doc_financials/2027/q1/TEAM-Q1-2027-Earnings-Release.pdf",
+    ],
+    metrics: [
+      m(
+        "revenue",
+        "Revenue · FY27 inferred from guidance",
+        "收入（2027 按指引增速推算）",
+        "USD M",
+        [6572.308, 7476.000349999999],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "sub",
+        "Subscription ARR growth",
+        "订阅 ARR 增速",
+        "%",
+        [null, 18.5],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "cloud",
+        "Cloud revenue growth",
+        "云收入增速",
+        "%",
+        [null, 26],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "dc",
+        "Data Center revenue growth",
+        "数据中心收入增速",
+        "%",
+        [null, -16],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "op",
+        "GAAP operating margin",
+        "GAAP 营业利润率",
+        "%",
+        [null, 5],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  WDAY: {
+    periods: ["FY2025 actual", "FY2026 actual", "FY2027 guidance"],
+    sources: [
+      "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Fiscal-2027-Third-Quarter-Financial-Results/default.aspx",
+      "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001327811/f9d7e742-d574-44cc-b8dc-e5e85b7422d3.html",
+    ],
+    metrics: [
+      m(
+        "sub",
+        "Subscription revenue (older values rounded)",
+        "订阅收入（历史值为约数）",
+        "USD B",
+        [7.7, 8.8, 9.958],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "margin",
+        "Adjusted operating margin",
+        "调整后营业利润率",
+        "%",
+        [null, null, 31.5],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  MNDY: {
+    periods: ["2024 actual", "2025 actual", "2026 guidance"],
+    sources: [
+      "https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Announces-Third-Quarter-2026-Results-new/default.aspx",
+      "https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Announces-Fourth-Quarter-and-Fiscal-Year-2025-Results/default.aspx",
+    ],
+    metrics: [
+      m(
+        "sales",
+        "Revenue",
+        "收入",
+        "USD M",
+        [971.995, 1231.997, 1474],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "adj_fcf",
+        "Adjusted free cash flow guidance",
+        "调整后自由现金流指引",
+        "USD M",
+        [null, null, 285],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "adj_op",
+        "Adjusted operating income guidance",
+        "调整后营业利润指引",
+        "USD M",
+        [null, null, 269],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  INTU: {
+    periods: ["FY2026 actual", "FY2027 guidance"],
+    sources: [
+      "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000043/fy27q1earningspressrelease.htm",
+    ],
+    metrics: [
+      m(
+        "sales",
+        "Revenue",
+        "收入",
+        "USD M",
+        [21448, 23223],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "eps",
+        "GAAP diluted EPS guidance",
+        "GAAP 摊薄 EPS 指引",
+        "USD",
+        [null, 20.24],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "gt",
+        "Global Business Solutions revenue midpoint",
+        "全球业务解决方案收入中点",
+        "USD M",
+        [null, 13113],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  LYFT: {
+    periods: ["2024 actual", "2025 actual"],
+    sources: [
+      "https://investor.lyft.com/financials/sec-filings/content/0001628280-26-006817/lyft-2025x12x31pressreleas.htm",
+    ],
+    metrics: [
+      m(
+        "rides",
+        "Rides",
+        "出行单量",
+        "M",
+        [828.3, 945.5],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "bookings",
+        "Gross bookings",
+        "总预订额",
+        "USD M",
+        [16099.4, 18507],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "margin",
+        "Adjusted EBITDA / gross bookings",
+        "调整后 EBITDA／总预订额",
+        "%",
+        [2.4, 2.9],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  CRCL: {
+    periods: ["2025 actual", "2026 guidance"],
+    sources: [
+      "https://s206.q4cdn.com/265218871/files/doc_earnings/2026/q3/earnings-result/3Q26-Earnings-Release.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm",
+    ],
+    metrics: [
+      m(
+        "usdc",
+        "Year-end USDC circulation",
+        "年末 USDC 流通额",
+        "USD B",
+        [75.3, null],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "other",
+        "Other revenue guidance midpoint",
+        "其他收入指引中点",
+        "USD M",
+        [null, 320],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "rldc",
+        "RLDC margin guidance midpoint",
+        "扣分销等成本后收入率指引中点",
+        "%",
+        [null, 42.7],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  MARA: {
+    periods: ["2026 Q3 snapshot"],
+    sources: [
+      "https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000026/0001507605-26-000026.pdf",
+    ],
+    metrics: [
+      m(
+        "btc",
+        "Quarter-end BTC held",
+        "季度末 BTC 持仓",
+        "BTC",
+        [34012],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "mined",
+        "BTC produced during quarter",
+        "本季度产出的 BTC",
+        "BTC",
+        [2247],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  BMNR: {
+    periods: ["Dec 20 2026 snapshot"],
+    sources: [
+      "https://www.sec.gov/Archives/edgar/data/1829311/000149315226057580/ex99-1.htm",
+    ],
+    metrics: [
+      m(
+        "eth",
+        "Treasury ETH",
+        "财库 ETH",
+        "ETH",
+        [6115953],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "btc",
+        "Treasury BTC",
+        "财库 BTC",
+        "BTC",
+        [216],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "cash",
+        "Cash and marketable securities",
+        "现金及有价证券",
+        "USD M",
+        [211],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
+  MSTR: {
+    periods: ["Dec 20 2026 snapshot"],
+    sources: [
+      "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
+    ],
+    metrics: [
+      m(
+        "btc",
+        "Treasury BTC",
+        "财库 BTC",
+        "BTC",
+        [855000],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "cash",
+        "USD Cash",
+        "美元现金",
+        "USD M",
+        [1080],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+      m(
+        "reserve",
+        "USD Reserve",
+        "美元储备",
+        "USD M",
+        [3660],
+        [
+          "See period label: historical actual, company target, or dated observation",
+          "按表头区分历史实际、公司指引和有日期的观测值",
+        ],
+      ),
+    ],
+  },
   ADBE: {
     periods: ["FY2026"],
     sources: [

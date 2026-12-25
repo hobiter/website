@@ -11,10 +11,16 @@ export const growth = (a: V, b: V, n = 1) => {
 export function history(t: Company, annual: boolean) {
   const rows: Period[] = annual ? data[t].years : data[t].quarters;
   const first = rows.find((r) => r.shares)?.shares;
-  return rows.map((r, i) => {
-    const prev = rows[i - 1],
-      year = rows[i - (annual ? 1 : 4)],
-      series = rows.slice(Math.max(0, i - (annual ? 0 : 3)), i + 1);
+  return rows.map((r) => {
+    const period = (x: Period) =>
+      x.fy * 4 + (annual ? 0 : Number(x.label.at(-1)));
+    const byLag = (lag: number) =>
+      rows.find((x) => period(x) === period(r) - lag);
+    const prev = byLag(annual ? 4 : 1),
+      year = byLag(4);
+    const series = annual
+      ? [r]
+      : [3, 2, 1, 0].flatMap((lag) => byLag(lag) ?? []);
     const sum = (key: "eps" | "rev" | "fcf") =>
       series.length === (annual ? 1 : 4) && series.every((x) => x[key] != null)
         ? series.reduce((s, x) => s + x[key]!, 0)
@@ -52,8 +58,11 @@ export function history(t: Company, annual: boolean) {
   });
 }
 // Independent earnings exits; retain the original cash-multiple model for comparison.
-const assumptions = {
-  ADBE: [.28,.07,15], AAOI:[.1,.035,16], AGNC:[0,0,1], ARE:[0,0,10],
+const assumptions: Partial<Record<Company, number[]>> = {
+  ADBE: [0.28, 0.07, 15],
+  AAOI: [0.1, 0.035, 16],
+  AGNC: [0, 0, 1],
+  ARE: [0, 0, 10],
   CRDO: [0.24, 0.06, 26],
   RDDT: [0.28, 0.08, 24],
   MU: [0.24, 0.01, 13],
@@ -75,7 +84,7 @@ export function forecast(
     last = recent.at(-1)!,
     a = d.years.at(-1)!;
   const b = model(t, s, rate, g),
-    [margin, sbcTarget, pe] = assumptions[t];
+    [margin, sbcTarget, pe] = assumptions[t] ?? [0, 0, 1];
   const sbc0 = recent.reduce((x, r) => x + r.sbc!, 0) / b.sales;
   const payout = Math.min(
     0.6,

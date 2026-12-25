@@ -1,0 +1,2848 @@
+{
+ "2021-02-28": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-21-001428",
+   null,
+   "2021-04-15",
+   480202774
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-21-001428",
+   null,
+   "2021-04-15",
+   2871
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-21-001428",
+   null,
+   "2021-04-15",
+   2871
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-22-004957",
+   null,
+   "2022-07-14",
+   -81419
+  ],
+  "GrossProfit:182": [
+   "GrossProfit",
+   "0001683168-22-002773",
+   "2020-09-01",
+   "2022-04-18",
+   0
+  ],
+  "OperatingIncomeLoss:182": [
+   "OperatingIncomeLoss",
+   "0001683168-22-002773",
+   "2020-09-01",
+   "2022-04-18",
+   -23059
+  ],
+  "NetIncomeLoss:182": [
+   "NetIncomeLoss",
+   "0001683168-22-002773",
+   "2020-09-01",
+   "2022-04-18",
+   -31345
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:182": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-22-002773",
+   "2020-09-01",
+   "2022-04-18",
+   -23059
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:182": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-22-002773",
+   "2020-09-01",
+   "2022-04-18",
+   0
+  ],
+  "ShareBasedCompensation:182": [
+   "ShareBasedCompensation",
+   "0001683168-22-002773",
+   "2020-09-01",
+   "2022-04-18",
+   0
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-22-002773",
+   "2020-12-01",
+   "2022-04-18",
+   0
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-22-002773",
+   "2020-12-01",
+   "2022-04-18",
+   -5849
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-22-002773",
+   "2020-12-01",
+   "2022-04-18",
+   -10368
+  ]
+ },
+ "2021-05-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-21-003184",
+   null,
+   "2021-07-30",
+   2803400
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-21-003184",
+   null,
+   "2021-07-30",
+   3466
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-21-003184",
+   null,
+   "2021-07-30",
+   3466
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-22-004957",
+   null,
+   "2022-07-14",
+   -100210
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:273": [
+   "Revenues",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   0
+  ],
+  "GrossProfit:273": [
+   "GrossProfit",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   0
+  ],
+  "OperatingIncomeLoss:273": [
+   "OperatingIncomeLoss",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   -36614
+  ],
+  "NetIncomeLoss:273": [
+   "NetIncomeLoss",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   -51286
+  ],
+  "EarningsPerShareDiluted:273": [
+   "EarningsPerShareDiluted",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   -0.02
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:273": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   2688400
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:273": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   2688400
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:273": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   -36614
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:273": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   0
+  ],
+  "ShareBasedCompensation:273": [
+   "ShareBasedCompensation",
+   "0001683168-22-004957",
+   "2020-09-01",
+   "2022-07-14",
+   0
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-22-004957",
+   "2021-03-01",
+   "2022-07-14",
+   0
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-22-004957",
+   "2021-03-01",
+   "2022-07-14",
+   0
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-22-004957",
+   "2021-03-01",
+   "2022-07-14",
+   -13555
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-22-004957",
+   "2021-03-01",
+   "2022-07-14",
+   -19941
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-22-004957",
+   "2021-03-01",
+   "2022-07-14",
+   -0.01
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-22-004957",
+   "2021-03-01",
+   "2022-07-14",
+   2803400
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-22-004957",
+   "2021-03-01",
+   "2022-07-14",
+   2803400
+  ]
+ },
+ "2021-08-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-22-008295",
+   null,
+   "2022-12-09",
+   40433399
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-22-008295",
+   null,
+   "2022-12-09",
+   218737
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-22-008295",
+   null,
+   "2022-12-09",
+   646033
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-23-008832",
+   null,
+   "2023-12-14",
+   360551
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:364": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   0
+  ],
+  "GrossProfit:364": [
+   "GrossProfit",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   0
+  ],
+  "OperatingIncomeLoss:364": [
+   "OperatingIncomeLoss",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   -131815
+  ],
+  "NetIncomeLoss:364": [
+   "NetIncomeLoss",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   -154239
+  ],
+  "EarningsPerShareDiluted:364": [
+   "EarningsPerShareDiluted",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   -0.02
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:364": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   9758184
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:364": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   9758184
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:364": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   -76361
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:364": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   427296
+  ],
+  "ShareBasedCompensation:364": [
+   "ShareBasedCompensation",
+   "0001683168-22-008295",
+   "2020-09-01",
+   "2022-12-09",
+   71250
+  ]
+ },
+ "2021-11-30": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-22-000208",
+   null,
+   "2022-01-11",
+   40633399
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-22-000208",
+   null,
+   "2022-01-11",
+   142071
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-22-000208",
+   null,
+   "2022-01-11",
+   2046515
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-23-004871",
+   null,
+   "2023-07-14",
+   201796
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   0
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   0
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   -664043
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   -708756
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   -0.02
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   40600432
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   40600432
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:91": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   -69518
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:91": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   1477148
+  ],
+  "ShareBasedCompensation:91": [
+   "ShareBasedCompensation",
+   "0001683168-23-000034",
+   "2021-09-01",
+   "2023-01-05",
+   550000
+  ]
+ },
+ "2022-02-28": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-22-002773",
+   null,
+   "2022-04-18",
+   43313399
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-22-002773",
+   null,
+   "2022-04-18",
+   901216
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-22-002773",
+   null,
+   "2022-04-18",
+   2943537
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-23-004871",
+   null,
+   "2023-07-14",
+   830128
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:182": [
+   "Revenues",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   349274
+  ],
+  "GrossProfit:182": [
+   "GrossProfit",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   117148
+  ],
+  "OperatingIncomeLoss:182": [
+   "OperatingIncomeLoss",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   -703009
+  ],
+  "NetIncomeLoss:182": [
+   "NetIncomeLoss",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   -820883
+  ],
+  "EarningsPerShareDiluted:182": [
+   "EarningsPerShareDiluted",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   0.02
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:182": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   41006769
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:182": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   41006769
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:182": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   -56788
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:182": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   1602546
+  ],
+  "ShareBasedCompensation:182": [
+   "ShareBasedCompensation",
+   "0001683168-23-002352",
+   "2021-09-01",
+   "2023-04-13",
+   565460
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-23-002352",
+   "2021-12-01",
+   "2023-04-13",
+   349274
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-23-002352",
+   "2021-12-01",
+   "2023-04-13",
+   117148
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-23-002352",
+   "2021-12-01",
+   "2023-04-13",
+   -38966
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-23-004871",
+   "2021-12-01",
+   "2023-07-14",
+   -112127
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-23-002352",
+   "2021-12-01",
+   "2023-04-13",
+   0
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-23-002352",
+   "2021-12-01",
+   "2023-04-13",
+   41417621
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-23-002352",
+   "2021-12-01",
+   "2023-04-13",
+   41417621
+  ]
+ },
+ "2022-05-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-22-004957",
+   null,
+   "2022-07-14",
+   44086091
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-22-004957",
+   null,
+   "2022-07-14",
+   499912
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-22-004957",
+   null,
+   "2022-07-14",
+   3410242
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-23-004871",
+   null,
+   "2023-07-14",
+   1140061
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:273": [
+   "Revenues",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   365841
+  ],
+  "GrossProfit:273": [
+   "GrossProfit",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   34005
+  ],
+  "OperatingIncomeLoss:273": [
+   "OperatingIncomeLoss",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   -1116115
+  ],
+  "NetIncomeLoss:273": [
+   "NetIncomeLoss",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   -1307795
+  ],
+  "EarningsPerShareDiluted:273": [
+   "EarningsPerShareDiluted",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   -0.03
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:273": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   41910194
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:273": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   41910194
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:273": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   -454327
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:273": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   2268811
+  ],
+  "ShareBasedCompensation:273": [
+   "ShareBasedCompensation",
+   "0001683168-23-004871",
+   "2021-09-01",
+   "2023-07-14",
+   699805
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-23-004871",
+   "2022-03-01",
+   "2023-07-14",
+   16567
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-23-004871",
+   "2022-03-01",
+   "2023-07-14",
+   -83144
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-23-004871",
+   "2022-03-01",
+   "2023-07-14",
+   -413108
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-23-004871",
+   "2022-03-01",
+   "2023-07-14",
+   -486912
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-23-004871",
+   "2022-03-01",
+   "2023-07-14",
+   -0.01
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-23-004871",
+   "2022-03-01",
+   "2023-07-14",
+   43712529
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-23-004871",
+   "2022-03-01",
+   "2023-07-14",
+   43712529
+  ]
+ },
+ "2022-08-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-23-008832",
+   null,
+   "2023-12-14",
+   48606915
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-23-008832",
+   null,
+   "2023-12-14",
+   392550
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-23-008832",
+   null,
+   "2023-12-14",
+   7974201
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-25-002276",
+   null,
+   "2025-04-03",
+   7404205
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:364": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001683168-22-008295",
+   "2021-09-01",
+   "2022-12-09",
+   427669
+  ],
+  "GrossProfit:364": [
+   "GrossProfit",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   -129030
+  ],
+  "OperatingIncomeLoss:364": [
+   "OperatingIncomeLoss",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   -1714184
+  ],
+  "NetIncomeLoss:364": [
+   "NetIncomeLoss",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   -2005233
+  ],
+  "EarningsPerShareDiluted:364": [
+   "EarningsPerShareDiluted",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   -0.05
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:364": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   43107688
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:364": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   43107688
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:364": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   -1629243
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:364": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   2767306
+  ],
+  "ShareBasedCompensation:364": [
+   "ShareBasedCompensation",
+   "0001683168-23-008832",
+   "2021-09-01",
+   "2023-12-14",
+   856724
+  ]
+ },
+ "2022-11-30": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-23-000034",
+   null,
+   "2023-01-05",
+   48778344
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-23-000034",
+   null,
+   "2023-01-05",
+   180646
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-23-000034",
+   null,
+   "2023-01-05",
+   8206412
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-24-004815",
+   null,
+   "2024-07-15",
+   7008969
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   101716
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   -16759
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   -491895
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   -470665
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   -0.01
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   48690431
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   48690431
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:91": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   -611904
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:91": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   0
+  ],
+  "ShareBasedCompensation:91": [
+   "ShareBasedCompensation",
+   "0001683168-24-000250",
+   "2022-09-01",
+   "2024-01-12",
+   75429
+  ]
+ },
+ "2023-02-28": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-23-002352",
+   null,
+   "2023-04-13",
+   48848767
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-23-002352",
+   null,
+   "2023-04-13",
+   402445
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-23-002352",
+   null,
+   "2023-04-13",
+   8138167
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-24-004815",
+   null,
+   "2024-07-15",
+   6751348
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:182": [
+   "Revenues",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   257807
+  ],
+  "GrossProfit:182": [
+   "GrossProfit",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   43874
+  ],
+  "OperatingIncomeLoss:182": [
+   "OperatingIncomeLoss",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   -780842
+  ],
+  "NetIncomeLoss:182": [
+   "NetIncomeLoss",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   -778071
+  ],
+  "EarningsPerShareDiluted:182": [
+   "EarningsPerShareDiluted",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   -0.02
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:182": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   48734387
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:182": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   48734387
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:182": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   -452160
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:182": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   469843
+  ],
+  "ShareBasedCompensation:182": [
+   "ShareBasedCompensation",
+   "0001683168-24-002367",
+   "2022-09-01",
+   "2024-04-15",
+   125214
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-24-002367",
+   "2022-12-01",
+   "2024-04-15",
+   156090
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-24-002367",
+   "2022-12-01",
+   "2024-04-15",
+   60633
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-24-002367",
+   "2022-12-01",
+   "2024-04-15",
+   -288947
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-24-004815",
+   "2022-12-01",
+   "2024-07-15",
+   -307407
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-24-002367",
+   "2022-12-01",
+   "2024-04-15",
+   -0.01
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-24-002367",
+   "2022-12-01",
+   "2024-04-15",
+   48778343
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-24-002367",
+   "2022-12-01",
+   "2024-04-15",
+   48778343
+  ]
+ },
+ "2023-05-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-23-004871",
+   null,
+   "2023-07-14",
+   49444222
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-23-004871",
+   null,
+   "2023-07-14",
+   518425
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-23-004871",
+   null,
+   "2023-07-14",
+   8431157
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-24-004815",
+   null,
+   "2024-07-15",
+   6520979
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:273": [
+   "Revenues",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   399932
+  ],
+  "GrossProfit:273": [
+   "GrossProfit",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   113608
+  ],
+  "OperatingIncomeLoss:273": [
+   "OperatingIncomeLoss",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   -1290357
+  ],
+  "NetIncomeLoss:273": [
+   "NetIncomeLoss",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   -1301775
+  ],
+  "EarningsPerShareDiluted:273": [
+   "EarningsPerShareDiluted",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   -0.03
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:273": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   48774671
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:273": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   48774671
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:273": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   -443025
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:273": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   731100
+  ],
+  "ShareBasedCompensation:273": [
+   "ShareBasedCompensation",
+   "0001683168-24-004815",
+   "2022-09-01",
+   "2024-07-15",
+   418549
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-24-004815",
+   "2023-03-01",
+   "2024-07-15",
+   142126
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-24-004815",
+   "2023-03-01",
+   "2024-07-15",
+   69734
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-24-004815",
+   "2023-03-01",
+   "2024-07-15",
+   -509515
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-24-004815",
+   "2023-03-01",
+   "2024-07-15",
+   -523704
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-24-004815",
+   "2023-03-01",
+   "2024-07-15",
+   -0.01
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-24-004815",
+   "2023-03-01",
+   "2024-07-15",
+   48855238
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-24-004815",
+   "2023-03-01",
+   "2024-07-15",
+   48855238
+  ]
+ },
+ "2023-08-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-25-002276",
+   null,
+   "2025-04-03",
+   49665649
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-25-002276",
+   null,
+   "2025-04-03",
+   270547
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-25-002276",
+   null,
+   "2025-04-03",
+   8202806
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001493152-25-024679",
+   null,
+   "2025-11-21",
+   6257000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:364": [
+   "Revenues",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   645278
+  ],
+  "GrossProfit:364": [
+   "GrossProfit",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   222469
+  ],
+  "OperatingIncomeLoss:364": [
+   "OperatingIncomeLoss",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   -2413083
+  ],
+  "NetIncomeLoss:364": [
+   "NetIncomeLoss",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   -2464884
+  ],
+  "EarningsPerShareDiluted:364": [
+   "EarningsPerShareDiluted",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   -0.05
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:364": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   49055973
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:364": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   49055973
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:364": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   -809715
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:364": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   612288
+  ],
+  "ShareBasedCompensation:364": [
+   "ShareBasedCompensation",
+   "0001683168-25-002276",
+   "2022-09-01",
+   "2025-04-03",
+   1318044
+  ]
+ },
+ "2023-11-30": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-24-000250",
+   null,
+   "2024-01-12",
+   49748705
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-24-000250",
+   null,
+   "2024-01-12",
+   470529
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-24-000250",
+   null,
+   "2024-01-12",
+   8580018
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-25-004889",
+   null,
+   "2025-07-02",
+   5613108
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   511308
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   104082
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   -611880
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   -921722
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   -0.02
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   49748705
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   49748705
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:91": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   -45290
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:91": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   79728
+  ],
+  "ShareBasedCompensation:91": [
+   "ShareBasedCompensation",
+   "0001683168-25-000223",
+   "2023-09-01",
+   "2025-01-10",
+   279497
+  ]
+ },
+ "2024-02-29": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-24-002367",
+   null,
+   "2024-04-15",
+   49821698
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-24-002367",
+   null,
+   "2024-04-15",
+   7849837
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-25-004889",
+   null,
+   "2025-07-02",
+   4987891
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:182": [
+   "Revenues",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   1402921
+  ],
+  "GrossProfit:182": [
+   "GrossProfit",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   427704
+  ],
+  "OperatingIncomeLoss:182": [
+   "OperatingIncomeLoss",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   -1258591
+  ],
+  "NetIncomeLoss:182": [
+   "NetIncomeLoss",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   -1830522
+  ],
+  "EarningsPerShareDiluted:182": [
+   "EarningsPerShareDiluted",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   -0.04
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:182": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   49785202
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:182": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   49785202
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:182": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   -204304
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:182": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   57355
+  ],
+  "ShareBasedCompensation:182": [
+   "ShareBasedCompensation",
+   "0001683168-25-002541",
+   "2023-09-01",
+   "2025-04-14",
+   554931
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-25-002541",
+   "2023-12-01",
+   "2025-04-14",
+   891613
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-25-002541",
+   "2023-12-01",
+   "2025-04-14",
+   323622
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-25-002541",
+   "2023-12-01",
+   "2025-04-14",
+   -648740
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-25-004889",
+   "2023-12-01",
+   "2025-07-02",
+   -902682
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-25-002541",
+   "2023-12-01",
+   "2025-04-14",
+   -0.02
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-25-002541",
+   "2023-12-01",
+   "2025-04-14",
+   49748705
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-25-002541",
+   "2023-12-01",
+   "2025-04-14",
+   49748705
+  ]
+ },
+ "2024-05-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-24-004815",
+   null,
+   "2024-07-15",
+   49912607
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-24-004815",
+   null,
+   "2024-07-15",
+   8166529
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-25-004889",
+   null,
+   "2025-07-02",
+   4613159
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:273": [
+   "Revenues",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   2627913
+  ],
+  "GrossProfit:273": [
+   "GrossProfit",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   649391
+  ],
+  "OperatingIncomeLoss:273": [
+   "OperatingIncomeLoss",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   -1787010
+  ],
+  "NetIncomeLoss:273": [
+   "NetIncomeLoss",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   -2478632
+  ],
+  "EarningsPerShareDiluted:273": [
+   "EarningsPerShareDiluted",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   -0.99
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:273": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   2493358
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:273": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   2493358
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:273": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   -247017
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:273": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   75934
+  ],
+  "ShareBasedCompensation:273": [
+   "ShareBasedCompensation",
+   "0001683168-25-004889",
+   "2023-09-01",
+   "2025-07-02",
+   834427
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "Revenues",
+   "0001683168-25-004889",
+   "2024-03-01",
+   "2025-07-02",
+   1224991
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-25-004889",
+   "2024-03-01",
+   "2025-07-02",
+   221687
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001683168-25-004889",
+   "2024-03-01",
+   "2025-07-02",
+   -534537
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-25-004889",
+   "2024-03-01",
+   "2025-07-02",
+   -654228
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001683168-25-004889",
+   "2024-03-01",
+   "2025-07-02",
+   -0.26
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001683168-25-004889",
+   "2024-03-01",
+   "2025-07-02",
+   2491843
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001683168-25-004889",
+   "2024-03-01",
+   "2025-07-02",
+   2491843
+  ]
+ },
+ "2024-08-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001493152-25-024679",
+   null,
+   "2025-11-21",
+   2495
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001493152-25-024679",
+   null,
+   "2025-11-21",
+   499000
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001493152-25-024679",
+   null,
+   "2025-11-21",
+   7282000
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   4086000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:364": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   3310000
+  ],
+  "GrossProfit:364": [
+   "GrossProfit",
+   "0001683168-25-002276",
+   "2023-09-01",
+   "2025-04-03",
+   761027
+  ],
+  "OperatingIncomeLoss:364": [
+   "OperatingIncomeLoss",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   -2448000
+  ],
+  "NetIncomeLoss:364": [
+   "NetIncomeLoss",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   -3293000
+  ],
+  "EarningsPerShareDiluted:364": [
+   "EarningsPerShareDiluted",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   -1.32
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:364": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   2493931
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:364": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   2493931
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:364": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   -30000
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:364": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   76000
+  ],
+  "ShareBasedCompensation:364": [
+   "ShareBasedCompensation",
+   "0001493152-25-024679",
+   "2023-09-01",
+   "2025-11-21",
+   1123000
+  ]
+ },
+ "2024-11-30": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-25-000223",
+   null,
+   "2025-01-10",
+   39667607
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-25-000223",
+   null,
+   "2025-01-10",
+   797310
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-25-000223",
+   null,
+   "2025-01-10",
+   7934925
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   3808000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001493152-26-002084",
+   "2024-09-01",
+   "2026-01-13",
+   1201000
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-25-000223",
+   "2024-09-01",
+   "2025-01-10",
+   120205
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001493152-26-002084",
+   "2024-09-01",
+   "2026-01-13",
+   -884000
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   -974000
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001493152-26-002084",
+   "2024-09-01",
+   "2026-01-13",
+   -1.66
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001493152-26-002084",
+   "2024-09-01",
+   "2026-01-13",
+   2371103
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001493152-26-002084",
+   "2024-09-01",
+   "2026-01-13",
+   2371103
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:91": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001493152-26-002084",
+   "2024-09-01",
+   "2026-01-13",
+   -96000
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:91": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001493152-26-002084",
+   "2024-09-01",
+   "2026-01-13",
+   18000
+  ],
+  "ShareBasedCompensation:91": [
+   "ShareBasedCompensation",
+   "0001493152-26-002084",
+   "2024-09-01",
+   "2026-01-13",
+   471000
+  ]
+ },
+ "2025-02-28": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-25-002541",
+   null,
+   "2025-04-14",
+   39667607
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-25-002541",
+   null,
+   "2025-04-14",
+   482951
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-25-002541",
+   null,
+   "2025-04-14",
+   7500676
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   2853000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:182": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   2718000
+  ],
+  "GrossProfit:182": [
+   "GrossProfit",
+   "0001683168-25-002541",
+   "2024-09-01",
+   "2025-04-14",
+   424922
+  ],
+  "OperatingIncomeLoss:182": [
+   "OperatingIncomeLoss",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   -1798000
+  ],
+  "NetIncomeLoss:182": [
+   "NetIncomeLoss",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   -2132000
+  ],
+  "EarningsPerShareDiluted:182": [
+   "EarningsPerShareDiluted",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   -2.34
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:182": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   2178313
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:182": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   2178313
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:182": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   -311000
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:182": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   18000
+  ],
+  "ShareBasedCompensation:182": [
+   "ShareBasedCompensation",
+   "0001493152-26-016560",
+   "2024-09-01",
+   "2026-04-14",
+   672000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001493152-26-016560",
+   "2024-12-01",
+   "2026-04-14",
+   1517000
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-25-002541",
+   "2024-12-01",
+   "2025-04-14",
+   304716
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001493152-26-016560",
+   "2024-12-01",
+   "2026-04-14",
+   -913000
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001493152-26-016560",
+   "2024-12-01",
+   "2026-04-14",
+   -1156000
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001493152-26-016560",
+   "2024-12-01",
+   "2026-04-14",
+   -0.58
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001493152-26-016560",
+   "2024-12-01",
+   "2026-04-14",
+   1983380
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001493152-26-016560",
+   "2024-12-01",
+   "2026-04-14",
+   1983380
+  ]
+ },
+ "2025-05-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001683168-25-004889",
+   null,
+   "2025-07-02",
+   2053366
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001683168-25-004889",
+   null,
+   "2025-07-02",
+   1473501
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001683168-25-004889",
+   null,
+   "2025-07-02",
+   8265816
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001683168-25-004889",
+   null,
+   "2025-07-02",
+   2877956
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:273": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   4770000
+  ],
+  "GrossProfit:273": [
+   "GrossProfit",
+   "0001683168-25-004889",
+   "2024-09-01",
+   "2025-07-02",
+   915794
+  ],
+  "OperatingIncomeLoss:273": [
+   "OperatingIncomeLoss",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   -2265000
+  ],
+  "NetIncomeLoss:273": [
+   "NetIncomeLoss",
+   "0001683168-25-004889",
+   "2024-09-01",
+   "2025-07-02",
+   -2754391
+  ],
+  "EarningsPerShareDiluted:273": [
+   "EarningsPerShareDiluted",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   -2.62
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:273": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   2185206
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:273": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   2185206
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:273": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   1366000
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:273": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   18000
+  ],
+  "ShareBasedCompensation:273": [
+   "ShareBasedCompensation",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   1319000
+  ],
+  "ProceedsFromIssuanceOfCommonStock:273": [
+   "ProceedsFromIssuanceOfCommonStock",
+   "0001628280-26-048157",
+   "2024-09-01",
+   "2026-07-14",
+   0
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001628280-26-048157",
+   "2025-03-01",
+   "2026-07-14",
+   2052000
+  ],
+  "GrossProfit:91": [
+   "GrossProfit",
+   "0001683168-25-004889",
+   "2025-03-01",
+   "2025-07-02",
+   490872
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001628280-26-048157",
+   "2025-03-01",
+   "2026-07-14",
+   -468000
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001683168-25-004889",
+   "2025-03-01",
+   "2025-07-02",
+   -622762
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001628280-26-048157",
+   "2025-03-01",
+   "2026-07-14",
+   -0.31
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001628280-26-048157",
+   "2025-03-01",
+   "2026-07-14",
+   2006202
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001628280-26-048157",
+   "2025-03-01",
+   "2026-07-14",
+   2006202
+  ]
+ },
+ "2025-08-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   232412324
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   511999000
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   8795053000
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   8692797000
+  ],
+  "OperatingLeaseLiability:0": [
+   "OperatingLeaseLiability",
+   "0001628280-26-048157",
+   null,
+   "2026-07-14",
+   0
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:364": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   6095000
+  ],
+  "OperatingIncomeLoss:364": [
+   "OperatingIncomeLoss",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   444211000
+  ],
+  "NetIncomeLoss:364": [
+   "NetIncomeLoss",
+   "0001493152-25-024679",
+   "2024-09-01",
+   "2025-11-21",
+   348577000
+  ],
+  "EarningsPerShareDiluted:364": [
+   "EarningsPerShareDiluted",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   13.41
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:364": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   24137713
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:364": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   24515226
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:364": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   -4149000
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:364": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001493152-25-024679",
+   "2024-09-01",
+   "2025-11-21",
+   1065000
+  ],
+  "ShareBasedCompensation:364": [
+   "ShareBasedCompensation",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   2425000
+  ],
+  "PaymentsForRepurchaseOfCommonStock:364": [
+   "PaymentsForRepurchaseOfCommonStock",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   0
+  ],
+  "PaymentsOfDividends:364": [
+   "PaymentsOfDividendsCommonStock",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   0
+  ],
+  "ProceedsFromIssuanceOfCommonStock:364": [
+   "ProceedsFromIssuanceOfCommonStock",
+   "0001628280-26-072846",
+   "2024-09-01",
+   "2026-11-10",
+   7717761000
+  ]
+ },
+ "2025-11-30": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   405398823
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001493152-26-002084",
+   null,
+   "2026-01-13",
+   887678000
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001493152-26-002084",
+   null,
+   "2026-01-13",
+   11487275000
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   11251532000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001493152-26-002084",
+   "2025-09-01",
+   "2026-01-13",
+   2293000
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001493152-26-002084",
+   "2025-09-01",
+   "2026-01-13",
+   -5470292000
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   -5204095000
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001493152-26-002084",
+   "2025-09-01",
+   "2026-01-13",
+   -15.98
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001493152-26-002084",
+   "2025-09-01",
+   "2026-01-13",
+   325665565
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001493152-26-002084",
+   "2025-09-01",
+   "2026-01-13",
+   325665565
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:91": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001493152-26-002084",
+   "2025-09-01",
+   "2026-01-13",
+   -228356000
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:91": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001493152-26-002084",
+   "2025-09-01",
+   "2026-01-13",
+   376000
+  ],
+  "ShareBasedCompensation:91": [
+   "ShareBasedCompensation",
+   "0001493152-26-002084",
+   "2025-09-01",
+   "2026-01-13",
+   677000
+  ]
+ },
+ "2026-02-28": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   493905227
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   879577000
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   9894256000
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   9858088000
+  ],
+  "OperatingLeaseLiability:0": [
+   "OperatingLeaseLiability",
+   "0001493152-26-016560",
+   null,
+   "2026-04-14",
+   1325000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:182": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   13335000
+  ],
+  "OperatingIncomeLoss:182": [
+   "OperatingIncomeLoss",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   -9310875000
+  ],
+  "NetIncomeLoss:182": [
+   "NetIncomeLoss",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   -9022508000
+  ],
+  "EarningsPerShareDiluted:182": [
+   "EarningsPerShareDiluted",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   -23.17
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:182": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   389434545
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:182": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   389434545
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:182": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   -316599000
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:182": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   376000
+  ],
+  "ShareBasedCompensation:182": [
+   "ShareBasedCompensation",
+   "0001493152-26-016560",
+   "2025-09-01",
+   "2026-04-14",
+   25106000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001493152-26-016560",
+   "2025-12-01",
+   "2026-04-14",
+   11041000
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001493152-26-016560",
+   "2025-12-01",
+   "2026-04-14",
+   -3840582000
+  ],
+  "NetIncomeLoss:91": [
+   "NetIncomeLoss",
+   "0001493152-26-016560",
+   "2025-12-01",
+   "2026-04-14",
+   -3818413000
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001493152-26-016560",
+   "2025-12-01",
+   "2026-04-14",
+   -8.4
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001493152-26-016560",
+   "2025-12-01",
+   "2026-04-14",
+   454620613
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001493152-26-016560",
+   "2025-12-01",
+   "2026-04-14",
+   454620613
+  ]
+ },
+ "2026-05-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001628280-26-048157",
+   null,
+   "2026-07-14",
+   579652432
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001628280-26-048157",
+   null,
+   "2026-07-14",
+   340289000
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001628280-26-048157",
+   null,
+   "2026-07-14",
+   11630253000
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001628280-26-048157",
+   null,
+   "2026-07-14",
+   11599577000
+  ],
+  "OperatingLeaseLiability:0": [
+   "OperatingLeaseLiability",
+   "0001628280-26-048157",
+   null,
+   "2026-07-14",
+   1320000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:273": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   59870000
+  ],
+  "OperatingIncomeLoss:273": [
+   "OperatingIncomeLoss",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   -9322507000
+  ],
+  "NetIncomeLoss:273": [
+   "ProfitLoss",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   -9106103000
+  ],
+  "EarningsPerShareDiluted:273": [
+   "EarningsPerShareDiluted",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   -20.51
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:273": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   443947604
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:273": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   443947604
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:273": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   -287592000
+  ],
+  "PaymentsToAcquirePropertyPlantAndEquipment:273": [
+   "PaymentsToAcquirePropertyPlantAndEquipment",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   406000
+  ],
+  "ShareBasedCompensation:273": [
+   "ShareBasedCompensation",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   38357000
+  ],
+  "ProceedsFromIssuanceOfCommonStock:273": [
+   "ProceedsFromIssuanceOfCommonStock",
+   "0001628280-26-048157",
+   "2025-09-01",
+   "2026-07-14",
+   11869870000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:91": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001628280-26-048157",
+   "2026-03-01",
+   "2026-07-14",
+   46535000
+  ],
+  "OperatingIncomeLoss:91": [
+   "OperatingIncomeLoss",
+   "0001628280-26-048157",
+   "2026-03-01",
+   "2026-07-14",
+   -11865000
+  ],
+  "NetIncomeLoss:91": [
+   "ProfitLoss",
+   "0001628280-26-048157",
+   "2026-03-01",
+   "2026-07-14",
+   -83595000
+  ],
+  "EarningsPerShareDiluted:91": [
+   "EarningsPerShareDiluted",
+   "0001628280-26-048157",
+   "2026-03-01",
+   "2026-07-14",
+   -0.15
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:91": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001628280-26-048157",
+   "2026-03-01",
+   "2026-07-14",
+   551788656
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:91": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001628280-26-048157",
+   "2026-03-01",
+   "2026-07-14",
+   551788656
+  ]
+ },
+ "2026-08-31": {
+  "CommonStockSharesOutstanding:0": [
+   "CommonStockSharesOutstanding",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   613267022
+  ],
+  "CashAndCashEquivalentsAtCarryingValue:0": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   545105000
+  ],
+  "Assets:0": [
+   "Assets",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   15428541000
+  ],
+  "StockholdersEquity:0": [
+   "StockholdersEquity",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   15122770000
+  ],
+  "OperatingLeaseLiability:0": [
+   "OperatingLeaseLiability",
+   "0001628280-26-072846",
+   null,
+   "2026-11-10",
+   1295000
+  ],
+  "RevenueFromContractWithCustomerExcludingAssessedTax:364": [
+   "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   124812000
+  ],
+  "OperatingIncomeLoss:364": [
+   "OperatingIncomeLoss",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   -6499455000
+  ],
+  "NetIncomeLoss:364": [
+   "ProfitLoss",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   -6321236000
+  ],
+  "EarningsPerShareDiluted:364": [
+   "EarningsPerShareDiluted",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   -13.11
+  ],
+  "WeightedAverageNumberOfSharesOutstandingBasic:364": [
+   "WeightedAverageNumberOfSharesOutstandingBasic",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   482292553
+  ],
+  "WeightedAverageNumberOfDilutedSharesOutstanding:364": [
+   "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   482292553
+  ],
+  "NetCashProvidedByUsedInOperatingActivities:364": [
+   "NetCashProvidedByUsedInOperatingActivities",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   -305149000
+  ],
+  "ShareBasedCompensation:364": [
+   "ShareBasedCompensation",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   59009000
+  ],
+  "PaymentsForRepurchaseOfCommonStock:364": [
+   "PaymentsForRepurchaseOfCommonStock",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   353845000
+  ],
+  "PaymentsOfDividends:364": [
+   "PaymentsOfDividendsCommonStock",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   4258000
+  ],
+  "ProceedsFromIssuanceOfCommonStock:364": [
+   "ProceedsFromIssuanceOfCommonStock",
+   "0001628280-26-072846",
+   "2025-09-01",
+   "2026-11-10",
+   13201494000
+  ]
+ }
+}

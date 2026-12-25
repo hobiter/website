@@ -109,9 +109,9 @@ export default function GuidedReport({
         <a href="/research">{l("Research", "研究库")}</a>
         <a
           href={
-            "/research/" +
-            c.slug +
-            "-complete-fundamental-analysis" +
+            (t === "CRM"
+              ? "/research/crm-15-year-fundamental-analysis"
+              : "/research/" + c.slug + "-complete-fundamental-analysis") +
             (zh ? "" : "/zh")
           }
         >
@@ -147,6 +147,12 @@ export default function GuidedReport({
           ],
         ]}
       />
+      <p className="text-xs">
+        {l(
+          "Market cap is indicative: it multiplies the closing quote by the dated share count shown above, not a live share count.",
+          "市值为估算：收盘价乘以上表注明日期的在外股数，不是实时股数。",
+        )}
+      </p>
       <PriceHistory ticker={t} zh={zh} />
       <p>
         {l(
@@ -196,13 +202,65 @@ export default function GuidedReport({
       </section>
       <Complete t={t} zh={zh} part="balance" />
       <AnnualOperatingView ticker={t} zh={zh} />
+      {t === "CRCL" && (
+        <section className="space-y-2">
+          {header(l("Reserve-rate sensitivity", "储备利率敏感度"))}
+          <p>
+            {l(
+              "On $73.3bn of Q3 average USDC, a 100 bp yield move implies $733m annual gross reserve-income change before distribution sharing, maturity resets, balances and costs. Reserves held for stablecoin holders are not unrestricted corporate cash.",
+              "按第三季度平均 733 亿美元 USDC 计算，储备收益率每变动 1 个百分点，全年储备利息收入变动约 7.33 亿美元。未计渠道分成、资产到期重定价、余额和费用变化。客户储备不等于公司可支配现金。",
+            )}
+          </p>
+        </section>
+      )}
+      {(t === "MARA" || t === "BMNR" || t === "MSTR") && (
+        <section className="space-y-2">
+          {header(l("Crypto price sensitivity", "币价敏感度"))}
+          <Table
+            title={l(
+              "Gross mark-to-market sensitivity at fixed holdings",
+              "固定持仓下的总资产估值敏感度",
+            )}
+            heads={[
+              l("Asset", "资产"),
+              l("Disclosed holdings", "披露持仓"),
+              l("Price move", "币价变动"),
+              l("Gross USD M", "总资产变化（百万美元）"),
+              l("Gross USD/share", "每股变化（美元）"),
+            ]}
+            rows={[-1, 1].map((s) => {
+              const units =
+                t === "BMNR" ? 6115953 : t === "MARA" ? 34012 : 855000;
+              const move = s * (t === "BMNR" ? 500 : 10000);
+              const gross = (units * move) / 1e6;
+              return [
+                t === "BMNR" ? "ETH" : "BTC",
+                num(units),
+                num(move),
+                num(gross),
+                num(gross / d.shares),
+              ];
+            })}
+          />
+          <p className="text-sm">
+            {l(
+              t === "MARA"
+                ? "MARA uses its reported September quarter position, before the subsequent BTC sales. This is a dated stress test, not current exposure."
+                : "Uses disclosed December treasury holdings and lagged cover shares. No assumption of additional issuance, purchases or hedges.",
+              t === "MARA"
+                ? "MARA 采用期后卖币前的 9 月末数据。这是历史持仓压力测试，不是实时敞口。"
+                : "采用 12 月披露的财库数量和滞后的申报封面股数，不假设新增发行、买币或对冲。",
+            )}
+          </p>
+        </section>
+      )}
       <Complete t={t} zh={zh} part="ownership" />
       <section className="space-y-4" id="guided-forecast">
         {header(l("5- and 10-year valuation", "五年及十年估值"))}
         <p>
           {l(
-            "Year 1: FY2027. Beyond disclosed periods, growth and exit multiples are analyst assumptions. Returns include cumulative cash dividends without reinvestment. PV discounts dividends plus the modeled exit; it is not a free-cash-flow DCF.",
-            "第一年为 2027 财年。公司未给指引的年份，增速和退出倍数是模型假设。总回报含累计现金股息，不再投资。现值折现股息和期末卖出价，不是自由现金流 DCF。",
+            "Y1 uses the starting value in the base-case bridge below. After the disclosed period, growth and exit multiples are analyst assumptions. Total CAGR includes accumulated cash dividends without reinvestment. PV discounts dividends and modeled exit proceeds, not operating free cash flow.",
+            "第一年采用下方基准情景的起点。超出披露期后的增速与退出倍数为模型假设。总回报含累计现金股息，不再投资。现值折现的是股息和期末卖出价，不是经营自由现金流。",
           )}
         </p>
         <Table
@@ -296,6 +354,24 @@ export default function GuidedReport({
           <p>{v[i]}</p>
         </section>
       ))}
+      {a.some((r) => "comparisonDifference" in r) && (
+        <Table
+          title={l(
+            "Historical presentation differences: sum of quarters less annual report (USD M)",
+            "历史口径差异：四季合计减年报（百万美元）",
+          )}
+          heads={["FY", l("Metric", "指标"), l("Difference", "差额")]}
+          rows={a.flatMap((r) =>
+            "comparisonDifference" in r && r.comparisonDifference
+              ? Object.entries(r.comparisonDifference).map(([k, v]) => [
+                  r.label,
+                  k,
+                  num(v),
+                ])
+              : [],
+          )}
+        />
+      )}
       <Complete t={t} zh={zh} part="audit" />
     </article>
   );
