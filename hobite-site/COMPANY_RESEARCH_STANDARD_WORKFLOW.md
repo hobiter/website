@@ -605,6 +605,12 @@ Output:
 
 ## Phase 12: Publication QA
 
+- Routine Hobite research PRs do not require the site owner's manual review. Open
+  them as ready for review, merge once the relevant verification and required
+  repository checks pass, and verify the production URLs show the new revision.
+  Do not bypass branch protection or report a pending or failed deployment as live.
+  Report the PR and production status after verification.
+
 - Compare the quarterly field inventory against the annual inventory for tables,
   charts and CSV/JSON in both languages. Block publication if any quarterly metric
   lacks an annual counterpart or an unavailable annual value lacks an explanation.
