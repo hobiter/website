@@ -35,9 +35,6 @@ export function HomeResearchDesk({ featured, more }: { featured: ResearchTopic[]
         <header className="mb-7 flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
           <div>
             <h1 className="text-3xl font-semibold sm:text-4xl">{chinese ? "Hobite 投资研究" : "Hobite Research"}</h1>
-            <p className="desk-muted mt-2 text-sm">
-              {chinese ? "公司基本面、产业趋势与长期估值。" : "Company fundamentals, industry trends, and long-term valuation."}
-            </p>
           </div>
           <a className="desk-library text-sm font-medium underline underline-offset-4" href="/research">
             {chinese ? "研究目录" : "Research library"} <span aria-hidden="true">→</span>

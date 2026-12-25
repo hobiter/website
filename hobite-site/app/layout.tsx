@@ -43,31 +43,6 @@ function YouTubeIcon() {
   );
 }
 
-function TrophyIcon() {
-  return (
-    <svg
-      aria-hidden="true"
-      className="h-4 w-4"
-      fill="none"
-      viewBox="0 0 24 24"
-    >
-      <path
-        d="M8 4h8v3a4 4 0 0 1-8 0V4Z"
-        fill="#facc15"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      />
-      <path
-        d="M8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 11v5M9 20h6M10 16h4v4h-4z"
-        stroke="currentColor"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        strokeWidth="1.5"
-      />
-    </svg>
-  );
-}
-
 export const metadata: Metadata = {
   title: {
     default: "Hobite Capital",
@@ -144,13 +119,6 @@ function SiteHeader() {
             <Image src="/discord-symbol.svg" alt="" width={16} height={12} unoptimized className="box-content shrink-0 rounded-sm bg-[#5865F2] px-1 py-1.5" />
             <span className="hidden xl:inline">Discord</span>
           </a>
-          <Link
-            className="inline-flex h-9 items-center gap-2 rounded-md bg-zinc-900 px-3 text-sm font-semibold text-white transition hover:bg-zinc-800"
-            href="/platform/elimination-prediction"
-          >
-            <TrophyIcon />
-            <span className="hidden sm:inline"><HomeLabel en="World Cup 2026" zh="2026 世界杯" /></span>
-          </Link>
         </div>
         <HomePreferences />
       </div>
