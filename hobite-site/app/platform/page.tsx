@@ -1,11 +1,5 @@
 const PLATFORM_ITEMS = [
   {
-    title: "FIFA Knockout Prediction",
-    description:
-      "Build a World Cup bracket, generate a poster, and download or share it.",
-    href: "/platform/elimination-prediction",
-  },
-  {
     title: "Model Portfolio",
     description: "High-conviction positions and allocation logic.",
     href: "#",
@@ -27,8 +21,7 @@ export default function PlatformPage() {
     <main className="mx-auto max-w-6xl px-6 py-16">
       <h1 className="text-4xl font-semibold">Investor Platform</h1>
       <p className="mt-4 max-w-2xl text-zinc-600">
-        Portfolio strategy, positioning, long-term capital allocation, and
-        interactive tools.
+        Portfolio strategy, positioning, and long-term capital allocation.
       </p>
       <div className="mt-10 grid gap-5 md:grid-cols-2">
         {PLATFORM_ITEMS.map((item) => (

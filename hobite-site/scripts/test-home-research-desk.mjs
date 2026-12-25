@@ -21,6 +21,13 @@ try {
     const errors=[];
     page.on("pageerror",e=>errors.push(page.url()+": "+e.message));
     await page.goto(origin);
+    assert.equal(await page.locator('a[href="/platform/elimination-prediction"]').count(),0);
+    if(width===390){
+      await page.goto(origin + "/platform");
+      assert.equal(await page.locator('a[href="/platform/elimination-prediction"]').count(),0);
+      assert.equal((await fetch(origin + "/platform/elimination-prediction")).status,200);
+      await page.goto(origin);
+    }
     await page.getByRole("heading",{name:"Hobite Research",exact:true}).waitFor();
     const tiles = page.locator(".desk-tile");
     assert.equal(await tiles.count(),8);
