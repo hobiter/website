@@ -2,6 +2,23 @@
 
 ## Release gate: NVDA parity and append-only updates
 
+- For stablecoin issuers, distinguish customer reserves from freely available company cash;
+  model reserve yield, distribution economics and recurring operating costs separately.
+  Isolate token-sale or other nonrecurring revenue. For miners and treasury companies,
+  state holdings date, benchmark asset price, pledges, senior claims, dollar liquidity
+  and dated common share count. Show a per-share price sensitivity. Do not use dated or
+  mixed-date asset marks as a current audited NAV.
+- When a listing is less than five years old, start the price chart at the first available
+  listed observation. For foreign issuers, retain 20-F annual figures and signed-off
+  earnings-release quarter data with their sources; missing balance or share facts stay null.
+- Record historical quarter-to-FY presentation differences (field, fiscal period and amount)
+  without overwriting source figures. Use matching fiscal periods in growth rates and
+  require four consecutive quarters for trailing ratios.
+- For Salesforce the existing `_company-research/CRM.json` remains the historical source.
+  Preserve and update it through the company-research pipeline, then run the offline peer
+  adapter. Archive the latest multi-class cover/XML separately where needed for other issuers;
+  never substitute weighted diluted shares for the actual dated capitalization denominator.
+
 - Retain historical market capitalization in valuation tables and exports. Do not chart
   annual or quarterly market cap as a histogram. Replace it with a five-year split-adjusted
   closing-price **line** chart, sampled at month-end, with an as-of date and source.

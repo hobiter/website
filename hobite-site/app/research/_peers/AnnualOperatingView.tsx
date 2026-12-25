@@ -14,7 +14,9 @@ export function AnnualOperatingView({
   const l = (en: string, cn: string) => (zh ? cn : en);
   const n = (v: number | null) =>
     v == null ? "N/A" : v.toLocaleString("en-US", { maximumFractionDigits: 3 });
-  const title = l("Annual operating metrics", "年度经营指标");
+  const title = periods.every(x=>x.endsWith("snapshot")) ?
+    l("Dated operating and treasury metrics","有日期的经营与财库指标") :
+    l("Annual operating metrics", "年度经营指标");
   return (
     <section id="annual-operating-metrics" className="space-y-4">
       <h2 className="text-xl font-semibold">{title}</h2>

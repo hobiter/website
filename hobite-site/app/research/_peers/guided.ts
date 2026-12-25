@@ -1,5 +1,6 @@
 type Pair = [string, string];
-type Spec = {
+import { expandedGuidance } from "./expandedGuidance";
+export type Spec = {
   slug: string;
   name: Pair;
   metric: Pair;
@@ -15,6 +16,7 @@ type Spec = {
   sales?: number;
 };
 export const guided = {
+  ...expandedGuidance,
   ADBE: {
     slug: "adobe",
     name: ["Adobe", "Adobe"],

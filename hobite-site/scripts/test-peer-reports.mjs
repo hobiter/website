@@ -82,15 +82,26 @@ try {
     for(const [ticker,slug,anchor,annual,quarterly] of [
       ["ADBE","adobe",21.35,12,48],["AAOI","applied-optoelectronics",1.44,11,47],
       ["AGNC","agnc-investment",7.13,11,47],["ARE","alexandria-real-estate",4.75,10,39],
+      ["CRM","crm",10.64,15,31],["TEAM","atlassian",undefined,6,21],
+["WDAY","workday",undefined,12,48],["MNDY","monday",undefined,7,15],
+      ["INTU","intuit",20.24,12,48],["LYFT","lyft",undefined,9,35],
+      ["CRCL","circle-internet",undefined,3,10],["MARA","mara-holdings",undefined,11,46],
+      ["BMNR","bitmine",undefined,6,22],["MSTR","strategy",undefined,11,47],
     ]){
       const endpoint=url+'/research/peer-data/'+ticker
       const bundle=await (await fetch(endpoint)).json()
       assert(bundle.years.length>=annual && bundle.quarters.length>=quarterly)
-      assert.equal(bundle.scenarios[1].rows[0].value,anchor)
-      assert(bundle.priceHistory.length>=60)
+      assert.equal(bundle.scenarios[1].rows[0].value,anchor ?? bundle.guidance.anchor)
+      assert(bundle.priceHistory.length>=(["CRCL","BMNR"].includes(ticker)?18:60))
+      assert(bundle.annualOperatingMetrics.some(r=>r.value!=null))
+      assert(bundle.scenarios.every(x=>x.rows.length===10&&Number.isFinite(x.ten.pv)))
+      if(ticker==="CRM")assert.equal(bundle.shares,796)
+      if(ticker==="WDAY")assert.equal(bundle.shares,238)
+      if(ticker==="MARA")assert.equal(bundle.quarters.at(-1).rev,164.233)
+      if(ticker==="MNDY")assert.equal(bundle.quarters.at(-1).fcf,16.237)
       assert.equal(new Set(bundle.quarters.map(r=>r.label)).size,bundle.quarters.length)
       for(const lang of ["","/zh"]){
-        const path="/research/"+slug+"-complete-fundamental-analysis"+lang
+        const path="/research/"+(ticker==="CRM"?"crm-15-year-fundamental-analysis":slug+"-complete-fundamental-analysis")+lang
         assert.equal((await page.goto(url+path)).status(),200)
         assert.equal(await page.locator('#five-year-price [data-chart-type=line]').count(),1)
         assert.equal(await page.locator('#company-guidance table').count(),1)

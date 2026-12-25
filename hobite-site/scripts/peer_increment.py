@@ -55,7 +55,7 @@ def read(path):
 
 
 def extend(cache,ticker,facts,prices,covers,series):
-    for path in sorted(cache.glob(ticker+"-*.xml.gz")):
+    for path in sorted(cache.glob(ticker+"-????-??-??-*.xml.gz")):
         # Sidecar holds only quote observations since the previous snapshot.
         meta = read(path.with_suffix("").with_suffix(".json.gz"))
         if any(x.get("accn")==meta["accession"] for x in series) or meta["end"] <= max(x["end"] for x in facts["Assets"]["units"]["USD"]):
